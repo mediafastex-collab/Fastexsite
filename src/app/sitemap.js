@@ -29,6 +29,8 @@ export default function sitemap() {
     { path: "/contact", priority: 0.9, changeFrequency: "monthly" },
     { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
     { path: "/it-ai-lead-generation", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" },
+    { path: "/terms-and-conditions", priority: 0.3, changeFrequency: "yearly" },
   ];
 
   return [

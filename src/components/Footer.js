@@ -87,6 +87,10 @@ export default function Footer() {
           Copyright &copy; {currentYear} Fastex Media. All rights reserved.
           Engineered for B2B scale.
         </p>
+        <nav className="footer-legal" aria-label="Legal">
+          <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
+        </nav>
       </div>
     </footer>
   );

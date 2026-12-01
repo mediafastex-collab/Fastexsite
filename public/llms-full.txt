@@ -671,6 +671,229 @@ Metrics: ↑ 5x Revenue B2B, Daily Campaigns, High Authority
 Written by Aagam Shah, Founder of Fastex Media, from campaigns run
 for client accounts. Figures quoted come from those campaigns.
 
+## LinkedIn, Email or WhatsApp: How to Choose Your First Outbound Channel
+
+https://www.fastexmedia.com/blog/choosing-your-first-outbound-channel/
+Published 2026-11-04 · 6 min read · Founder POV
+
+Three channels, three very different setups and costs. A straight comparison of what each one suits, what it takes to run, and which to start with for your deal size and market.
+
+Most teams start outbound by picking the channel they're most comfortable with, which is rarely the one their buyers use. Then they conclude outbound doesn't work.
+
+Here's an honest comparison of the three we run every day, and how to pick the one to start with.
+
+### Cold email: volume and patience
+
+Email scales further than anything else. With warmed domains you can reach thousands of qualified people a month, and the cost per contact is the lowest of the three.
+
+The catch is setup time. Domains, authentication and warmup take two to three weeks before you should send to a real prospect. Reply rates sit around 3 to 8% when the infrastructure is right, and near zero when it isn't.
+
+Start here if your market is large, your list can be built from data rather than relationships, and you can wait three weeks before the first real send.
+
+### LinkedIn: trust, with a hard ceiling
+
+LinkedIn replaces cold with warm. Your profile, your mutual connections and whatever you've published all vouch for you before you write a word. Reply rates run far higher, usually 10 to 25%.
+
+The ceiling is real though. Around 20 to 25 connection requests a day per profile, which is roughly 500 new contacts a month. No amount of budget moves that number, you can only add profiles.
+
+Start here if your deals are high value, your buyers are active on the platform, and the founder has a profile worth looking at. If the profile is empty, fix that first.
+
+### WhatsApp: attention, in the right markets
+
+Nothing else gets opened like WhatsApp. Over 90% open rates, usually within minutes, against 20 to 25% for B2B email.
+
+It is not universal though. It works where business genuinely happens on WhatsApp, which in our experience means India, the Middle East and much of Southeast Asia, and sectors like manufacturing, logistics, real estate and education. In markets where it's purely personal, the same message reads as an intrusion.
+
+Setup is an approvals process rather than a technical one. Business verification, template approval, three to five weeks from a standing start.
+
+Start here if your buyers already do business on WhatsApp and you have consent to contact them.
+
+### A straight comparison
+
+- Setup time: LinkedIn days, email 2 to 3 weeks, WhatsApp 3 to 5 weeks.
+
+- Monthly reach: email thousands, WhatsApp hundreds to thousands, LinkedIn around 500 per profile.
+
+- Reply rate: LinkedIn 10 to 25%, WhatsApp 15 to 30%, email 3 to 8%.
+
+- Cost per contact: email lowest, LinkedIn mid, WhatsApp charged per conversation.
+
+- Best fit: LinkedIn for high ticket, email for volume, WhatsApp for speed in the right market.
+
+### Pick one, then add the second
+
+The honest advice is to run one channel properly for sixty days before adding another. Two half-built channels produce less than one that works, and you learn nothing about either.
+
+Then add the second, because this is where the real gain is. Prospects contacted on two channels reply at roughly double the rate of single channel outreach. Not because you doubled the messages, but because the second touch arrives with recognition attached.
+
+Which one is your buyer actually reachable on? Not which is easiest for you. That question answers this better than any comparison table.
+
+### Frequently Asked Questions
+
+#### Which outbound channel works best for B2B?
+
+It depends on deal size and where your buyers are. LinkedIn suits high-ticket, relationship-led sales. Email suits volume and testing at low cost per contact. WhatsApp suits markets where business genuinely runs on it, such as India, the Middle East and Southeast Asia. Running two together outperforms any one alone.
+
+#### Can I run all three channels at once?
+
+Eventually, but not at the start. Run one properly for about sixty days, then add a second. Two half-built channels produce less than one working channel, and you cannot tell which one is underperforming when both are new.
+
+#### How long before outbound produces meetings?
+
+LinkedIn can produce conversations within two weeks because setup is quick. Email takes three to four weeks before meaningful volume, since warmup comes first. WhatsApp takes longest to start because of verification, then moves fastest once live.
+
+---
+
+## B2B Social Media: What to Post When 95% of Your Market Isn't Buying
+
+https://www.fastexmedia.com/blog/b2b-social-media-what-to-post/
+Published 2026-10-30 · 5 min read · Revenue Architecture
+
+Most of your market will not buy this quarter. Posting only to the few who will is why B2B social feels like shouting. Here is what to publish for everyone else.
+
+At any given moment, roughly 95% of your market is not in the market. They have a supplier, a contract, or simply no reason to think about this today.
+
+Most B2B content is written for the other 5%. Demos, offers, book a call. Which is why it performs badly, and why posting feels like shouting into an empty room.
+
+### The job is memory, not conversion
+
+If someone will not buy for eighteen months, no post is going to convert them. That is not the goal.
+
+The goal is that when their current supplier lets them down, your name is the one that surfaces. By then they will not remember your post. They will remember that they know who you are, and that is enough to get you on a shortlist of three instead of a search of thirty.
+
+You are buying recognition for a decision that has not happened yet.
+
+### Four things worth posting
+
+- How the work is actually done. Show the method, not the result. A breakdown of how you structure a sequence teaches something and proves competence at the same time.
+
+- What went wrong. A campaign that underperformed and what you changed. This outperforms success stories consistently, because everyone has seen too many success stories.
+
+- Specific numbers. Not "great results". Reply rates, cost per lead, timelines. Numbers are the fastest credibility you can publish.
+
+- A clear opinion. Something a competitor would hesitate to say. Agreeable content is forgettable by design.
+
+Notice none of these ask for anything. That is deliberate.
+
+### Stop posting company updates
+
+Nobody outside your company cares that you attended a conference, celebrated a work anniversary, or won an award they have not heard of.
+
+It is not that these posts perform badly. It is that they teach your audience that your content is not worth reading, so the one genuinely useful post next month gets scrolled past too. Every weak post makes the next good one cost more.
+
+### Post as a person, not a logo
+
+Company pages reach almost nobody organically. Founder profiles reach people, because platforms favour individuals and so do readers.
+
+If you have to choose, put the effort behind one person's profile rather than the brand page. We have seen this work directly. A founder in renewable energy built authority through a structured content system and it contributed to 5x growth in their B2B revenue, with inbound connections arriving from exactly the companies they wanted.
+
+The brand page can mirror the content. The reach comes from the person.
+
+### Consistency beats quality, within reason
+
+Two decent posts a week for a year beats eight brilliant posts published in March and nothing after.
+
+Recognition is built by repetition. Someone needs to see you several times before your name means anything, and a gap long enough resets most of that. Pick a cadence you can hold on a busy week, and hold it.
+
+What would you publish this week if nobody could book a call from it? That answer is usually your best post.
+
+### Frequently Asked Questions
+
+#### How often should a B2B company post on social media?
+
+Two to three times a week, held consistently, beats a higher cadence you cannot sustain. Recognition is built by repetition over months, and long gaps undo most of the ground gained.
+
+#### Should we post from the company page or the founder's profile?
+
+The founder's profile, if you have to choose. Platforms give individual accounts far more organic reach than company pages, and readers trust a named person more than a logo. The company page can mirror the same content for anyone who checks it.
+
+#### Does B2B social media actually generate leads?
+
+Rarely as a direct response channel, and that is the wrong way to measure it. Its job is to make you familiar before a buyer enters the market, so that when they do, you are on a shortlist instead of competing in an open search. Judge it on inbound conversations and on how often prospects already know who you are.
+
+---
+
+## How to Write a Cold Email That Senior Buyers Actually Answer
+
+https://www.fastexmedia.com/blog/cold-email-that-gets-replies/
+Published 2026-10-28 · 6 min read · Founder POV
+
+Structure, length and the opening line that decides everything. What we have learned writing cold email to decision makers, including the patterns that reliably fail.
+
+A senior buyer gives your email about three seconds. In that time they decide whether this is a person with a reason to write, or a sequence that found their address.
+
+Almost everything that matters happens in those three seconds, and most of it is decided by the first line.
+
+### Your first line is not about you
+
+Count how many cold emails you received this week that opened with "I hope this email finds you well" or "I'm reaching out because we help companies like yours". Both say the same thing to the reader: this was not written for me.
+
+The first line has one job. Prove you looked. Something true about their company that you could not have known without checking.
+
+"You've opened two new distribution points in Gujarat this quarter" works. "I saw you're growing fast" doesn't, because it's true of everyone. If the opening line could be pasted into a hundred other emails, it is doing nothing.
+
+### Keep it to five sentences
+
+Here's the structure we use, and it rarely needs more.
+
+- One: the specific observation. Prove you looked.
+
+- Two: the problem that usually comes with that situation.
+
+- Three: one line on how you've handled it, ideally with a number.
+
+- Four: a small, easy question.
+
+- Five: nothing. Stop at four.
+
+Anything longer gets skimmed, and skimming means archiving. If you can't make the case in five sentences, the case isn't clear enough yet.
+
+### Ask for a reply, not a meeting
+
+"Do you have 30 minutes on Thursday?" asks a stranger to give up half an hour before you've earned a minute.
+
+"Is distributor follow-up something you handle in house at the moment?" asks for ten seconds and a yes or no. It's answerable on a phone, between meetings, without commitment.
+
+Get the reply first. The meeting is a much easier ask once someone has already written back to you once.
+
+### The follow-ups do most of the work
+
+More than half of our replies come from follow-ups, not the first email. People are busy, not uninterested, and most campaigns quit before that distinction matters.
+
+But don't follow up by repeating yourself. "Just bumping this to the top of your inbox" adds nothing and signals you have nothing else to say.
+
+Each follow-up should carry something new. A relevant example. A short observation about their market. A different angle on the same problem. Four touches over two weeks, each one worth opening on its own.
+
+### Write it like you'd say it
+
+Read your email out loud before it goes. If you wouldn't say that sentence to someone at a trade show, don't send it.
+
+Nobody says "we provide end-to-end solutions that drive measurable outcomes". Out loud, that's "we get you more meetings with the right people, and we'll show you the numbers". The second one is also shorter, which is the usual outcome of saying things plainly.
+
+And sign it with one person's name. Not a team, not a company. People reply to people.
+
+### The test that fixes most emails
+
+Before sending, cover the signature and ask: could any of our competitors have sent this exact email?
+
+If yes, it isn't finished. Specificity is the entire advantage you have over every other message in that inbox this morning, and it's the one thing a template cannot give you.
+
+### Frequently Asked Questions
+
+#### How long should a cold email be?
+
+Four or five sentences. Senior buyers read on a phone between meetings, and anything that needs scrolling gets archived. If you cannot make the case that briefly, the case usually is not clear enough yet.
+
+#### How many follow-ups should a cold email sequence have?
+
+Three to four after the first message, spread over about two weeks. More than half of replies come from follow-ups rather than the opener, but each one has to add something new. Repeating the original ask is what makes a sequence feel automated.
+
+#### What is a good cold email reply rate?
+
+Three to eight percent is a realistic range for well-targeted B2B outreach with proper deliverability behind it. Anything much higher usually means a small, very well-researched list. Anything near zero is normally a deliverability problem rather than a copy problem, so check whether the emails are landing before rewriting them.
+
+---
+
 ## Why Your B2B Ads Bring Students and Job Seekers (and How to Fix It)
 
 https://www.fastexmedia.com/blog/b2b-ads-wrong-leads/

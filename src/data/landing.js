@@ -2,11 +2,11 @@
  * Content and settings for the IT and AI services landing page
  * (/it-ai-lead-generation/).
  *
- * Settings (privacyPolicyUrl and proof are still placeholders):
+ * Settings (proof is still a placeholder):
  *   calendarUrl       every "BOOK YOUR CALL NOW" button opens this booking
  *                     link. Set it to null to point them at the on-page
  *                     enquiry form instead.
- *   privacyPolicyUrl  no privacy policy page exists on the site yet.
+ *   privacyPolicyUrl  the site's privacy policy page.
  *   proof             approved case studies or testimonials only. Leave empty
  *                     and the section shows a neutral placeholder.
  */

@@ -1,0 +1,77 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0jxnhyzlr5ved.js","/_next/static/chunks/010ruk1i0.ywp.js"],""]
+a:I[27893,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0jxnhyzlr5ved.js","/_next/static/chunks/010ruk1i0.ywp.js"],"default"]
+b:I[97367,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+c:"$Sreact.suspense"
+2:Ta21,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://www.fastexmedia.com/blog/cold-email-that-gets-replies/","headline":"How to Write a Cold Email That Senior Buyers Actually Answer","description":"Structure, length and the opening line that decides everything. What we have learned writing cold email to decision makers, including the patterns that reliably fail.","url":"https://www.fastexmedia.com/blog/cold-email-that-gets-replies/","datePublished":"2026-10-28","dateModified":"2026-10-28","inLanguage":"en","image":"https://www.fastexmedia.com/og-image.jpg","articleSection":"Founder POV","keywords":"cold email copywriting, cold email templates b2b, how to write cold email, cold email reply rate","author":{"@id":"https://www.fastexmedia.com/#aagam-shah"},"publisher":{"@id":"https://www.fastexmedia.com/#organization"},"isPartOf":{"@id":"https://www.fastexmedia.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.fastexmedia.com/blog/cold-email-that-gets-replies/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.fastexmedia.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.fastexmedia.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Write a Cold Email That Senior Buyers Actually Answer","item":"https://www.fastexmedia.com/blog/cold-email-that-gets-replies/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long should a cold email be?","acceptedAnswer":{"@type":"Answer","text":"Four or five sentences. Senior buyers read on a phone between meetings, and anything that needs scrolling gets archived. If you cannot make the case that briefly, the case usually is not clear enough yet."}},{"@type":"Question","name":"How many follow-ups should a cold email sequence have?","acceptedAnswer":{"@type":"Answer","text":"Three to four after the first message, spread over about two weeks. More than half of replies come from follow-ups rather than the opener, but each one has to add something new. Repeating the original ask is what makes a sequence feel automated."}},{"@type":"Question","name":"What is a good cold email reply rate?","acceptedAnswer":{"@type":"Answer","text":"Three to eight percent is a realistic range for well-targeted B2B outreach with proper deliverability behind it. Anything much higher usually means a small, very well-researched list. Anything near zero is normally a deliverability problem rather than a copy problem, so check whether the emails are landing before rewriting them."}}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","section",null,{"className":"page-hero article-hero","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"breadcrumb","children":[["$","$L3",null,{"href":"/","children":"Home"}],["$","span",null,{"className":"sep","children":"/"}],["$","$L3",null,{"href":"/blog","children":"Blog"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"current","children":"Founder POV"}]]}],["$","h1",null,{"children":"How to Write a Cold Email That Senior Buyers Actually Answer"}],["$","p",null,{"className":"page-lede","children":"Structure, length and the opening line that decides everything. What we have learned writing cold email to decision makers, including the patterns that reliably fail."}],"$L4"]}]}],"$L5","$L6","$L7"],null,"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"2c0abT8pGiXoCtG7BTuQm"}
+4:["$","div",null,{"className":"article-meta","children":[["$","span",null,{"className":"article-author","children":["By ","Aagam Shah"]}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"post-pillar","children":"Founder POV"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-10-28","children":"28 October 2026"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"6 min read"}]]}]
+9:T117d,<p>A senior buyer gives your email about three seconds. In that time they decide whether this is a person with a reason to write, or a sequence that found their address.</p>
+
+<p>Almost everything that matters happens in those three seconds, and most of it is decided by the first line.</p>
+
+<h2>Your first line is not about you</h2>
+
+<p>Count how many cold emails you received this week that opened with "I hope this email finds you well" or "I'm reaching out because we help companies like yours". Both say the same thing to the reader: this was not written for me.</p>
+
+<p>The first line has one job. Prove you looked. Something true about their company that you could not have known without checking.</p>
+
+<p>"You've opened two new distribution points in Gujarat this quarter" works. "I saw you're growing fast" doesn't, because it's true of everyone. <strong>If the opening line could be pasted into a hundred other emails, it is doing nothing.</strong></p>
+
+<h2>Keep it to five sentences</h2>
+
+<p>Here's the structure we use, and it rarely needs more.</p>
+
+<ul>
+<li><strong>One:</strong> the specific observation. Prove you looked.</li>
+<li><strong>Two:</strong> the problem that usually comes with that situation.</li>
+<li><strong>Three:</strong> one line on how you've handled it, ideally with a number.</li>
+<li><strong>Four:</strong> a small, easy question.</li>
+<li><strong>Five:</strong> nothing. Stop at four.</li>
+</ul>
+
+<p>Anything longer gets skimmed, and skimming means archiving. If you can't make the case in five sentences, the case isn't clear enough yet.</p>
+
+<h2>Ask for a reply, not a meeting</h2>
+
+<p>"Do you have 30 minutes on Thursday?" asks a stranger to give up half an hour before you've earned a minute.</p>
+
+<p>"Is distributor follow-up something you handle in house at the moment?" asks for ten seconds and a yes or no. It's answerable on a phone, between meetings, without commitment.</p>
+
+<p>Get the reply first. The meeting is a much easier ask once someone has already written back to you once.</p>
+
+<h2>The follow-ups do most of the work</h2>
+
+<p>More than half of our replies come from follow-ups, not the first email. People are busy, not uninterested, and most campaigns quit before that distinction matters.</p>
+
+<p>But don't follow up by repeating yourself. "Just bumping this to the top of your inbox" adds nothing and signals you have nothing else to say.</p>
+
+<p>Each follow-up should carry something new. A relevant example. A short observation about their market. A different angle on the same problem. Four touches over two weeks, each one worth opening on its own.</p>
+
+<h2>Write it like you'd say it</h2>
+
+<p>Read your email out loud before it goes. If you wouldn't say that sentence to someone at a trade show, don't send it.</p>
+
+<p>Nobody says "we provide end-to-end solutions that drive measurable outcomes". Out loud, that's "we get you more meetings with the right people, and we'll show you the numbers". The second one is also shorter, which is the usual outcome of saying things plainly.</p>
+
+<p>And sign it with one person's name. Not a team, not a company. People reply to people.</p>
+
+<h2>The test that fixes most emails</h2>
+
+<p>Before sending, cover the signature and ask: could any of our competitors have sent this exact email?</p>
+
+<p>If yes, it isn't finished. Specificity is the entire advantage you have over every other message in that inbox this morning, and it's the one thing a template cannot give you.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How long should a cold email be?</h3>
+<p>Four or five sentences. Senior buyers read on a phone between meetings, and anything that needs scrolling gets archived. If you cannot make the case that briefly, the case usually is not clear enough yet.</p>
+
+<h3>How many follow-ups should a cold email sequence have?</h3>
+<p>Three to four after the first message, spread over about two weeks. More than half of replies come from follow-ups rather than the opener, but each one has to add something new. Repeating the original ask is what makes a sequence feel automated.</p>
+
+<h3>What is a good cold email reply rate?</h3>
+<p>Three to eight percent is a realistic range for well-targeted B2B outreach with proper deliverability behind it. Anything much higher usually means a small, very well-researched list. Anything near zero is normally a deliverability problem rather than a copy problem, so check whether the emails are landing before rewriting them.</p>5:["$","section",null,{"className":"pk-section","style":{"borderTop":"1px solid var(--border-color)"},"children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"article-body","dangerouslySetInnerHTML":{"__html":"$9"}}]}]}]
+6:["$","section",null,{"className":"pk-section","style":{"borderTop":"1px solid var(--border-color)"},"children":["$","div",null,{"className":"container","children":[["$","h2",null,{"className":"pk-h2","children":"Keep reading."}],["$","ul",null,{"className":"post-list","children":[["$","li","choosing-your-first-outbound-channel",{"children":["$","$L3",null,{"href":"/blog/choosing-your-first-outbound-channel","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Founder POV"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"6 min read"}]]}],["$","h3",null,{"className":"post-title","children":"LinkedIn, Email or WhatsApp: How to Choose Your First Outbound Channel"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}],["$","li","b2b-social-media-what-to-post",{"children":["$","$L3",null,{"href":"/blog/b2b-social-media-what-to-post","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Revenue Architecture"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"5 min read"}]]}],["$","h3",null,{"className":"post-title","children":"B2B Social Media: What to Post When 95% of Your Market Isn't Buying"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}],["$","li","b2b-ads-wrong-leads",{"children":["$","$L3",null,{"href":"/blog/b2b-ads-wrong-leads","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Horror Stories"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"6 min read"}]]}],["$","h3",null,{"className":"post-title","children":"Why Your B2B Ads Bring Students and Job Seekers (and How to Fix It)"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}]]}]]}]}]
+7:["$","section",null,{"className":"pk-section cta","style":{"borderTop":"1px solid var(--border-color)","paddingBottom":"8rem"},"children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"cta-inner","children":[["$","h2",null,{"children":"Want this run for you?"}],["$","p",null,{"className":"cta-sub","children":"Tell us what you are trying to grow. We will tell you which channels fit and what it takes."}],["$","$La",null,{"children":"Book a Strategy Call"}]]}]}]}]
+8:["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]
+d:null

@@ -87,6 +87,8 @@ ${industries
 - [Case Studies](${SITE}/work/): Client results across solar, SaaS, real estate, education and manufacturing.
 - [Pricing](${SITE}/pricing/): Engagement models and what they include.
 - [Contact](${SITE}/contact/): Book a free strategy call.
+- [Privacy Policy](${SITE}/privacy-policy/): What personal data we collect and your rights.
+- [Terms and Conditions](${SITE}/terms-and-conditions/): Terms for using the site and working with us.
 - [Blog](${SITE}/blog/): Practical writing on the channels we run.
 
 ## Articles
