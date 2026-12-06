@@ -17,15 +17,19 @@ export const industries = [
     name: "IT & Software",
     short: "IT & Software",
     tagline: "SaaS, IT services and technology firms",
-    metaTitle: "B2B Marketing for IT & Software Firms | Fastex Media",
+    metaTitle: "Digital Marketing for IT, SaaS & Software Companies | Fastex Media",
     metaDescription:
-      "B2B lead generation for IT and software firms. We book qualified meetings with CTOs, IT directors and technical buyers via cold email, LinkedIn and paid demand.",
+      "SaaS and IT marketing agency: brand building, founder content and B2B lead generation for software companies. We book qualified meetings with CTOs, IT directors and technical buyers.",
     keywords: [
       "b2b marketing agency for software companies",
       "saas lead generation",
       "it services lead generation",
       "b2b appointment setting for saas",
       "cold email for saas",
+      "saas marketing agency india",
+      "saas brand marketing",
+      "digital marketing for it companies",
+      "digital marketing for software companies",
     ],
     h1: "B2B marketing for IT & software companies.",
     heroSub:
@@ -109,7 +113,7 @@ export const industries = [
     name: "Solar & Renewable Energy",
     short: "Solar & Renewable",
     tagline: "EPCs, developers and commercial solar providers",
-    metaTitle: "B2B Marketing for Solar & Renewables | Fastex Media",
+    metaTitle: "Digital Marketing for Solar Companies & EPCs | Fastex Media",
     metaDescription:
       "Commercial solar lead generation for EPCs and renewable providers. We book meetings with facility managers, plant heads and CFOs for high-ticket C&I projects.",
     keywords: [
@@ -118,6 +122,9 @@ export const industries = [
       "b2b solar leads",
       "renewable energy lead generation",
       "c&i solar marketing",
+      "digital marketing for solar companies",
+      "solar marketing agency india",
+      "solar lead generation india",
     ],
     h1: "B2B marketing for solar & renewable energy.",
     heroSub:

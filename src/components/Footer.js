@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { industries } from "@/data/industries";
+import { locations } from "@/data/locations";
 import { pillars } from "@/data/services";
 import { site, socials } from "@/data/site";
 import SocialIcon from "@/components/SocialIcon";
@@ -86,6 +87,15 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      <nav className="footer-cities" aria-label="Cities we serve">
+        <Link href="/digital-marketing-agency">Digital marketing agency in India</Link>
+        {locations.map((l) => (
+          <Link key={l.slug} href={`/digital-marketing-agency/${l.slug}`}>
+            {l.city}
+          </Link>
+        ))}
+      </nav>
 
       <div className="footer-bottom">
         <p>

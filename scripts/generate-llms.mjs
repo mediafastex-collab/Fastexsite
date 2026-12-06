@@ -18,6 +18,7 @@ import { site, founder } from "../src/data/site.js";
 import { portfolioStats, featuredCases } from "../src/data/caseStudies.js";
 import { clients, clientServices } from "../src/data/clients.js";
 import { publishedPosts } from "../src/data/posts.js";
+import { locations, india } from "../src/data/locations.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const publicDir = join(__dirname, "..", "public");
@@ -81,6 +82,15 @@ ${industries
   )
   .join("\n")}
 
+## Locations
+
+We are based in Surat, Gujarat (${site.address}) and work with brands across India and abroad. Clients near Surat can meet in person; others work with us over calls.
+
+- [Digital marketing agency in India](${SITE}/digital-marketing-agency/): ${india.metaDescription}
+${locations
+  .map((l) => `- [Digital marketing agency in ${l.city}](${SITE}/digital-marketing-agency/${l.slug}/): ${l.metaDescription}`)
+  .join("\n")}
+
 ## Company
 
 - [Home](${SITE}/): Full-service marketing measured on leads: social, ads, video, lead generation and personal brands.
@@ -120,7 +130,7 @@ Founded: ${site.founded}
 Founder: ${founder.name}, ${founder.role} (${founder.linkedin})
 Contact: ${site.email} · ${site.phone}
 Registered address: ${site.address}
-Area served: Worldwide
+Area served: India (Surat, Ahmedabad, Vadodara, Mumbai, Pune, Bengaluru, Delhi NCR, Hyderabad) and worldwide
 
 ## Results to date
 
@@ -226,6 +236,36 @@ ${clients
         .join(" + ")}. ${c.summary}${c.tags ? ` [${c.tags.join(", ")}]` : ""}`
   )
   .join("\n")}
+
+---
+
+# Locations
+
+${india.intro}
+
+${faqBlock(india.faqs)}
+
+${locations
+  .map(
+    (l) => `## Digital marketing agency in ${l.city}
+
+URL: ${SITE}/digital-marketing-agency/${l.slug}/
+
+${l.intro}
+
+### ${l.market.heading}
+
+${l.market.body}
+
+${l.market.points.map((x) => `- ${x}`).join("\n")}
+
+${l.local}
+
+### Questions
+
+${faqBlock(l.faqs)}`
+  )
+  .join("\n\n")}
 
 ---
 

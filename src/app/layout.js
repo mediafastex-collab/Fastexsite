@@ -16,7 +16,9 @@ const inter = Inter({
  */
 
 const DESCRIPTION =
-  "Full-service marketing agency for growing businesses: social media marketing, Facebook, Instagram and Google ads, AI video production, B2B lead generation and personal branding, measured on leads.";
+  "Digital marketing agency in India, based in Surat: brand building with content, social media, Meta and Google ads, video, B2B lead generation and founder personal branding, measured on leads.";
+
+const TITLE = "Digital Marketing & Lead Generation Agency in India | Fastex Media";
 
 const OG_IMAGE = {
   url: "/og/fastex-media-2026.jpg",
@@ -28,7 +30,7 @@ const OG_IMAGE = {
 
 export const metadata = {
   title: {
-    default: "Full-Service Marketing & Lead Generation Agency | Fastex Media",
+    default: TITLE,
     template: "%s",
   },
   description: DESCRIPTION,
@@ -44,7 +46,7 @@ export const metadata = {
     languages: { "x-default": "/", en: "/" },
   },
   openGraph: {
-    title: "Full-Service Marketing & Lead Generation Agency | Fastex Media",
+    title: TITLE,
     description: DESCRIPTION,
     url: "https://www.fastexmedia.com/",
     siteName: "Fastex Media",
@@ -54,7 +56,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Full-Service Marketing & Lead Generation Agency | Fastex Media",
+    title: TITLE,
     description: DESCRIPTION,
     site: "@shahaagamn",
     creator: "@shahaagamn",
@@ -148,7 +150,13 @@ const siteSchema = {
         postalCode: "395007",
         addressCountry: "IN",
       },
-      areaServed: { "@type": "Place", name: "Worldwide" },
+      areaServed: [
+        { "@type": "Country", name: "India" },
+        ...["Surat", "Ahmedabad", "Vadodara", "Mumbai", "Pune", "Bengaluru", "Delhi NCR", "Hyderabad"].map(
+          (name) => ({ "@type": "City", name })
+        ),
+        { "@type": "Place", name: "Worldwide" },
+      ],
       knowsAbout: [
         "Social media marketing",
         "Performance marketing",
@@ -160,6 +168,11 @@ const siteSchema = {
         "Cold email outreach",
         "WhatsApp Business API marketing",
         "Personal branding",
+        "Founder personal branding",
+        "Brand building",
+        "Content marketing",
+        "SaaS marketing",
+        "Solar marketing",
       ],
       contactPoint: {
         "@type": "ContactPoint",

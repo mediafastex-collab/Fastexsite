@@ -1,9 +1,9 @@
 :HL["/_next/static/chunks/0knglhsjr91cs.css","style"]
-:HL["/_next/static/chunks/011o48vpp3mzo.css","style"]
+:HL["/_next/static/chunks/0m59_l.pjl0lg.css","style"]
 :HL["/_next/static/chunks/0enfyvvyuk7v..css","style"]
 :HL["/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/newsreader_opsz_400-s.p.0v1sua7-btqfg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/work/dream-immigration/01.webp","image"]
 :HL["/work/dream-immigration/02.webp","image"]
 :HL["/work/dream-immigration/03.webp","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"(site)","param":null,"prefetchHints":0,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"dream-immigration","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"wMjsFQsWPqyOuw3rM-cFf"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"(site)","param":null,"prefetchHints":0,"slots":{"children":{"name":"work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"dream-immigration","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"8ksKP9A3SR3m5jL0c1pGL"}

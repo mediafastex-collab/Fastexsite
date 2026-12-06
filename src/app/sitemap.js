@@ -1,6 +1,7 @@
 import { industries } from "@/data/industries";
 import { services } from "@/data/services";
 import { publishedPosts } from "@/data/posts";
+import { locations } from "@/data/locations";
 
 // Required by `output: "export"` — emits a static sitemap.xml at build time.
 export const dynamic = "force-static";
@@ -29,6 +30,7 @@ export default function sitemap() {
     { path: "/contact", priority: 0.9, changeFrequency: "monthly" },
     { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
     { path: "/it-ai-lead-generation", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/digital-marketing-agency", priority: 0.9, changeFrequency: "monthly" },
     { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" },
     { path: "/terms-and-conditions", priority: 0.3, changeFrequency: "yearly" },
   ];
@@ -45,6 +47,12 @@ export default function sitemap() {
       lastModified,
       changeFrequency: "monthly",
       priority: 0.9,
+    })),
+    ...locations.map((l) => ({
+      url: url(`/digital-marketing-agency/${l.slug}`),
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.85,
     })),
     ...industries.map((industry) => ({
       url: url(`/industries/${industry.slug}`),

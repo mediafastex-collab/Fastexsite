@@ -9317,3 +9317,91 @@ video.sp-img {
     stroke-dashoffset: 0;
   }
 }
+
+/* ---------- City pages (/digital-marketing-agency) ---------- */
+a.service-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.loc-h2 {
+  margin: 0.8rem 0 1.6rem;
+}
+.loc-local {
+  margin-top: 1.6rem;
+  padding: 1rem 1.2rem;
+  border-left: 3px solid var(--accent-bright);
+  background: rgba(255, 102, 0, 0.05);
+  border-radius: 0 10px 10px 0;
+}
+.loc-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.loc-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 1.5rem 1.4rem 1.4rem;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.4s var(--ease-x), border-color 0.3s, box-shadow 0.4s;
+}
+.loc-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-bright);
+  box-shadow: 0 18px 40px rgba(60, 30, 10, 0.08);
+}
+.loc-card-state {
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.loc-card-city {
+  font-family: var(--font-heading);
+  font-size: 1.9rem;
+  line-height: 1.05;
+}
+.loc-card-line {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  padding-right: 1.5rem;
+}
+.loc-card-go {
+  position: absolute;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  color: var(--accent-bright);
+}
+.footer-cities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  max-width: 1400px;
+  margin: 2.5rem auto 0;
+  padding: 1.4rem 5% 0;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.82rem;
+}
+.footer-cities a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+.footer-cities a:first-child {
+  color: inherit;
+  font-weight: 500;
+}
+.footer-cities a:hover {
+  color: var(--accent-bright);
+}

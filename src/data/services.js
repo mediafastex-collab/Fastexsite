@@ -418,9 +418,9 @@ export const services = [
     navLabel: "Personal Brand Building",
     title: "Personal Brand Building",
     h1: "Personal brand building that makes the right people know your name.",
-    metaTitle: "Personal Branding Agency for Founders: LinkedIn & Instagram | Fastex Media",
+    metaTitle: "Personal Branding Agency in India for Founders & CEOs | Fastex Media",
     metaDescription:
-      "Personal brand building for founders and business leaders on LinkedIn and Instagram. Positioning, a profile that reads like a point of view, and posts and reels in your own voice.",
+      "Personal branding agency for founders, CEOs and business leaders in India. We build your brand on LinkedIn and Instagram: positioning, profile, and posts and reels in your own voice.",
     keywords: [
       "personal branding agency",
       "founder personal branding",
@@ -428,6 +428,10 @@ export const services = [
       "instagram personal branding",
       "personal branding for founders",
       "linkedin ghostwriting for founders",
+      "personal branding agency in india",
+      "how to build a personal brand",
+      "personal branding for ceo",
+      "founder brand building",
     ],
     summary:
       "A LinkedIn and Instagram presence for founders and leaders that connects them with the right audience and positions them clearly in their market.",
