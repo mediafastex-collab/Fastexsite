@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { clients, brands, founders, roughly } from "@/data/clients";
+import { clients, founders, roughly, BRANDS_SERVED } from "@/data/clients";
 import ClientMark from "@/components/ClientMark";
 
 /**
@@ -189,7 +189,7 @@ export default function ClientMarquee() {
     <section ref={ref} className="client-marquee" aria-labelledby="cm-label">
       <div className="container cm-head reveal">
         <p id="cm-label" className="cm-label">
-          Trusted by {roughly(brands.length)} brands and{" "}
+          Trusted by {BRANDS_SERVED} brands and{" "}
           {roughly(founders.length)} founders
         </p>
         <p className="cm-practices">

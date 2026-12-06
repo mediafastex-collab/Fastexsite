@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { site, founder } from "@/data/site";
 import { industries, engagement } from "@/data/industries";
-import { services } from "@/data/services";
+import { pillars } from "@/data/services";
 import Hl from "@/components/Hl";
 import { portfolioStats } from "@/data/caseStudies";
 import SocialIcon from "@/components/SocialIcon";
@@ -10,21 +10,22 @@ import BookCall from "@/components/BookCall";
 const SITE = "https://www.fastexmedia.com";
 
 export const metadata = {
-  title: "About Fastex Media | Global B2B Lead Generation Agency",
+  title: "About Fastex Media | Full-Service Marketing & Lead Generation Agency",
   description:
-    "Fastex Media is a B2B lead generation agency founded in June 2025, working with clients worldwide. Our approach, our principles and who we build for.",
+    "Fastex Media is a full-service marketing and lead generation agency founded in June 2025, working with growing businesses worldwide. Our approach, our principles and who we build for.",
   keywords: [
+    "full service marketing agency",
     "b2b lead generation agency",
-    "global b2b marketing agency",
+    "digital marketing agency surat",
     "international b2b lead generation",
     "about fastex media",
     "aagam shah fastex media",
   ],
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Fastex Media | B2B Lead Generation Agency",
+    title: "About Fastex Media | Full-Service Marketing & Lead Generation Agency",
     description:
-      "Founded June 2025. A B2B-only lead generation agency building outbound systems that book qualified meetings.",
+      "Founded June 2025. One team for social media, ads, video, lead generation and personal brands, measured on leads.",
     url: "/about",
     type: "website",
       images: ["/og-image.jpg"],
@@ -34,18 +35,18 @@ export const metadata = {
 const beliefs = [
   {
     num: "01",
-    title: "B2B only",
-    copy: "We do not run D2C campaigns, and we do not pretend the same playbook works for both. Every system we build assumes a buying committee, a long cycle and a decision that has to be justified internally.",
+    title: "One team, one system",
+    copy: "Content, ads, video and outreach are planned together and run by one team, so nothing falls between agencies. A B2B buying committee and a consumer scrolling Instagram get different playbooks, built by the same people."
   },
   {
     num: "02",
-    title: "Meetings, not metrics",
-    copy: "Impressions, clicks and lead counts are easy to inflate. We report on qualified meetings booked and pipeline created, because those are the numbers that decide whether the engagement was worth it.",
+    title: "Leads, not likes",
+    copy: "Impressions, followers and clicks are easy to inflate. We report on leads, booked calls and customers, because those are the numbers that decide whether the engagement was worth it.",
   },
   {
     num: "03",
     title: "Honest about fit",
-    copy: "If outbound is the wrong move for you right now, we will say so on the first call. Taking an engagement we cannot win costs you a quarter and costs us a reference.",
+    copy: "If a channel is the wrong move for you right now, we will say so on the first call. Taking an engagement we cannot win costs you a quarter and costs us a reference.",
   },
 ];
 
@@ -73,7 +74,7 @@ export default function About() {
         email: site.email,
         telephone: "+91-9328680929",
         description:
-          "B2B lead generation agency building outbound systems that book qualified meetings.",
+          "Full-service marketing agency: social media, ads, video, lead generation and personal branding, measured on leads.",
         founder: {
           "@type": "Person",
           name: founder.name,
@@ -105,10 +106,10 @@ export default function About() {
             <span className="current">About Us</span>
           </div>
           <div className="section-label">About us</div>
-          <h1>A B2B lead generation agency, built for one job.</h1>
+          <h1>Your whole marketing team, built around one number.</h1>
           <p className="page-lede">
-            <Hl terms={["qualified B2B meetings"]}>
-              {"Fastex Media started in June 2025 with a narrow remit: build the outbound systems that put qualified B2B meetings in a sales calendar, every week, on purpose. No retainers for activity. No dashboards full of numbers nobody acts on."}
+            <Hl terms={["leads and customers"]}>
+              {"Fastex Media started in June 2025 building outbound systems that put qualified meetings in a sales calendar. Today we run the whole marketing job for growing businesses, social, ads, video, lead generation and personal brands, and measure all of it on the same number: leads and customers. No retainers for activity. No dashboards full of numbers nobody acts on."}
             </Hl>
           </p>
           <div className="hero-btns" style={{ display: "flex", gap: "1rem" }}>
@@ -160,11 +161,13 @@ export default function About() {
                 reputation, which is why most companies quietly give up on it.
               </p>
               <p>
-                Today we run performance marketing, LinkedIn, social media,
-                WhatsApp and cold email as a single system for B2B companies in
-                five sectors: IT and software, solar and renewable energy,
-                manufacturing, educational institutes and commercial real
-                estate. We work with clients across North America, Europe, the
+                Today we run social media, performance ads on Meta and Google,
+                AI video production, lead generation on LinkedIn, cold email
+                and WhatsApp, and personal brands as a single system, for
+                growing businesses and the founders behind them. We know five
+                sectors especially well: IT and software, solar and renewable
+                energy, manufacturing, educational institutes and commercial
+                real estate. We work with clients across North America, Europe, the
                 Middle East, Asia-Pacific and India, and we run campaigns in the
                 buyer&apos;s market, time zone and compliance regime rather than
                 ours.
@@ -202,8 +205,8 @@ export default function About() {
               </p>
               <p>
                 If you book a strategy call, it is Aagam you will be speaking
-                to. He will tell you plainly whether outbound is the right move
-                for your business right now, and what it will realistically
+                to. He will tell you plainly which channels are the right move
+                for your business right now, and what they will realistically
                 take.
               </p>
 
@@ -257,18 +260,14 @@ export default function About() {
         <div className="container">
           <div className="section-header reveal">
             <div className="section-label">What we do</div>
-            <h2>Six services, five sectors.</h2>
+            <h2>Five services, five sectors.</h2>
           </div>
 
           <div className="section-label">Services</div>
           <div className="pill-row">
-            {services.map((service) => (
-              <Link
-                key={service.slug}
-                href={`/services/${service.slug}`}
-                className="pill"
-              >
-                {service.navLabel}
+            {pillars.map((pillar) => (
+              <Link key={pillar.key} href={pillar.href} className="pill">
+                {pillar.title}
               </Link>
             ))}
           </div>

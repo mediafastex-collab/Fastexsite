@@ -46,7 +46,7 @@ function articleText(html) {
 }
 
 const summary =
-  "Fastex Media is a B2B-only lead generation agency. We build multi-channel outbound systems: performance marketing, LinkedIn, social media, WhatsApp and cold email: that book qualified sales meetings for business-to-business companies worldwide.";
+  "Fastex Media is a full-service marketing agency for SMBs and growing brands: social media marketing, performance ads on Facebook, Instagram and Google, AI video production, B2B lead generation (LinkedIn, cold email, WhatsApp) and personal brand building, run by one team as one system and measured on leads.";
 
 /* ------------------------------------------------------------------ */
 /* llms.txt — concise index                                            */
@@ -56,9 +56,9 @@ const llms = `# Fastex Media
 
 > ${summary}
 
-Founded ${site.founded} by ${founder.name} (${founder.role}). B2B only: we do
-not run direct-to-consumer campaigns. We work with clients worldwide and report
-on qualified meetings booked rather than impressions or lead counts.
+Founded ${site.founded} by ${founder.name} (${founder.role}). We work with
+clients worldwide and report on leads, booked calls and customers rather than
+impressions, followers or clicks.
 
 Contact: ${site.email} · ${site.phone}
 
@@ -70,6 +70,7 @@ ${services
       `- [${s.title}](${SITE}/services/${s.slug}/): ${s.summary}`
   )
   .join("\n")}
+- [Video Production](${SITE}/ai-videos/): 2D and 3D AI animation, explainers and short-form reels for brands.
 
 ## Industries
 
@@ -82,7 +83,7 @@ ${industries
 
 ## Company
 
-- [Home](${SITE}/): B2B lead generation systems that book qualified meetings.
+- [Home](${SITE}/): Full-service marketing measured on leads: social, ads, video, lead generation and personal brands.
 - [About Us](${SITE}/about/): Founded ${site.founded}. Team, approach and operating principles.
 - [Case Studies](${SITE}/work/): Client results across solar, SaaS, real estate, education and manufacturing.
 - [Pricing](${SITE}/pricing/): Engagement models and what they include.

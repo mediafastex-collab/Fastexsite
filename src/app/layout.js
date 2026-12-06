@@ -16,19 +16,19 @@ const inter = Inter({
  */
 
 const DESCRIPTION =
-  "Global B2B lead generation agency. Multi-channel outbound systems across performance marketing, LinkedIn, WhatsApp and cold email that book qualified meetings.";
+  "Full-service marketing agency for growing businesses: social media marketing, Facebook, Instagram and Google ads, AI video production, B2B lead generation and personal branding, measured on leads.";
 
 const OG_IMAGE = {
   url: "/og-image.jpg",
   width: 1200,
   height: 630,
-  alt: "Fastex Media: B2B lead generation that books meetings",
+  alt: "Fastex Media: full-service marketing and lead generation agency",
   type: "image/jpeg",
 };
 
 export const metadata = {
   title: {
-    default: "B2B Lead Generation Agency | Fastex Media",
+    default: "Full-Service Marketing & Lead Generation Agency | Fastex Media",
     template: "%s",
   },
   description: DESCRIPTION,
@@ -44,7 +44,7 @@ export const metadata = {
     languages: { "x-default": "/", en: "/" },
   },
   openGraph: {
-    title: "B2B Lead Generation Agency | Fastex Media",
+    title: "Full-Service Marketing & Lead Generation Agency | Fastex Media",
     description: DESCRIPTION,
     url: "https://www.fastexmedia.com/",
     siteName: "Fastex Media",
@@ -54,7 +54,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "B2B Lead Generation Agency | Fastex Media",
+    title: "Full-Service Marketing & Lead Generation Agency | Fastex Media",
     description: DESCRIPTION,
     site: "@shahaagamn",
     creator: "@shahaagamn",
@@ -133,7 +133,7 @@ const siteSchema = {
       },
       image: `${SITE}/og-image.jpg`,
       description:
-        "Global B2B lead generation agency. Outbound systems for IT and software, solar, manufacturing, education and real estate that book qualified meetings.",
+        "Full-service marketing agency for SMBs and growing brands. Social media marketing, performance ads on Meta and Google, AI video production, B2B lead generation on LinkedIn, cold email and WhatsApp, and personal branding.",
       slogan: "Design. Scale. Dominate.",
       foundingDate: "2025-06",
       founder: { "@id": `${SITE}/#aagam-shah` },
@@ -142,22 +142,24 @@ const siteSchema = {
       address: {
         "@type": "PostalAddress",
         streetAddress:
-          "10th Floor, The Junomoneta Tower, Besides Rajhans Cinema, Adajan, Hazira Road",
+          "Kalp Business Center, Citylight",
         addressLocality: "Surat",
         addressRegion: "Gujarat",
-        postalCode: "394510",
+        postalCode: "395007",
         addressCountry: "IN",
       },
       areaServed: { "@type": "Place", name: "Worldwide" },
       knowsAbout: [
-        "B2B lead generation",
+        "Social media marketing",
         "Performance marketing",
+        "Facebook and Instagram advertising",
+        "Google Ads",
+        "AI video production",
+        "B2B lead generation",
         "LinkedIn lead generation",
         "Cold email outreach",
         "WhatsApp Business API marketing",
-        "B2B social media marketing",
-        "Appointment setting",
-        "Email deliverability",
+        "Personal branding",
       ],
       contactPoint: {
         "@type": "ContactPoint",
@@ -212,7 +214,7 @@ const siteSchema = {
       url: SITE,
       name: "Fastex Media",
       description:
-        "Global B2B lead generation agency. Outbound systems that book qualified sales meetings.",
+        "Full-service marketing agency: social media, ads, video, lead generation and personal branding, measured on leads.",
       publisher: { "@id": `${SITE}/#organization` },
       inLanguage: "en",
     },

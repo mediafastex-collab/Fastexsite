@@ -6,11 +6,12 @@
  * sits whole inside the same square frame, over a soft blurred copy of
  * itself, so the cards line up without cutting anyone out of their picture.
  */
-export default function FounderShowcase({ founders, label, heading, intro, border = true }) {
+export default function FounderShowcase({ founders, label, heading, intro, border = true, id }) {
   if (!founders.length) return null;
 
   return (
     <section
+      id={id}
       className="section-padding founder-showcase"
       style={border ? { borderTop: "1px solid var(--border-color)" } : undefined}
     >

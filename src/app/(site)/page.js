@@ -1,313 +1,120 @@
 import Link from "next/link";
-import { industries } from "@/data/industries";
-import { services } from "@/data/services";
-import { portfolioStats, testimonials } from "@/data/caseStudies";
-import { site } from "@/data/site";
-import HeroFlow from "@/components/HeroFlow";
-import BookCall from "@/components/BookCall";
-import ClientMarquee from "@/components/ClientMarquee";
-import Hl from "@/components/Hl";
-import ReelStage from "@/components/ReelStage";
+import { pillars } from "@/data/services";
+import { portfolioStats } from "@/data/caseStudies";
+import { railWork, shootFilms } from "@/data/work";
 import { aiVideos } from "@/data/aiVideos";
+import ClientMarquee from "@/components/ClientMarquee";
+import ReelStage from "@/components/ReelStage";
+import StudioHero from "@/components/studio/StudioHero";
+import WorkRail from "@/components/studio/WorkRail";
+import ScrollText from "@/components/studio/ScrollText";
+import ServiceList from "@/components/studio/ServiceList";
+import StudioClose from "@/components/studio/StudioClose";
+import FilmCards from "@/components/studio/FilmCards";
+import QuietCost from "@/components/studio/QuietCost";
 
+/**
+ * The homepage, designed like a studio site: few things on screen at once,
+ * large type, real work at large size, and motion that responds to the
+ * visitor. Styles live under "STUDIO HOME" at the end of globals.css.
+ */
 
-const process = [
-  {
-    num: "01",
-    title: "Map the market",
-    copy: "We define the accounts worth winning, then build a verified data set of the people who actually sign.",
-    highlights: ["verified data set"],
-  },
-  {
-    num: "02",
-    title: "Build the system",
-    copy: "Multi-channel sequences, deliverability infrastructure and deep personalization, assembled as one machine.",
-    highlights: ["assembled as one machine"],
-  },
-  {
-    num: "03",
-    title: "Scale what converts",
-    copy: "Every reply is tracked. We double down on the channels producing pipeline and cut the ones that don't.",
-    highlights: ["Every reply is tracked"],
-  },
+/** Five creatives for the hero fan, one per client, the strongest in the middle. */
+const heroCards = [
+  "/work/dream-immigration/01.webp",
+  "/work/reformiqo/01.webp",
+  "/work/qbits/01.webp",
+  "/work/11za/09.webp",
+  "/work/spacepartner/03.webp",
 ];
 
-const capabilities = [
-  "Performance Marketing",
-  "LinkedIn Lead Generation",
-  "Social Media Marketing",
-  "WhatsApp Marketing",
-  "Cold Email Marketing",
-  "Lead Research",
-  "Appointment Setting",
-];
+/** A real piece of work behind each service. */
+const pillarVideo = {
+  "video-production": "/videos/films/cowberry-loop.mp4",
+};
+const pillarImage = {
+  "social-media-marketing": "/work/11za/06.webp",
+  "performance-marketing": "/work/dream-immigration/05.webp",
+  "video-production": "/videos/films/cowberry-loop.webp",
+  "lead-generation": "/work/qbits-whatsapp/02.webp",
+  "personal-branding": "/assets/clients/founders/kriya-doshi.webp",
+};
 
 export default function Home() {
   return (
     <>
-      {/* ---------- HERO ---------- */}
-      <section className="hero">
-        <div className="container hero-content hero-anim">
-          {/* Names both practices before the headline, so a first-time
-              visitor knows what we do without scrolling. */}
-          <div className="eyebrow hero-eyebrow">
-            B2B Lead Generation &nbsp;·&nbsp; Founder Personal Branding
-          </div>
-          <h1>
-            Your brand. Your <span className="accent">next chapter</span>.
-          </h1>
-          <p>
-            <Hl terms={["discover it, trust it, and choose it"]}>
-              {"You've put a lot into building your business. Let's help more people discover it, trust it, and choose it."}
-            </Hl>
-          </p>
-          <div className="hero-btns" style={{ display: "flex", gap: "1rem" }}>
-            <BookCall>Book a Free Strategy Call</BookCall>
-            <Link href="/work" className="btn btn-outline">
-              See Case Studies
-            </Link>
-          </div>
-          <div className="hero-stats">
-            {portfolioStats.map((stat) => (
-              <div key={stat.label}>
-                <div className="stat-value">{stat.value}</div>
-                <div className="stat-label">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
+      <StudioHero cards={heroCards} />
 
-        <HeroFlow />
-
-      </section>
-
-      {/* ---------- PROOF: CLIENTS ----------
-          Directly under the hero, so a first-time visitor sees who already
-          works with us before being asked to read about what we do. */}
       <ClientMarquee />
 
-      {/* ---------- WHO WE ARE ----------
-          Same heading and statement as before. The giant wordmark repeated
-          the logo; the statement is what does the work, so it now leads. */}
-      <section className="section-padding about-band">
-        <div className="container about-grid">
-          <div className="section-label reveal">Who we are</div>
-          <div className="about-body reveal">
-            <h2 className="about-name">
-              Fastex <span className="mark">Media</span>
-            </h2>
-            <p className="about-statement">
-              <Hl terms={["qualified meetings"]}>
-                {"A B2B lead generation agency. We build the outbound systems that put qualified meetings in your sales calendar, every week, on purpose, in the sectors we know."}
-              </Hl>
-            </p>
-            <p className="about-also">
-              <Hl terms={["a personal brand on LinkedIn"]}>
-                {"And for founders, a personal brand on LinkedIn that the right people find, follow and remember."}
-              </Hl>
-            </p>
-          </div>
-        </div>
-      </section>
+      <WorkRail items={railWork} />
 
-      {/* ---------- SERVICES ----------
-          A ruled list rather than a card grid: a list reads faster when the
-          differences between rows are the point. Founder personal branding
-          is one of the services, listed with the rest. */}
-      <section
-        className="section-padding"
-        style={{ borderTop: "1px solid var(--border-color)" }}
-      >
+      {/* ---------- STATEMENT ---------- */}
+      <section className="xs">
         <div className="container">
-          <div className="section-header reveal">
-            <div className="section-label">Capabilities</div>
-            <h2>Six services. One system.</h2>
-            <p>
-              Lead generation and founder brands, run together and reported on
-              what they produce: qualified conversations.
-            </p>
-          </div>
-
-          <ul className="svc-list">
-            {services.map((service, i) => (
-              <li key={service.slug}>
-                <Link
-                  href={`/services/${service.slug}`}
-                  className="svc-row reveal"
-                  style={{ transitionDelay: `${i * 0.05}s` }}
-                >
-                  <span className="svc-num">{service.num}</span>
-                  <h3 className="svc-title">{service.title}</h3>
-                  <p className="svc-copy">
-                    <Hl terms={service.highlights}>{service.summary}</Hl>
-                  </p>
-                  <span className="svc-cta">
-                    View service <span aria-hidden="true">→</span>
-                  </span>
-                </Link>
-              </li>
+          <div className="x-label">Why Fastex</div>
+          <ScrollText
+            text="Most brands hire one agency for content, another for ads and a freelancer for outreach. We run all of it as one team, and measure every part on the leads it brings."
+            accent={["one", "team", "leads"]}
+          />
+          <dl className="xs-stats">
+            {portfolioStats.map((s) => (
+              <div key={s.label}>
+                <dt>{s.value}</dt>
+                <dd>{s.label}</dd>
+              </div>
             ))}
-          </ul>
+          </dl>
         </div>
       </section>
 
-      {/* ---------- AI VIDEOS ----------
-          The newest service, shown with the work itself on a dark stage
-          (ReelStage, design/projection-room.md). */}
+      {/* ---------- COST OF STAYING QUIET ---------- */}
+      <QuietCost />
+
+      {/* ---------- SERVICES ---------- */}
+      <section className="xv">
+        <div className="container">
+          <div className="xv-head">
+            <div className="x-label">What we do</div>
+            <h2 className="x-h2">
+              Five services. <em className="ital">One</em> system.
+            </h2>
+          </div>
+          <ServiceList items={pillars.map((p) => ({ ...p, image: pillarImage[p.key], video: pillarVideo[p.key] }))} />
+        </div>
+      </section>
+
+      {/* ---------- SHOOT & EDIT ---------- */}
+      <section className="fs">
+        <div className="container fs-inner">
+          <div className="fs-copy">
+            <div className="x-label">Video production · Shoot &amp; edit</div>
+            <h2 className="x-h2">
+              Films we <em className="ital">shot</em> and edited.
+            </h2>
+            <p>
+              Client story films for Reformiqo, with two of their customers. Script, shoot, edit,
+              subtitles and motion graphics, all by our team.
+            </p>
+          </div>
+          <FilmCards films={shootFilms} />
+        </div>
+      </section>
+
+      {/* ---------- AI VIDEOS ---------- */}
       <ReelStage
         videos={aiVideos}
-        label="AI video production · New"
+        label="Video production · New"
         heading="Stories, set in motion."
-        intro="2D and 3D AI animation for brands: explainers, product animation and character-led reels, made with AI and finished by people."
+        intro="2D and 3D AI animation for brands, made with AI and finished by people."
       >
         <Link href="/ai-videos" className="rs-more">
           Explore AI videos <span aria-hidden="true">→</span>
         </Link>
       </ReelStage>
 
-      {/* ---------- TESTIMONIALS ---------- */}
-      <section
-        className="section-padding"
-        style={{ borderTop: "1px solid var(--border-color)" }}
-      >
-        <div className="container">
-          <div className="section-header reveal">
-            <div className="section-label">Client love</div>
-            <h2>4.9 out of 5.</h2>
-            <p>Average client satisfaction across active accounts.</p>
-          </div>
-
-          <div className="quote-grid">
-            {testimonials.map((item, i) => (
-              <figure
-                key={item.name}
-                className="quote-card reveal"
-                style={{ transitionDelay: `${i * 0.08}s` }}
-              >
-                <div className="quote-stars" aria-label="5 out of 5 stars">
-                  ★★★★★
-                </div>
-                <blockquote>{item.quote}</blockquote>
-                <figcaption>
-                  <span className="quote-avatar" aria-hidden="true">
-                    {item.initials}
-                  </span>
-                  <span>
-                    <span className="quote-name">{item.name}</span>
-                    <span className="quote-role">{item.role}</span>
-                  </span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- PROCESS ---------- */}
-      <section
-        className="section-padding"
-        style={{ borderTop: "1px solid var(--border-color)" }}
-      >
-        <div className="container">
-          <div className="section-header reveal">
-            <div className="section-label">How We Work</div>
-            <h2>Three moves. One machine.</h2>
-          </div>
-
-          <div className="process-list">
-            {process.map((step, i) => (
-              <div
-                key={step.num}
-                className="process-row reveal"
-                style={{ transitionDelay: `${i * 0.08}s` }}
-              >
-                <div className="process-num">{step.num}</div>
-                <h3>{step.title}</h3>
-                <p>
-                  <Hl terms={step.highlights}>{step.copy}</Hl>
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- INDUSTRIES ----------
-          Five sectors in five columns, so the row is always full. Numbered
-          rather than emoji: emoji read as consumer, not as a B2B firm. */}
-      <section
-        className="section-padding"
-        style={{ borderTop: "1px solid var(--border-color)" }}
-      >
-        <div className="container">
-          <div className="section-header reveal">
-            <div className="section-label">Specialisation</div>
-            <h2>Industries we work in.</h2>
-            <p>
-              We already know who signs, what they object to and how long the
-              cycle runs.
-            </p>
-          </div>
-
-          <div className="ind-grid">
-            {industries.map((industry, i) => (
-              <Link
-                key={industry.slug}
-                href={`/industries/${industry.slug}`}
-                className="ind-card reveal"
-                style={{ transitionDelay: `${i * 0.05}s` }}
-              >
-                <span className="ind-num">{String(i + 1).padStart(2, "0")}</span>
-                <h3>{industry.name}</h3>
-                <div className="card-tagline">{industry.tagline}</div>
-                <span className="card-link">
-                  View sector <span aria-hidden="true">→</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- CAPABILITY MARQUEE ---------- */}
-      <div className="marquee" aria-hidden="true">
-        <div className="marquee-track">
-          {[0, 1].map((pass) => (
-            <div className="marquee-group" key={pass}>
-              {capabilities.map((item) => (
-                <span className="marquee-item" key={item}>
-                  {item}
-                </span>
-              ))}
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* ---------- CLOSING CTA ---------- */}
-      <section
-        className="section-padding cta"
-        style={{
-          borderTop: "1px solid var(--border-color)",
-          paddingBottom: "10rem",
-        }}
-      >
-        <div className="container">
-          <div className="cta-inner reveal">
-            <h2>Design. Scale. Dominate.</h2>
-            <p className="cta-sub">
-              <Hl terms={["ninety days"]}>
-                {"Tell us where you want the pipeline to be in ninety days. We'll build the system that gets you there."}
-              </Hl>
-            </p>
-            <BookCall>Book a Free Strategy Call</BookCall>
-            <div className="cta-contacts">
-              <a href={`mailto:${site.email}`}>{site.email}</a>
-              <a href={site.phoneHref}>{site.phone}</a>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* ---------- CLOSING ---------- */}
+      <StudioClose />
     </>
   );
 }

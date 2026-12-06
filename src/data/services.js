@@ -1,60 +1,138 @@
 /**
  * Single source of truth for the service line-up.
- * The order here is the order shown everywhere on the site.
+ *
+ * `services` holds every service page (/services/[slug]). The site presents
+ * them as five pillars (`pillars`, below): Lead Generation is a hub page with
+ * LinkedIn, WhatsApp and cold email as its channels (`parent`), and Video
+ * Production lives at /ai-videos rather than under /services.
+ *
+ * Creator & Influencer Marketing is planned as a sixth pillar but is not
+ * published yet: add it here once there is a campaign to show.
  */
 
 export const services = [
   {
     num: "01",
-    slug: "performance-marketing",
+    slug: "social-media-marketing",
     // Phrases marked with <Hl> wherever this service's copy appears.
     highlights: [
-      "qualified B2B pipeline",
-      "demand capture for in-market accounts",
-      "the accounts worth winning",
+      "the obvious choice",
+      "proof, personality and useful content",
     ],
-    navLabel: "Performance Marketing",
-    title: "Performance Marketing",
-    h1: "Performance marketing measured in pipeline, not impressions.",
-    metaTitle: "B2B Performance Marketing Agency | Fastex Media",
+    navLabel: "Social Media Marketing",
+    title: "Social Media Marketing",
+    h1: "Social media that makes you the obvious choice before anyone enquires.",
+    metaTitle: "Social Media Marketing Agency: Instagram, LinkedIn & Facebook | Fastex Media",
     metaDescription:
-      "B2B performance marketing on LinkedIn, Google and Meta. Campaigns built around qualified pipeline and cost per booked meeting, not clicks or vanity leads.",
+      "Social media marketing for growing brands on Instagram, Facebook, LinkedIn and YouTube. Content strategy, reels, carousels and weekly publishing that build trust and bring enquiries.",
     keywords: [
-      "b2b performance marketing agency",
-      "linkedin ads agency",
-      "b2b paid media",
-      "cost per qualified meeting",
-      "b2b ppc agency",
+      "social media marketing agency",
+      "instagram marketing agency",
+      "social media management services",
+      "b2b social media marketing agency",
+      "linkedin content agency",
+      "content marketing agency india",
     ],
     summary:
-      "Paid acquisition on LinkedIn, Google and Meta built around qualified B2B pipeline, not clicks, impressions or vanity leads.",
+      "Content on Instagram, Facebook, LinkedIn and YouTube that makes your brand the obvious choice when a customer starts looking.",
     detail:
-      "B2B buying cycles are long, committee-driven and rarely close on first touch. We structure paid media around that reality: demand capture for in-market accounts, demand generation for the 95% that aren't ready yet, and retargeting that stays present across the whole evaluation window.",
+      "Before anyone calls you, they look you up. They scroll your Instagram, read your LinkedIn and check your last few posts. We build the content engine that shapes what they find: proof, personality and useful content, planned around your customers and published every week, on the platforms where they actually spend time.",
     problem: {
-      heading: "Most B2B ad budgets are optimised for the wrong number.",
-      body: "Platforms optimise for what they can see: clicks, form fills, cost per lead. None of those pay salaries. When the reporting stops at lead volume, spend drifts towards the cheapest audiences, which are almost never the accounts worth winning.",
+      heading: "Your customer checks you out long before they contact you.",
+      body: "By the time an enquiry arrives, the customer has already looked you up. If the last post is four months old and the feed is festival greetings, you have answered a question they were quietly asking. Most business accounts post often and say nothing.",
       points: [
-        "Cost per lead falling while cost per closed deal quietly rises",
-        "Budget spent on job titles that cannot approve a purchase",
-        "Landing pages written for consumers, sent to a buying committee",
-        "No feedback loop from CRM, so the algorithm never learns what a good lead looks like",
+        "Festival posts and office photos where your expertise should be",
+        "No proof: no client stories, results or behind-the-scenes",
+        "A feed that goes quiet for months whenever work gets busy",
+        "The same post copied to every platform, made for none of them",
       ],
     },
     deliverables: [
-      "ICP, firmographic and job-title targeting maps",
-      "LinkedIn Ads, Google Search and Meta campaign builds",
-      "Offer and landing page architecture for B2B intent",
-      "Lead-quality scoring fed back into ad optimisation",
-      "Pipeline and cost-per-qualified-meeting reporting",
+      "Brand positioning, content pillars and a monthly content calendar",
+      "Reels, short videos, carousels and static posts",
+      "Platform-native content for Instagram, Facebook, LinkedIn and YouTube",
+      "Captions, hashtags and a design system that looks like you",
+      "Community management: comments, DMs and engagement",
+      "Monthly reporting on reach, followers, saves and enquiries",
     ],
     faqs: [
       {
-        q: "What budget do we need to start?",
-        a: "Enough to gather signal inside a reasonable window. Below roughly $2,000 to $2,500 a month in LinkedIn ad spend, data comes in too slowly to optimise against and you are better off putting that money into outbound first. We will tell you which of the two we would spend it on.",
+        q: "Which platforms should we be on?",
+        a: "Not all of them. For most consumer and local brands Instagram carries the weight, with Facebook alongside. For B2B it is usually LinkedIn. We pick one or two where your customers demonstrably spend time and do those properly, rather than posting badly everywhere.",
       },
       {
-        q: "Why report on meetings instead of leads?",
-        a: "Because lead count is the number easiest to make look good. Doubling form fills while halving meeting quality is a straightforward thing to do accidentally. We wire your CRM back into campaign reporting so the optimisation target is a booked, qualified meeting.",
+        q: "How long before social media brings enquiries?",
+        a: "Usually three to six months before organic content contributes meaningfully, and it compounds after that. It is slower than ads and cheaper over time. If you need enquiries this month, pair it with performance ads rather than waiting on it.",
+      },
+      {
+        q: "Do you shoot the content or do we?",
+        a: "Both work. We script, design and edit; reels can come from footage your team shoots on a phone with our shot list, from a shoot day, or from our AI video team. We will suggest the mix that fits your budget and how often you want to post.",
+      },
+      {
+        q: "How do you measure something this indirect?",
+        a: "Honestly. We track reach, follower quality, saves, shares, profile visits and the enquiries that mention your content, plus a question on your sales calls asking how they found you. Anyone claiming precise revenue attribution for organic social is guessing with more confidence than the data supports.",
+      },
+    ],
+  },
+
+  {
+    num: "02",
+    slug: "performance-marketing",
+    // Phrases marked with <Hl> wherever this service's copy appears.
+    highlights: [
+      "leads and sales, not clicks",
+      "Facebook, Instagram and Google",
+      "the customers worth winning",
+    ],
+    navLabel: "Performance Ads",
+    title: "Performance Ads",
+    h1: "Facebook, Instagram and Google ads measured in leads, not likes.",
+    metaTitle: "Performance Marketing Agency: Meta & Google Ads | Fastex Media",
+    metaDescription:
+      "Performance marketing on Facebook, Instagram and Google Ads, plus LinkedIn Ads for B2B. Campaigns built around cost per lead, booked calls and sales, not clicks or reach.",
+    keywords: [
+      "performance marketing agency",
+      "facebook and instagram ads agency",
+      "google ads agency",
+      "meta ads agency india",
+      "b2b performance marketing agency",
+      "linkedin ads agency",
+    ],
+    summary:
+      "Paid ads on Facebook, Instagram and Google, plus LinkedIn for B2B, built around leads and sales, not clicks or impressions.",
+    detail:
+      "Each platform does a different job. Google catches people already searching for what you sell. Facebook and Instagram create demand with creative people stop for, and retarget everyone who showed interest. LinkedIn reaches the exact job titles a B2B deal needs. We plan them together, test creative every week, and move budget to whatever brings the customers worth winning.",
+    problem: {
+      heading: "Most ad budgets are optimised for the wrong number.",
+      body: "Platforms optimise for what they can see: clicks, reach, form fills. None of those pay salaries. When reporting stops at likes and lead volume, spend drifts towards the cheapest audiences and the weakest leads, and nobody notices until sales asks where the good ones went.",
+      points: [
+        "Cost per lead falling while cost per sale quietly rises",
+        "The same tired creative running for months until results fade",
+        "Boosted posts instead of campaigns built around a real offer",
+        "No feedback from sales or the CRM, so the algorithm never learns what a good lead looks like",
+      ],
+    },
+    deliverables: [
+      "Audience, offer and funnel plan across platforms",
+      "Facebook and Instagram (Meta) ads: lead forms, WhatsApp and website campaigns",
+      "Google Ads: Search, Performance Max and YouTube",
+      "LinkedIn Ads for B2B decision-makers",
+      "Ad creative, copy and landing pages, tested every week",
+      "Pixel, conversion tracking and CRM feedback set up",
+      "Reporting on cost per lead, booked calls and sales",
+    ],
+    faqs: [
+      {
+        q: "Which platform should we start with?",
+        a: "Wherever your customers already are and how they buy. If people search for what you sell, Google usually comes first. If you need to create demand or sell something visual, Facebook and Instagram. If a sale needs a specific job title to sign, LinkedIn. We recommend one or two to start and add more once they pay back.",
+      },
+      {
+        q: "What budget do we need to start?",
+        a: "Enough to gather signal inside a reasonable window. That differs by platform and market: LinkedIn needs far more per lead than Meta, for example. We will tell you on the strategy call what a sensible test budget looks like for your goal, and whether your money would work harder in another channel first.",
+      },
+      {
+        q: "Why report on leads and sales instead of clicks?",
+        a: "Because clicks and reach are the numbers easiest to make look good. Doubling form fills while halving lead quality is a straightforward thing to do by accident. We connect your CRM or sales feedback to campaign reporting, so the target is a real lead, a booked call or a sale.",
       },
       {
         q: "Do you run the ads on our accounts or yours?",
@@ -62,14 +140,83 @@ export const services = [
       },
       {
         q: "How long before performance stabilises?",
-        a: "Expect four to six weeks of learning before cost per meeting settles, and longer in categories with small addressable audiences. Anyone quoting a stable cost per acquisition in week one is describing a spreadsheet, not a campaign.",
+        a: "Expect four to six weeks of learning and creative testing before cost per lead settles, and longer in markets with small audiences. Anyone quoting a stable cost per acquisition in week one is describing a spreadsheet, not a campaign.",
       },
     ],
   },
 
   {
-    num: "02",
+    num: "04",
+    slug: "lead-generation",
+    // The hub: its own page, with LinkedIn, WhatsApp and cold email as the
+    // channels under it. Clients shown are those of all three.
+    children: ["linkedin-marketing", "whatsapp-marketing", "email-marketing"],
+    highlights: [
+      "qualified meetings in your sales calendar",
+      "one system",
+      "named decision-makers",
+    ],
+    navLabel: "Lead Generation",
+    title: "Lead Generation",
+    h1: "B2B lead generation that puts qualified meetings in your calendar.",
+    metaTitle: "B2B Lead Generation Agency: LinkedIn, Cold Email & WhatsApp | Fastex Media",
+    metaDescription:
+      "B2B lead generation across LinkedIn outreach, cold email and WhatsApp marketing, run as one system that books qualified meetings with named decision-makers.",
+    keywords: [
+      "b2b lead generation agency",
+      "lead generation services",
+      "outbound lead generation",
+      "appointment setting agency",
+      "linkedin lead generation",
+      "cold email agency",
+      "whatsapp marketing agency",
+    ],
+    summary:
+      "LinkedIn outreach, cold email and WhatsApp, run as one system that puts qualified meetings in your sales calendar.",
+    detail:
+      "We start with who you want to sell to, build a verified list of the people who actually sign, and reach them on the channels they answer: a researched LinkedIn conversation, a cold email that earns a reply, a WhatsApp follow-up that keeps the deal moving. Every reply is handled the same day and every qualified lead is booked straight into your calendar, so the channels work as one system instead of three tools.",
+    problem: {
+      heading: "More leads is easy. More meetings with buyers is not.",
+      body: "Most lead generation sells volume: thousands of contacts, hundreds of messages, a spreadsheet of names nobody calls. Buyers ignore the generic pitch, replies sit unanswered for days, and the sales team stops trusting anything marketing sends them.",
+      points: [
+        "Lists bought by job title, with no reason to reach out now",
+        "One channel doing all the work while the others sit idle",
+        "Replies answered days later, after the buyer has moved on",
+        "Reporting on messages sent instead of meetings booked",
+      ],
+    },
+    deliverables: [
+      "Ideal customer profile and verified account and contact lists",
+      "LinkedIn outreach from warmed, human-paced profiles",
+      "Cold email with domains, warm-up and deliverability handled",
+      "WhatsApp Business API follow-ups, reminders and nurture",
+      "Same-day reply handling, qualification and appointment setting",
+      "Reporting on replies, meetings booked and pipeline",
+    ],
+    faqs: [
+      {
+        q: "Which channel works best?",
+        a: "Usually a combination. LinkedIn reaches senior buyers by name, cold email scales to a larger list, and WhatsApp keeps a warm lead moving between calls. We start with the one or two that fit your buyers and add the next once the first is producing meetings.",
+      },
+      {
+        q: "Do you just hand over a list of leads?",
+        a: "No. We run the outreach, handle the replies and book qualified meetings into your calendar, with notes on who they are and why they replied. A list is where the work starts, not what we deliver.",
+      },
+      {
+        q: "Is this only for B2B?",
+        a: "Outbound lead generation works best where you sell to businesses or to high-value buyers you can name. For consumer brands we usually generate leads with performance ads and WhatsApp instead, and we will say so on the call.",
+      },
+      {
+        q: "How soon do meetings start?",
+        a: "The first two to three weeks go on research, lists and setting up domains and profiles properly. Replies usually start in the first month, and the system improves every week after that as we learn which messages and segments convert.",
+      },
+    ],
+  },
+
+  {
+    num: "04",
     slug: "linkedin-marketing",
+    parent: "lead-generation",
     // Phrases marked with <Hl> wherever this service's copy appears.
     highlights: [
       "named decision-makers",
@@ -132,71 +279,9 @@ export const services = [
   },
 
   {
-    num: "03",
-    slug: "social-media-marketing",
-    // Phrases marked with <Hl> wherever this service's copy appears.
-    highlights: [
-      "the obvious choice",
-      "proof, point of view and category education",
-    ],
-    navLabel: "Social Media Marketing",
-    title: "Social Media Marketing",
-    h1: "B2B social media that gets you shortlisted before the enquiry.",
-    metaTitle: "B2B Social Media Marketing Agency | Fastex Media",
-    metaDescription:
-      "B2B social media marketing that builds category authority. Content pillars, weekly publishing and proof-led formats that make you the obvious shortlist choice.",
-    keywords: [
-      "b2b social media marketing agency",
-      "b2b content marketing",
-      "linkedin content agency",
-      "b2b brand awareness",
-      "thought leadership content",
-    ],
-    summary:
-      "Organic presence that makes your company the obvious choice when a business buyer finally starts shortlisting vendors.",
-    detail:
-      "Before a B2B deal starts, the buying committee has already read your LinkedIn page, checked your last twelve posts and formed an opinion. We build the content engine that shapes that opinion: proof, point of view and category education, published consistently.",
-    problem: {
-      heading: "Your buyer checks you out long before they contact you.",
-      body: "By the time an enquiry arrives, the committee has already looked you up. If the last post is four months old and the feed is festival greetings, you have answered a question they were quietly asking. Most B2B social accounts publish often and say nothing.",
-      points: [
-        "Festival posts and office photos where category expertise should be",
-        "No proof: no case studies, no numbers, no client outcomes published",
-        "A feed that goes quiet for months whenever delivery gets busy",
-        "Content written for peers and competitors rather than for buyers",
-      ],
-    },
-    deliverables: [
-      "Company page positioning and content pillars",
-      "Weekly content calendar across LinkedIn, X and YouTube",
-      "Case study, proof and product-education formats",
-      "Design system for carousels, clips and static posts",
-      "Engagement routines that reach target accounts",
-      "Monthly reporting on reach, profile visits and inbound conversations",
-    ],
-    faqs: [
-      {
-        q: "How long before organic content produces enquiries?",
-        a: "Three to six months before it contributes meaningfully, and it compounds after that. Organic is the slowest channel we run and the cheapest one over time. If you need meetings this quarter, pair it with outbound rather than waiting on it.",
-      },
-      {
-        q: "How do you measure something this indirect?",
-        a: "Imperfectly, and we say so. We track reach, profile visits, follower quality and inbound conversations that cite content, plus a question on your discovery calls asking how they found you. Anyone claiming precise revenue attribution for organic social is guessing with more confidence than the data supports.",
-      },
-      {
-        q: "Do we need to be on every platform?",
-        a: "No, and trying is how most B2B teams end up posting nothing well. For almost every B2B client, LinkedIn carries the weight. We add a second channel only when your buyers demonstrably spend time there.",
-      },
-      {
-        q: "Who supplies the subject-matter expertise?",
-        a: "You do, in about an hour a month. We run structured sessions with your technical or delivery people and turn that into a content bank. Without that input the output reads generic, and generic is what your buyer is already scrolling past.",
-      },
-    ],
-  },
-
-  {
     num: "04",
     slug: "whatsapp-marketing",
+    parent: "lead-generation",
     // Phrases marked with <Hl> wherever this service's copy appears.
     highlights: [
       "Official WhatsApp Business API",
@@ -258,8 +343,9 @@ export const services = [
   },
 
   {
-    num: "05",
+    num: "04",
     slug: "email-marketing",
+    parent: "lead-generation",
     // Phrases marked with <Hl> wherever this service's copy appears.
     highlights: [
       "reaches the inbox",
@@ -321,48 +407,50 @@ export const services = [
     ],
   },
   {
-    num: "06",
+    num: "05",
     slug: "personal-branding",
     // Phrases marked with <Hl> wherever this service's copy appears.
     highlights: [
       "the right audience",
       "positions them clearly in their market",
-      "written in your voice",
+      "in your voice",
     ],
-    navLabel: "Founder Personal Branding",
-    title: "Founder Personal Branding",
-    h1: "Founder personal branding that makes the right people know your name.",
-    metaTitle: "Founder Personal Branding on LinkedIn | Fastex Media",
+    navLabel: "Personal Brand Building",
+    title: "Personal Brand Building",
+    h1: "Personal brand building that makes the right people know your name.",
+    metaTitle: "Personal Branding Agency for Founders: LinkedIn & Instagram | Fastex Media",
     metaDescription:
-      "Founder personal branding on LinkedIn. Positioning, a profile that reads like a point of view, and posts in your own voice that connect you with the right audience.",
+      "Personal brand building for founders and business leaders on LinkedIn and Instagram. Positioning, a profile that reads like a point of view, and posts and reels in your own voice.",
     keywords: [
+      "personal branding agency",
       "founder personal branding",
       "linkedin personal branding agency",
+      "instagram personal branding",
       "personal branding for founders",
       "linkedin ghostwriting for founders",
-      "ceo thought leadership linkedin",
     ],
     summary:
-      "A LinkedIn presence for founders that connects them with the right audience and positions them clearly in their market.",
+      "A LinkedIn and Instagram presence for founders and leaders that connects them with the right audience and positions them clearly in their market.",
     detail:
-      "In B2B, people buy from the person before they buy from the company, and most of them look the founder up first. We turn what you already know into a clear position, a profile that says it, and a steady stream of posts written in your voice, so the right people find you, follow you and start the conversation.",
+      "People buy from people, and most of them look the founder up first. We turn what you already know into a clear position, then show it where your audience is: LinkedIn for buyers, partners and hires, Instagram for reach and personality through reels and stories. Everything is made in your voice, so the right people find you, follow you and start the conversation.",
     problem: {
       heading: "Your expertise is real. Online, nobody can see it.",
-      body: "Most founders know more about their market than anyone they compete with, and their LinkedIn shows a job title and a post from last spring. The people they want to reach, buyers, partners, hires and investors, look them up and find nothing worth remembering.",
+      body: "Most founders know more about their market than anyone they compete with, and their LinkedIn shows a job title while their Instagram shows last year's holiday. The people they want to reach, customers, partners, hires and investors, look them up and find nothing worth remembering.",
       points: [
         "A profile that reads like a CV instead of a point of view",
         "Posting in bursts, then going quiet for months when work gets busy",
         "Generic content that could have come from any founder in any industry",
-        "Connections that grow in number but not in relevance",
+        "Followers that grow in number but not in relevance",
       ],
     },
     deliverables: [
       "Positioning: what you stand for and who it is for",
-      "Profile rewrite, from headline and banner to featured section",
+      "LinkedIn profile rewrite, from headline and banner to featured section",
+      "Instagram profile, highlights and a look that is recognisably yours",
       "Content pillars drawn from structured interviews with you",
-      "Posts written in your voice, approved by you before they go out",
+      "LinkedIn posts and carousels, Instagram reels and stories, in your voice",
       "Engagement routines that put you in front of the right audience",
-      "Monthly review of reach, profile visits and conversations started",
+      "Monthly review of reach, profile visits, followers and conversations started",
     ],
     faqs: [
       {
@@ -375,7 +463,11 @@ export const services = [
       },
       {
         q: "Is this the same as your LinkedIn lead generation?",
-        a: "No. Lead generation opens conversations with named buyers through outreach. Personal branding builds the reputation those buyers find when they look you up. They work well together, and they work on their own.",
+        a: "No. Lead generation opens conversations with named buyers through outreach from your company. Personal branding builds your own reputation, the one those buyers find when they look you up. They work well together, and they work on their own.",
+      },
+      {
+        q: "LinkedIn or Instagram: which one do I need?",
+        a: "It depends on who you want to reach. If your buyers, partners and hires are professionals, LinkedIn comes first. If you sell to consumers, build a community or want reach beyond your industry, Instagram earns its place. Many founders do both, with different content for each.",
       },
       {
         q: "How long before it makes a difference?",
@@ -387,3 +479,53 @@ export const services = [
 
 export const serviceBySlug = (slug) =>
   services.find((service) => service.slug === slug);
+
+/** The channels under a hub service, e.g. Lead Generation. */
+export const childServices = (slug) =>
+  services.filter((service) => service.parent === slug);
+
+const pillarFrom = (slug, extra = {}) => {
+  const s = serviceBySlug(slug);
+  return {
+    num: s.num,
+    key: s.slug,
+    title: s.title,
+    href: `/services/${s.slug}`,
+    summary: s.summary,
+    highlights: s.highlights,
+    ...extra,
+  };
+};
+
+/** The five pillars, in the order shown everywhere on the site. */
+export const pillars = [
+  pillarFrom("social-media-marketing", {
+    includes: [{ label: "Instagram" }, { label: "Facebook" }, { label: "LinkedIn" }, { label: "YouTube" }],
+  }),
+  pillarFrom("performance-marketing", {
+    includes: [
+      { label: "Facebook & Instagram ads" },
+      { label: "Google Ads" },
+      { label: "LinkedIn Ads" },
+    ],
+  }),
+  {
+    num: "03",
+    key: "video-production",
+    title: "Video Production",
+    href: "/ai-videos",
+    summary:
+      "Client films we script, shoot and edit, plus 2D and 3D AI animation and short-form reels for your brand.",
+    highlights: ["script, shoot and edit"],
+    includes: [{ label: "Shoot & edit" }, { label: "2D & 3D AI animation" }, { label: "Reels" }],
+  },
+  pillarFrom("lead-generation", {
+    includes: childServices("lead-generation").map((c) => ({
+      label: c.title.replace(/ (Marketing|Lead Generation)$/, ""),
+      href: `/services/${c.slug}`,
+    })),
+  }),
+  pillarFrom("personal-branding", {
+    includes: [{ label: "LinkedIn" }, { label: "Instagram" }],
+  }),
+];

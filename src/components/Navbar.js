@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { services } from "@/data/services";
+import { pillars } from "@/data/services";
 import { industries } from "@/data/industries";
 import BookCall from "@/components/BookCall";
 
@@ -12,11 +12,18 @@ const navItems = [
     num: "01",
     label: "Services",
     href: "/services",
-    children: services.map((service) => ({
-      label: service.navLabel,
-      href: `/services/${service.slug}`,
-      meta: service.num,
-    })),
+    // The five pillars; Lead Generation's channels sit indented under it.
+    children: pillars.flatMap((p) => [
+      { label: p.title, href: p.href, meta: p.num },
+      ...p.includes
+        .filter((sub) => sub.href)
+        .map((sub, i) => ({
+          label: sub.label,
+          href: sub.href,
+          meta: `${p.num}.${i + 1}`,
+          sub: true,
+        })),
+    ]),
   },
   { num: "02", label: "Case Studies", href: "/work" },
   { num: "03", label: "Founder Brands", href: "/founders" },
@@ -192,7 +199,7 @@ export default function Navbar() {
                         <Link
                           key={child.href}
                           href={child.href}
-                          className="dropdown-link"
+                          className={`dropdown-link${child.sub ? " is-sub" : ""}`}
                         >
                           <span className="dropdown-num">{child.meta}</span>
                           <span className="dropdown-label">{child.label}</span>

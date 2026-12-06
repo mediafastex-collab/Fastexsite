@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { services, serviceBySlug } from "@/data/services";
+import { services, serviceBySlug, childServices, pillars } from "@/data/services";
 import { industries, engagement } from "@/data/industries";
 import BookCall from "@/components/BookCall";
 import Hl from "@/components/Hl";
 import ClientShowcase from "@/components/ClientShowcase";
 import { clientsForService, founders } from "@/data/clients";
 import FounderShowcase from "@/components/FounderShowcase";
+import AdResults from "@/components/studio/AdResults";
 
 const SITE = "https://www.fastexmedia.com";
 
@@ -48,26 +49,27 @@ export default async function ServicePage({ params }) {
 
   if (!service) notFound();
 
+  // Lead Generation is a hub over its channels; a channel page sits under it.
+  const parent = service.parent ? serviceBySlug(service.parent) : null;
+  const channels = childServices(service.slug);
+  const trail = [
+    { name: "Home", path: "" },
+    { name: "Services", path: "/services" },
+    ...(parent ? [{ name: parent.title, path: `/services/${parent.slug}` }] : []),
+    { name: service.title, path: `/services/${service.slug}` },
+  ];
+
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: SITE },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Services",
-            item: `${SITE}/services`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: service.title,
-            item: `${SITE}/services/${service.slug}`,
-          },
-        ],
+        itemListElement: trail.map((crumb, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: crumb.name,
+          item: `${SITE}${crumb.path}`,
+        })),
       },
       {
         "@type": "Service",
@@ -107,9 +109,17 @@ export default async function ServicePage({ params }) {
             <span className="sep">/</span>
             <Link href="/services">Services</Link>
             <span className="sep">/</span>
+            {parent ? (
+              <>
+                <Link href={`/services/${parent.slug}`}>{parent.title}</Link>
+                <span className="sep">/</span>
+              </>
+            ) : null}
             <span className="current">{service.title}</span>
           </div>
-          <div className="eyebrow">Service {service.num}</div>
+          <div className="eyebrow">
+            {parent ? `Service ${parent.num} · ${parent.title}` : `Service ${service.num}`}
+          </div>
           <h1>{service.h1}</h1>
           <p className="page-lede">
             <Hl terms={service.highlights}>{service.summary}</Hl>
@@ -187,6 +197,52 @@ export default async function ServicePage({ params }) {
         </div>
       </section>
 
+      {/* ---------- CHANNELS (hub pages only) ---------- */}
+      {channels.length ? (
+        <section
+          className="section-padding"
+          style={{ borderTop: "1px solid var(--border-color)" }}
+        >
+          <div className="container">
+            <div className="section-header reveal">
+              <div className="section-label">The channels</div>
+              <h2>Three channels. One system.</h2>
+            </div>
+            <div className="industry-grid industry-grid--even">
+              {channels.map((c, i) => (
+                <Link
+                  key={c.slug}
+                  href={`/services/${c.slug}`}
+                  className="industry-card reveal"
+                  style={{ transitionDelay: `${i * 0.06}s` }}
+                >
+                  <div className="card-index">{`${service.num}.${i + 1}`}</div>
+                  <h3>{c.title}</h3>
+                  <p className="card-copy">
+                    <Hl terms={c.highlights}>{c.summary}</Hl>
+                  </p>
+                  <span className="card-link">
+                    View channel <span aria-hidden="true">→</span>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {/* ---------- META AD RESULTS (Performance Ads only) ---------- */}
+      {service.slug === "performance-marketing" ? (
+        <AdResults
+          label="Results · Meta ads"
+          heading={
+            <>
+              Real campaigns, real <em className="ital">cost per lead</em>.
+            </>
+          }
+        />
+      ) : null}
+
       {/* ---------- CLIENTS ----------
           Only clients our published copy ties to this service. */}
       {service.slug === "personal-branding" ? (
@@ -197,7 +253,7 @@ export default async function ServicePage({ params }) {
         />
       ) : (
         <ClientShowcase
-          clients={clientsForService(service.slug)}
+          clients={clientsForService(service.slug, ...channels.map((c) => c.slug))}
           label="Brands we've worked with"
           heading={`Brands we've run ${service.title} for.`}
         />
@@ -263,15 +319,11 @@ export default async function ServicePage({ params }) {
         <div className="container">
           <div className="section-label">Other services</div>
           <div className="pill-row">
-            {services
-              .filter((other) => other.slug !== service.slug)
-              .map((other) => (
-                <Link
-                  key={other.slug}
-                  href={`/services/${other.slug}`}
-                  className="pill"
-                >
-                  {other.navLabel}
+            {pillars
+              .filter((p) => p.key !== service.slug && p.key !== service.parent)
+              .map((p) => (
+                <Link key={p.key} href={p.href} className="pill">
+                  {p.title}
                 </Link>
               ))}
           </div>
@@ -305,8 +357,8 @@ export default async function ServicePage({ params }) {
           <div className="cta-inner reveal">
             <h2>Design. Scale. Dominate.</h2>
             <p className="cta-sub">
-              Tell us where you want the pipeline to be in ninety days. We&apos;ll
-              build the system that gets you there.
+              Tell us where you want the business to be in ninety days.
+              We&apos;ll build the system that gets you there.
             </p>
             <BookCall>Book a Free Strategy Call</BookCall>
             <div className="cta-contacts">

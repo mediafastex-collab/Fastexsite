@@ -5,6 +5,8 @@ import { breadcrumb, webPage, graph, SITE } from "@/lib/schema";
 import BookCall from "@/components/BookCall";
 import Hl from "@/components/Hl";
 import ReelStage from "@/components/ReelStage";
+import FilmCards from "@/components/studio/FilmCards";
+import { shootFilms } from "@/data/work";
 
 const TITLE = "AI Video Production: 2D & 3D Animation for Brands | Fastex Media";
 const DESCRIPTION =
@@ -81,6 +83,23 @@ export default function AiVideos() {
         heading="Videos we have made."
         intro="Press play to watch with sound. One plays at a time; the corner button opens it full screen."
       />
+
+      {/* ---------- SHOOT & EDIT ---------- */}
+      <section className="fs" id="shoot">
+        <div className="container fs-inner">
+          <div className="fs-copy">
+            <div className="x-label">Shoot &amp; edit</div>
+            <h2 className="x-h2">
+              Real people, <em className="ital">on camera</em>.
+            </h2>
+            <p>
+              Not everything is animation. These client story films for Reformiqo were scripted,
+              shot, edited, subtitled and finished with motion graphics by our team.
+            </p>
+          </div>
+          <FilmCards films={shootFilms} />
+        </div>
+      </section>
 
       {/* ---------- FORMATS ---------- */}
       <section

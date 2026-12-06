@@ -14,10 +14,10 @@ export const site = {
    */
   booking: "https://cal.id/fastexmedia/discovery-call-with-aagam",
   founded: "June 2025",
-  address:
-    "10th Floor, The Junomoneta Tower, Besides Rajhans Cinema, Adajan, Hazira Road, Surat, Gujarat 394510",
-  mapsUrl:
-    "https://maps.google.com/?q=10th%20floor%20The%20Junomoneta%20Tower%2C%20Besides%20Rajhans%20Cinema%2C%20Opposite%20PAL%20RTO%2C%20Adajan%2C%20Hazira%20Rd%2C%20Pal%20Gam%2C%20Surat%2C%20Gujarat%20394510",
+  /** The company brochure (our portfolio deck) offered for download. */
+  brochure: "/fastex-media-brochure.pdf",
+  address: "Kalp Business Center, Citylight, Surat, Gujarat 395007",
+  mapsUrl: "https://maps.google.com/?q=Kalp%20Business%20Center%2C%20Citylight%2C%20Surat%2C%20Gujarat",
 };
 
 export const founder = {

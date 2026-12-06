@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { industries, industryBySlug, engagement } from "@/data/industries";
 import BookCall from "@/components/BookCall";
 import Hl from "@/components/Hl";
-import ClientShowcase from "@/components/ClientShowcase";
+import SectorClients from "@/components/SectorClients";
 import { clientsForIndustry } from "@/data/clients";
 
 const SITE = "https://www.fastexmedia.com";
@@ -45,6 +45,8 @@ export default async function IndustryPage({ params }) {
   const industry = industryBySlug(slug);
 
   if (!industry) notFound();
+
+  const sectorClients = clientsForIndustry(industry.slug);
 
   const schema = {
     "@context": "https://schema.org",
@@ -118,6 +120,7 @@ export default async function IndustryPage({ params }) {
               See Case Studies
             </Link>
           </div>
+          <SectorClients clients={sectorClients} />
         </div>
       </section>
 
@@ -190,13 +193,6 @@ export default async function IndustryPage({ params }) {
           </div>
         </div>
       </section>
-
-      {/* ---------- CLIENTS ---------- */}
-      <ClientShowcase
-        clients={clientsForIndustry(industry.slug)}
-        label="Brands we've worked with"
-        heading="Brands in this sector we've worked with."
-      />
 
       {/* ---------- DELIVERABLES ---------- */}
       <section

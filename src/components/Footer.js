@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { industries } from "@/data/industries";
-import { services } from "@/data/services";
+import { pillars } from "@/data/services";
 import { site, socials } from "@/data/site";
 import SocialIcon from "@/components/SocialIcon";
 
@@ -15,8 +15,9 @@ export default function Footer() {
             Fastex Media.
           </Link>
           <p className="footer-blurb">
-            A B2B lead generation agency. We build the outbound systems that put
-            qualified meetings in your sales calendar.
+            A full-service marketing agency. Social media, ads, video, lead
+            generation and personal brands, run as one system and measured on
+            leads.
           </p>
 
           <div className="social-row">
@@ -34,14 +35,18 @@ export default function Footer() {
               </a>
             ))}
           </div>
+
+          <a href={site.brochure} download="Fastex-Media-Brochure.pdf" className="footer-brochure">
+            Download our brochure <span aria-hidden="true">↓</span>
+          </a>
         </div>
 
         <div className="footer-links">
           <div className="link-group">
             <h4>Services</h4>
-            {services.map((service) => (
-              <Link key={service.slug} href={`/services/${service.slug}`}>
-                {service.navLabel}
+            {pillars.map((pillar) => (
+              <Link key={pillar.key} href={pillar.href}>
+                {pillar.title}
               </Link>
             ))}
           </div>
@@ -85,7 +90,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <p>
           Copyright &copy; {currentYear} Fastex Media. All rights reserved.
-          Engineered for B2B scale.
+          Built for growth.
         </p>
         <nav className="footer-legal" aria-label="Legal">
           <Link href="/privacy-policy">Privacy Policy</Link>

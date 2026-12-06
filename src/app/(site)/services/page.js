@@ -1,19 +1,21 @@
 import Link from "next/link";
-import { services } from "@/data/services";
+import { pillars } from "@/data/services";
 import Hl from "@/components/Hl";
 import { engagement } from "@/data/industries";
 import { breadcrumb, webPage, graph } from "@/lib/schema";
 import BookCall from "@/components/BookCall";
 
+const TITLE = "Marketing Services: Social, Ads, Video & Lead Generation | Fastex Media";
+const DESCRIPTION =
+  "Social media marketing, Facebook, Instagram and Google ads, AI video production, B2B lead generation and personal branding: five services run as one system and measured on leads.";
+
 export const metadata = {
-  title: "B2B Marketing Services | Fastex Media",
-  description:
-    "Performance marketing, LinkedIn lead generation, social media, WhatsApp and cold email: five B2B channels run as one system that books qualified meetings.",
+  title: TITLE,
+  description: DESCRIPTION,
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "B2B Marketing Services | Fastex Media",
-    description:
-      "Five B2B channels run as one system: performance marketing, LinkedIn, social media, WhatsApp and cold email.",
+    title: TITLE,
+    description: DESCRIPTION,
     url: "/services",
     type: "website",
       images: ["/og-image.jpg"],
@@ -26,16 +28,15 @@ const SITE = "https://www.fastexmedia.com";
 // carries the context once at the top.
 const listSchema = {
   "@type": "ItemList",
-  name: "B2B Marketing Services",
-  description:
-    "Five B2B marketing channels run as one lead generation system, plus founder personal branding.",
-  numberOfItems: services.length,
-  itemListElement: services.map((service, i) => ({
+  name: "Fastex Media marketing services",
+  description: DESCRIPTION,
+  numberOfItems: pillars.length,
+  itemListElement: pillars.map((pillar, i) => ({
     "@type": "ListItem",
     position: i + 1,
-    name: service.title,
-    description: service.summary,
-    url: `${SITE}/services/${service.slug}/`,
+    name: pillar.title,
+    description: pillar.summary,
+    url: `${SITE}${pillar.href}/`,
   })),
 };
 
@@ -43,9 +44,8 @@ const pageSchema = graph(
   webPage({
     path: "/services",
     type: "CollectionPage",
-    name: "B2B Marketing Services | Fastex Media",
-    description:
-      "Five B2B marketing channels run as one system: performance marketing, LinkedIn, social media, WhatsApp and cold email.",
+    name: TITLE,
+    description: DESCRIPTION,
   }),
   breadcrumb([
     { name: "Home", path: "/" },
@@ -69,10 +69,10 @@ export default function Services() {
             <span className="current">Services</span>
           </div>
           <div className="section-label">Capabilities</div>
-          <h1>Six services. Run as one system.</h1>
+          <h1>Five services. Run as one system.</h1>
           <p className="page-lede">
-            <Hl terms={["one machine", "qualified meetings booked"]}>
-              {"Channels fail in isolation. A reply on LinkedIn that nobody follows up on WhatsApp is a lost deal; an ad budget with no outbound behind it is a rented audience. We run them as one machine, and report on the only number that matters: qualified meetings booked."}
+            <Hl terms={["one machine", "leads and customers"]}>
+              {"Channels fail in isolation. A reel that goes viral with no ad behind it fades in a day; an ad that brings a lead nobody follows up on WhatsApp is a lost sale. We run social, ads, video, lead generation and personal brands as one machine, and report on the numbers that matter: leads and customers."}
             </Hl>
           </p>
           <div className="hero-btns" style={{ display: "flex", gap: "1rem" }}>
@@ -86,19 +86,26 @@ export default function Services() {
 
       <section className="section-padding" style={{ paddingTop: "3rem" }}>
         <div className="container">
-          <div className="industry-grid industry-grid--even">
-            {services.map((service, i) => (
+          <div className="industry-grid industry-grid--even pillar-grid">
+            {pillars.map((pillar, i) => (
               <Link
-                key={service.slug}
-                href={`/services/${service.slug}`}
+                key={pillar.key}
+                href={pillar.href}
                 className="industry-card reveal"
                 style={{ transitionDelay: `${i * 0.06}s` }}
               >
-                <div className="card-index">{service.num}</div>
-                <h3>{service.title}</h3>
+                <div className="card-index">{pillar.num}</div>
+                <h3>{pillar.title}</h3>
                 <p className="card-copy">
-                  <Hl terms={service.highlights}>{service.summary}</Hl>
+                  <Hl terms={pillar.highlights}>{pillar.summary}</Hl>
                 </p>
+                <span className="svc-includes">
+                  {pillar.includes.map((inc) => (
+                    <span key={inc.label} className="svc-tag">
+                      {inc.label}
+                    </span>
+                  ))}
+                </span>
                 <span className="card-link">
                   View service <span aria-hidden="true">→</span>
                 </span>
@@ -144,8 +151,8 @@ export default function Services() {
           <div className="cta-inner reveal">
             <h2>Design. Scale. Dominate.</h2>
             <p className="cta-sub">
-              Tell us where you want the pipeline to be in ninety days. We&apos;ll
-              build the system that gets you there.
+              Tell us where you want the business to be in ninety days.
+              We&apos;ll build the system that gets you there.
             </p>
             <BookCall>Book a Free Strategy Call</BookCall>
             <div className="cta-contacts">

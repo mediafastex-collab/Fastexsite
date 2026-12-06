@@ -1,30 +1,27 @@
 import Link from "next/link";
-import {
-  portfolioStats,
-  featuredCases,
-  testimonials,
-} from "@/data/caseStudies";
-import { brands, founders, roughly } from "@/data/clients";
+import { portfolioStats, testimonials } from "@/data/caseStudies";
+import { allCases } from "@/data/work";
+import { founders, BRANDS_SERVED } from "@/data/clients";
 import FounderShowcase from "@/components/FounderShowcase";
-import Hl from "@/components/Hl";
 import ClientGrid from "@/components/ClientGrid";
-import ClientMark from "@/components/ClientMark";
+import BookCall from "@/components/BookCall";
+import StudioClose from "@/components/studio/StudioClose";
+import AdResults from "@/components/studio/AdResults";
 import { site } from "@/data/site";
 import { breadcrumb, webPage, graph } from "@/lib/schema";
-import BookCall from "@/components/BookCall";
 
 export const metadata = {
-  title: "Case Studies & Client Results | Fastex Media",
+  title: "Case Studies & Client Work | Fastex Media",
   description:
-    "Real B2B campaigns and outcomes across solar, SaaS, real estate, education and manufacturing. The lead generation systems we built and what they produced.",
+    "Social media, ads, WhatsApp and LinkedIn work for brands in solar, SaaS, education and manufacturing. See the creatives and the numbers.",
   alternates: { canonical: "/work" },
   openGraph: {
-    title: "Case Studies & Client Results | Fastex Media",
+    title: "Case Studies & Client Work | Fastex Media",
     description:
-      "Real B2B campaigns and outcomes across solar, SaaS, real estate, education and manufacturing.",
+      "Social media, ads, WhatsApp and LinkedIn work for brands in solar, SaaS, education and manufacturing.",
     url: "/work",
     type: "website",
-      images: ["/og-image.jpg"],
+    images: ["/og-image.jpg"],
   },
 };
 
@@ -32,9 +29,9 @@ const pageSchema = graph(
   webPage({
     path: "/work",
     type: "CollectionPage",
-    name: "Case Studies & Client Results | Fastex Media",
+    name: "Case Studies & Client Work | Fastex Media",
     description:
-      "B2B campaigns and outcomes across solar, SaaS, real estate, education and manufacturing.",
+      "Social media, ads, WhatsApp and LinkedIn work for brands in solar, SaaS, education and manufacturing.",
   }),
   breadcrumb([
     { name: "Home", path: "/" },
@@ -43,177 +40,149 @@ const pageSchema = graph(
   {
     "@type": "ItemList",
     name: "Client Case Studies",
-    numberOfItems: featuredCases.length,
-    itemListElement: featuredCases.map((c, i) => ({
+    numberOfItems: allCases.length,
+    itemListElement: allCases.map((c, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      name: c.title || c.client || `Case study ${i + 1}`,
+      name: c.client,
+      url: `${site.url}/work/${c.slug}/`,
     })),
   }
 );
 
+const Title = ({ parts }) => (
+  <>
+    {parts[0]}
+    <em className="ital">{parts[1]}</em>
+    {parts[2]}
+  </>
+);
+
+/** Three images for a case card: the feed cover, or the founder's screenshots. */
+const coverOf = (c) => (c.cover ? c.cover.map((n) => c.feed[n]) : c.images);
+
 export default function Work() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: pageSchema }}
-      />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: pageSchema }} />
 
       {/* ---------- HERO ---------- */}
-      <section className="page-hero">
+      <section className="wk-hero">
         <div className="container">
-          <div className="breadcrumb">
-            <Link href="/">Home</Link>
-            <span className="sep">/</span>
-            <span className="current">Case Studies</span>
+          <div className="x-label">Case studies · 2026</div>
+          <h1 className="wk-title">
+            Work that <em className="ital">went live</em>.
+          </h1>
+          <div className="wk-row">
+            <p className="wk-sub">
+              Feeds, ads, WhatsApp campaigns and founder brands we run every week. Pick a brand
+              to see the full case.
+            </p>
+            <div className="wk-actions">
+              <BookCall>Book a strategy call</BookCall>
+              <a href={site.brochure} download="Fastex-Media-Brochure.pdf" className="wk-link">
+                Download brochure <span aria-hidden="true">↓</span>
+              </a>
+            </div>
           </div>
-          <div className="section-label">Featured portfolio</div>
-          <h1>Results that speak.</h1>
-          <p className="page-lede">
-            <Hl terms={["Real campaigns, real outcomes."]}>
-              {"Real campaigns, real outcomes. Here's what we've built for brands like yours."}
-            </Hl>
-          </p>
-          <div className="hero-btns" style={{ display: "flex", gap: "1rem" }}>
-            <BookCall>Book a Free Strategy Call</BookCall>
-            <Link href="/pricing" className="btn btn-outline">
-              View Pricing
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- PORTFOLIO STATS ---------- */}
-      <section style={{ paddingBottom: "2rem" }}>
-        <div className="container">
-          <div className="proof-band">
-            {portfolioStats.map((stat) => (
-              <div key={stat.label}>
-                <div className="stat-value">{stat.value}</div>
-                <div className="stat-label">{stat.label}</div>
+          <dl className="wk-stats">
+            {portfolioStats.map((s) => (
+              <div key={s.label}>
+                <dt>{s.value}</dt>
+                <dd>{s.label}</dd>
               </div>
             ))}
-          </div>
+          </dl>
         </div>
       </section>
 
-      {/* ---------- FEATURED CASES ---------- */}
-      <section className="section-padding">
+      {/* ---------- CASES ---------- */}
+      <section className="wk-cases">
         <div className="container">
-          <div className="section-header reveal">
-            <div className="section-label">In depth</div>
-            <h2>A closer look.</h2>
-          </div>
-
-          <div className="case-list">
-            {featuredCases.map((item, i) => (
-              <article
-                key={item.client}
-                className="case-item reveal"
-                style={{ transitionDelay: `${i * 0.08}s` }}
+          <div className="wk-grid">
+            {allCases.map((c, i) => (
+              <Link
+                key={c.slug}
+                href={`/work/${c.slug}`}
+                className={`wk-card theme--${c.theme}${c.slug === "11za" ? " is-square" : ""}`}
               >
-                <div className="case-head">
-                  <span className="case-num">{item.num}</span>
-                  <span className="case-sector">{item.sector}</span>
+                <div className="wk-card-top">
+                  <span>{String(i + 1).padStart(2, "0")}</span>
+                  <span>{c.sector}</span>
                 </div>
-                {item.logo ? (
-                  <ClientMark client={item.logo} className="case-logo" />
-                ) : null}
-                <h3>{item.client}</h3>
-                <div className="case-service">{item.service}</div>
-
-                <div className="case-body">
-                  <div className="case-block">
-                    <div className="case-label">Challenge</div>
-                    <p>{item.challenge}</p>
-                  </div>
-                  <div className="case-block">
-                    <div className="case-label">Solution</div>
-                    <p>{item.solution}</p>
-                  </div>
-                  <div className="case-block">
-                    <div className="case-label">Outcome</div>
-                    <p>{item.outcome}</p>
-                  </div>
-                </div>
-
-                <div className="case-metrics">
-                  {item.metrics.map((metric) => (
-                    <div key={metric.label}>
-                      <div className="stat-value">{metric.value}</div>
-                      <div className="stat-label">{metric.label}</div>
-                    </div>
+                <div className="wk-card-art">
+                  {coverOf(c).map((src, k) => (
+                    <img
+                      key={src}
+                      src={src}
+                      alt={k === 1 ? `${c.client} work by Fastex Media` : ""}
+                      loading={i < 2 ? "eager" : "lazy"}
+                      decoding="async"
+                      style={{ "--k": k - 1 }}
+                    />
                   ))}
                 </div>
-              </article>
+                <div className="wk-card-foot">
+                  <div>
+                    <h2 className="wk-client">{c.client}</h2>
+                    <p className="wk-line">
+                      <Title parts={c.title} />
+                    </p>
+                  </div>
+                  <span className="wk-go" aria-hidden="true">
+                    ↗
+                  </span>
+                </div>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
-      {/* ---------- CLIENTS ----------
-          The full client list from src/data/clients.js, filterable by the
-          kind of work. It replaces the old project grid, so the names here
-          are the only client names on the page. */}
-      <section
-        className="section-padding"
-        style={{ borderTop: "1px solid var(--border-color)" }}
-      >
-        <div className="container">
-          <div className="section-header reveal">
-            <div className="section-label">Portfolio</div>
-            <h2>Brands we&apos;ve worked with.</h2>
-            <p>
-              {roughly(brands.length)} brands across lead generation,
-              performance marketing, social and go-to-market work.
-            </p>
-          </div>
+      {/* ---------- META AD RESULTS ---------- */}
+      <AdResults />
 
+      {/* ---------- ALL CLIENTS ---------- */}
+      <section className="wk-clients">
+        <div className="container">
+          <div className="wk-head">
+            <div className="x-label">Portfolio</div>
+            <h2 className="x-h2">
+              {BRANDS_SERVED} brands, <em className="ital">one</em> team.
+            </h2>
+          </div>
           <ClientGrid />
         </div>
       </section>
 
-      {/* ---------- FOUNDERS ----------
-          Personal branding clients are people, not companies: their own
-          section, with their full photographs. */}
       <FounderShowcase
+        id="founders"
         founders={founders}
         label="Founder personal branding"
         heading="Founders we've built brands for."
-        intro="Personal brands on LinkedIn that connect each founder with the right audience and position them clearly in their market."
+        intro="Personal brands on LinkedIn that connect each founder with the right audience."
       />
 
       {/* ---------- TESTIMONIALS ---------- */}
-      <section
-        className="section-padding"
-        style={{ borderTop: "1px solid var(--border-color)" }}
-      >
+      <section className="wk-quotes">
         <div className="container">
-          <div className="section-header reveal">
-            <div className="section-label">Client love</div>
-            <h2>4.9 out of 5.</h2>
-            <p>Average client satisfaction across active accounts.</p>
+          <div className="wk-head">
+            <div className="x-label">Client love</div>
+            <h2 className="x-h2">
+              4.9 out of <em className="ital">5</em>.
+            </h2>
           </div>
-
-          <div className="quote-grid">
-            {testimonials.map((item, i) => (
-              <figure
-                key={item.name}
-                className="quote-card reveal"
-                style={{ transitionDelay: `${i * 0.08}s` }}
-              >
-                <div className="quote-stars" aria-label="5 out of 5 stars">
-                  ★★★★★
-                </div>
-                <blockquote>{item.quote}</blockquote>
+          <div className="wk-quote-grid">
+            {testimonials.map((t) => (
+              <figure key={t.name} className="wk-quote">
+                <blockquote>“{t.quote}”</blockquote>
                 <figcaption>
-                  <span className="quote-avatar" aria-hidden="true">
-                    {item.initials}
+                  <span className="wk-quote-avatar" aria-hidden="true">
+                    {t.initials}
                   </span>
                   <span>
-                    <span className="quote-name">{item.name}</span>
-                    <span className="quote-role">{item.role}</span>
+                    <strong>{t.name}</strong>
+                    <span>{t.role}</span>
                   </span>
                 </figcaption>
               </figure>
@@ -222,29 +191,13 @@ export default function Work() {
         </div>
       </section>
 
-      {/* ---------- CTA ---------- */}
-      <section
-        className="section-padding cta"
-        style={{
-          borderTop: "1px solid var(--border-color)",
-          paddingBottom: "10rem",
-        }}
-      >
-        <div className="container">
-          <div className="cta-inner reveal">
-            <h2>Ready to be our next case study?</h2>
-            <p className="cta-sub">
-              Let&apos;s build a lead machine for your business. Book a free
-              strategy call today.
-            </p>
-            <BookCall>Book a Free Strategy Call</BookCall>
-            <div className="cta-contacts">
-              <a href={`mailto:${site.email}`}>{site.email}</a>
-              <a href={site.phoneHref}>{site.phone}</a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <StudioClose
+        title={
+          <>
+            Ready to be our <em className="ital">next case</em>?
+          </>
+        }
+      />
     </>
   );
 }

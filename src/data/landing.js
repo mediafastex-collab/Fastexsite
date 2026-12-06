@@ -23,7 +23,6 @@ export const landing = {
 
 /** Shown as plain text in the ticker. Do not add names without approval. */
 export const clientNames = [
-  "RecurPost",
   "Jashom Technologies",
   "Reformiqo",
   "Wowlez Media",

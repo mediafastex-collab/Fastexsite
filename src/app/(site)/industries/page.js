@@ -3,6 +3,8 @@ import { industries, engagement } from "@/data/industries";
 import { breadcrumb, webPage, graph } from "@/lib/schema";
 import BookCall from "@/components/BookCall";
 import Hl from "@/components/Hl";
+import ClientMark from "@/components/ClientMark";
+import { clientsForIndustry } from "@/data/clients";
 
 export const metadata = {
   title: "Industries We Specialise In | B2B Marketing | Fastex Media",
@@ -111,6 +113,13 @@ export default function Industries() {
                 <h3>{industry.name}</h3>
                 <div className="card-tagline">{industry.tagline}</div>
                 <p className="card-copy">{cardCopy[industry.slug]}</p>
+                {clientsForIndustry(industry.slug).length > 0 && (
+                  <div className="card-clients" aria-label="Clients in this sector">
+                    {clientsForIndustry(industry.slug).map((c) => (
+                      <ClientMark key={c.name} client={c} />
+                    ))}
+                  </div>
+                )}
                 <span className="card-link">
                   View sector <span aria-hidden="true">→</span>
                 </span>

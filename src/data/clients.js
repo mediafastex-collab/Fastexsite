@@ -414,13 +414,20 @@ const industryPages = {
 export const clientsForIndustry = (slug) =>
   clients.filter((c) => c.industry === industryPages[slug]);
 
-export const clientsForService = (slug) =>
-  clients.filter((c) => c.channels?.includes(slug));
+/** Clients we ran any of these services for (a hub passes its channels too). */
+export const clientsForService = (...slugs) =>
+  clients.filter((c) => slugs.some((slug) => c.channels?.includes(slug)));
 
 /**
  * Client counts said the way we say them: "20+", never "21". Rounds down to
  * the nearest ten from ten upwards, so the claim stays true as the list grows.
  */
+/**
+ * The brand count we publish, the same figure as the brochure ("25+ brands").
+ * Use this wherever the site says how many brands we have worked with.
+ */
+export const BRANDS_SERVED = "25+";
+
 export const roughly = (n) => (n >= 10 ? `${Math.floor(n / 10) * 10}+` : `${n}+`);
 
 /**
