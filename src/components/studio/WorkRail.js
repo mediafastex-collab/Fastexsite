@@ -12,7 +12,8 @@ import { clients } from "@/data/clients";
  * their real creatives fanned inside it. Founder cards (`person: true`)
  * show the founder's photo instead.
  *
- * On narrow screens and for reduced motion it is a plain swipeable row.
+ * Phones get the same pinned rail, with the heading above the cards.
+ * With reduced motion it is a plain swipeable row.
  */
 const Title = ({ parts }) => (
   <>
@@ -29,12 +30,11 @@ export default function WorkRail({ items }) {
   useEffect(() => {
     const section = sectionRef.current;
     const track = trackRef.current;
-    const wide = window.matchMedia("(min-width: 901px)");
     const still = window.matchMedia("(prefers-reduced-motion: reduce)");
     let raf = 0;
 
     const layout = () => {
-      if (!wide.matches || still.matches) {
+      if (still.matches) {
         section.style.height = "";
         track.style.transform = "";
         section.classList.remove("is-pinned");
@@ -79,6 +79,16 @@ export default function WorkRail({ items }) {
   return (
     <section id="work" className="wr" ref={sectionRef}>
       <div className="wr-sticky">
+        {/* Phones get the heading above a swipeable row; the in-track intro is hidden there. */}
+        <div className="wr-mhead container">
+          <div className="x-label">Selected work · 2026</div>
+          <div className="x-h2" role="heading" aria-level={2}>
+            Work that <em className="ital">went live</em>.
+          </div>
+          <div className="wr-mhint" aria-hidden="true">
+            Scroll <span>→</span>
+          </div>
+        </div>
         <div className="wr-track" ref={trackRef}>
           <div className="wr-intro">
             <div className="x-label">Selected work · 2026</div>

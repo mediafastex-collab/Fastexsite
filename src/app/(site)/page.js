@@ -73,15 +73,17 @@ export default function Home() {
 
       {/* ---------- SERVICES ---------- */}
       <section className="xv">
-        <div className="container">
-          <div className="xv-head">
-            <div className="x-label">What we do</div>
-            <h2 className="x-h2">
-              Five services. <em className="ital">One</em> system.
-            </h2>
-          </div>
-          <ServiceList items={pillars.map((p) => ({ ...p, image: pillarImage[p.key], video: pillarVideo[p.key] }))} />
-        </div>
+        <ServiceList
+          head={
+            <div className="xv-head">
+              <div className="x-label">What we do</div>
+              <h2 className="x-h2">
+                Five services. <em className="ital">One</em> system.
+              </h2>
+            </div>
+          }
+          items={pillars.map((p) => ({ ...p, image: pillarImage[p.key], video: pillarVideo[p.key] }))}
+        />
       </section>
 
       {/* ---------- SHOOT & EDIT ---------- */}
