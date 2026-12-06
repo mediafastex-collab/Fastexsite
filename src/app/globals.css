@@ -7183,8 +7183,10 @@ video.sp-img {
     flex-shrink: 0;
   }
   .xh-card {
-    --spread: 26vw;
-    width: 38vw;
+    /* Six cards: the middle pair (Qbits, Kriya) sit side by side, the next
+       pair peeks in from the edges, the outer pair stays off screen. */
+    --spread: 31vw;
+    width: 35vw;
     bottom: -24px;
   }
   .xs-stats {

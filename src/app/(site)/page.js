@@ -19,11 +19,12 @@ import QuietCost from "@/components/studio/QuietCost";
  * visitor. Styles live under "STUDIO HOME" at the end of globals.css.
  */
 
-/** Five creatives for the hero fan, one per client, the strongest in the middle. */
+/** Creatives for the hero fan, with Kriya (personal branding) beside Qbits in the middle. */
 const heroCards = [
   "/work/dream-immigration/01.webp",
   "/work/reformiqo/01.webp",
   "/work/qbits/01.webp",
+  "/assets/clients/founders/kriya-doshi.webp",
   "/work/11za/09.webp",
   "/work/spacepartner/03.webp",
 ];
