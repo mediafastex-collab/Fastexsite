@@ -14,7 +14,7 @@ export const metadata = {
       "Book a free 30-minute B2B strategy call. Email, phone and calendar below.",
     url: "/contact",
     type: "website",
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

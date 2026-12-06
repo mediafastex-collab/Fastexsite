@@ -33,13 +33,13 @@ export async function generateMetadata({ params }) {
       description: service.metaDescription,
       url,
       type: "website",
-      images: ["/og-image.jpg"],
+      images: ["/og/fastex-media-2026.jpg"],
     },
     twitter: {
       card: "summary_large_image",
       title: service.metaTitle,
       description: service.metaDescription,
-      images: ["/og-image.jpg"],    },
+      images: ["/og/fastex-media-2026.jpg"],    },
   };
 }
 

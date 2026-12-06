@@ -13,7 +13,7 @@ export const metadata = {
       "Pick a service, answer five quick questions, get custom pricing built around your goals.",
     url: "/pricing",
     type: "website",
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

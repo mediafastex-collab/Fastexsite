@@ -19,7 +19,7 @@ const DESCRIPTION =
   "Full-service marketing agency for growing businesses: social media marketing, Facebook, Instagram and Google ads, AI video production, B2B lead generation and personal branding, measured on leads.";
 
 const OG_IMAGE = {
-  url: "/og-image.jpg",
+  url: "/og/fastex-media-2026.jpg",
   width: 1200,
   height: 630,
   alt: "Fastex Media: full-service marketing and lead generation agency",
@@ -58,7 +58,7 @@ export const metadata = {
     description: DESCRIPTION,
     site: "@shahaagamn",
     creator: "@shahaagamn",
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
   icons: {
     icon: [
@@ -131,7 +131,7 @@ const siteSchema = {
         width: 512,
         height: 512,
       },
-      image: `${SITE}/og-image.jpg`,
+      image: `${SITE}/og/fastex-media-2026.jpg`,
       description:
         "Full-service marketing agency for SMBs and growing brands. Social media marketing, performance ads on Meta and Google, AI video production, B2B lead generation on LinkedIn, cold email and WhatsApp, and personal branding.",
       slogan: "Design. Scale. Dominate.",

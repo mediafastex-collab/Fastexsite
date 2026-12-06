@@ -28,13 +28,13 @@ export async function generateMetadata({ params }) {
       type: "article",
       publishedTime: post.date,
       authors: ["Aagam Shah"],
-      images: ["/og-image.jpg"],
+      images: ["/og/fastex-media-2026.jpg"],
     },
     twitter: {
       card: "summary_large_image",
       title: post.title,
       description: post.description,
-      images: ["/og-image.jpg"],
+      images: ["/og/fastex-media-2026.jpg"],
     },
   };
 }
@@ -64,7 +64,7 @@ function extractFaqs(body) {
 /** First image in the body, used as the article's representative image. */
 function leadImage(body) {
   const m = body.match(/<img[^>]+src="([^"]+)"/i);
-  return m ? m[1] : "/og-image.jpg";
+  return m ? m[1] : "/og/fastex-media-2026.jpg";
 }
 
 const longDate = (iso) =>

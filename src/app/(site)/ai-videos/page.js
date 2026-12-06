@@ -21,7 +21,7 @@ export const metadata = {
     description: DESCRIPTION,
     url: "/ai-videos",
     type: "website",
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

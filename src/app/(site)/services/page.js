@@ -18,7 +18,7 @@ export const metadata = {
     description: DESCRIPTION,
     url: "/services",
     type: "website",
-      images: ["/og-image.jpg"],
+      images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

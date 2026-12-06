@@ -17,7 +17,7 @@ export const metadata = {
       "B2B outbound systems built for IT & software, solar & renewable, manufacturing, education and commercial real estate.",
     url: "/industries",
     type: "website",
-      images: ["/og-image.jpg"],
+      images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

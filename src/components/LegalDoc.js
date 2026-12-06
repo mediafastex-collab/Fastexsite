@@ -12,7 +12,7 @@ export function legalMetadata(doc, description) {
     title,
     description,
     alternates: { canonical: doc.path },
-    openGraph: { title, description, url: doc.path, type: "website", images: ["/og-image.jpg"] },
+    openGraph: { title, description, url: doc.path, type: "website", images: ["/og/fastex-media-2026.jpg"] },
   };
 }
 

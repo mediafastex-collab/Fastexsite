@@ -19,13 +19,13 @@ export const metadata = {
     description: DESCRIPTION,
     url: landing.path,
     type: "website",
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
   twitter: {
     card: "summary_large_image",
     title: TITLE,
     description: DESCRIPTION,
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

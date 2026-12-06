@@ -28,7 +28,7 @@ export const metadata = {
       "Founded June 2025. One team for social media, ads, video, lead generation and personal brands, measured on leads.",
     url: "/about",
     type: "website",
-      images: ["/og-image.jpg"],
+      images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

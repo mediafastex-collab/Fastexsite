@@ -14,7 +14,7 @@ export const metadata = {
       "Practical writing on B2B lead generation, from campaigns we run every day.",
     url: "/blog",
     type: "website",
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
 };
 

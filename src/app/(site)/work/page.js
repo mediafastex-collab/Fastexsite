@@ -21,7 +21,7 @@ export const metadata = {
       "Social media, ads, WhatsApp and LinkedIn work for brands in solar, SaaS, education and manufacturing.",
     url: "/work",
     type: "website",
-    images: ["/og-image.jpg"],
+    images: ["/og/fastex-media-2026.jpg"],
   },
 };
 
