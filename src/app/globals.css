@@ -9085,7 +9085,10 @@ video.sp-img {
     padding-bottom: 0;
   }
   .wr.is-pinned .wr-card {
-    height: min(500px, calc(100svh - 300px));
+    height: min(450px, calc(100svh - 320px));
+  }
+  .wr.is-pinned .wr-mhint {
+    display: none;
   }
   .wr.is-pinned .wr-progress {
     left: 5%;
@@ -9194,10 +9197,10 @@ video.sp-img {
     position: sticky;
     top: 0;
     height: 100svh;
-    padding: 6rem 0 1.5rem;
+    padding: 4.5rem 0 1rem;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
+    justify-content: center;
     overflow: hidden;
   }
   .sp-pin.is-pinned .xv-head {

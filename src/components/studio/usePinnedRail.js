@@ -19,16 +19,32 @@ export default function usePinnedRail(sectionRef, trackRef, query) {
     const still = window.matchMedia("(prefers-reduced-motion: reduce)");
     let raf = 0;
 
-    const distance = () => Math.max(0, track.scrollWidth - track.parentElement.clientWidth);
+    // Measured from the last card's own position (not scrollWidth, which
+    // some mobile browsers over-report), so the row stops exactly at the
+    // last card with the same margin it started with.
+    const distance = () => {
+      const last = track.lastElementChild;
+      if (!last) return 0;
+      // Both rects carry the same transform, so their difference doesn't.
+      const pad = parseFloat(getComputedStyle(track).paddingRight) || 0;
+      const end = last.getBoundingClientRect().right - track.getBoundingClientRect().left + pad;
+      return Math.max(0, end - track.parentElement.clientWidth);
+    };
+
+    // The sticky frame is sized to the real visible height, so phones whose
+    // address bar shows and hides never leave a gap under the cards.
+    const sticky = section.firstElementChild;
 
     const layout = () => {
       if (!mq.matches || still.matches) {
         section.classList.remove("is-pinned");
         section.style.height = "";
+        sticky.style.height = "";
         track.style.transform = "";
         return;
       }
       section.classList.add("is-pinned");
+      sticky.style.height = `${window.innerHeight}px`;
       section.style.height = `${distance() + window.innerHeight}px`;
     };
 
@@ -63,6 +79,7 @@ export default function usePinnedRail(sectionRef, trackRef, query) {
       cancelAnimationFrame(raf);
       section.classList.remove("is-pinned");
       section.style.height = "";
+      sticky.style.height = "";
       track.style.transform = "";
     };
   }, [sectionRef, trackRef, query]);

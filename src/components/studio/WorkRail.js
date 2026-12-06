@@ -33,14 +33,18 @@ export default function WorkRail({ items }) {
     const still = window.matchMedia("(prefers-reduced-motion: reduce)");
     let raf = 0;
 
+    const sticky = section.querySelector(".wr-sticky");
     const layout = () => {
       if (still.matches) {
         section.style.height = "";
+        sticky.style.height = "";
         track.style.transform = "";
         section.classList.remove("is-pinned");
         return;
       }
       section.classList.add("is-pinned");
+      // Real visible height: phones' address bars change it as they scroll.
+      sticky.style.height = `${window.innerHeight}px`;
       const distance = track.scrollWidth - window.innerWidth;
       section.style.height = `${distance + window.innerHeight}px`;
     };
@@ -67,11 +71,15 @@ export default function WorkRail({ items }) {
     });
     ro.observe(track);
     window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
+    const onResize = () => {
+      layout();
+      update();
+    };
+    window.addEventListener("resize", onResize);
     return () => {
       ro.disconnect();
       window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
+      window.removeEventListener("resize", onResize);
       cancelAnimationFrame(raf);
     };
   }, []);
