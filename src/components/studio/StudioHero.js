@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import BookCall from "@/components/BookCall";
 import { site } from "@/data/site";
 
@@ -12,6 +12,63 @@ import { site } from "@/data/site";
  * Motion is written to CSS variables (--mx, --my, --sp) on the section, so
  * the work happens in CSS transforms; nothing re-renders.
  */
+/** The orange word in the headline: brand building on one side, the leads it brings on the other. */
+const ROTATE = [
+  "leads.",
+  "attention.",
+  "enquiries.",
+  "trust.",
+  "clients.",
+  "loyalty.",
+  "sales.",
+  "demand.",
+  "growth.",
+];
+
+/**
+ * Cycles through the words. Each word arrives letter by letter while the
+ * previous one lifts away, with a hand-drawn underline sweeping in beneath.
+ * With reduced motion it simply stays on the first word.
+ */
+function RotatingWord({ words }) {
+  const [i, setI] = useState(0);
+  const [prev, setPrev] = useState(null);
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let n = 0;
+    const id = setInterval(() => {
+      setPrev(n);
+      n = (n + 1) % words.length;
+      setI(n);
+    }, 2600);
+    return () => clearInterval(id);
+  }, [words]);
+
+  const letters = (w, cls) =>
+    [...w].map((ch, k) => (
+      <span key={k} className={cls} style={{ "--i": k }}>
+        {ch}
+      </span>
+    ));
+
+  return (
+    <span className="xh-rot">
+      {prev !== null ? (
+        <em className="ital xh-rot-word xh-rot-word--out" key={`o${prev}-${i}`}>
+          {letters(words[prev], "xh-rot-ch")}
+        </em>
+      ) : null}
+      <em className="ital xh-rot-word" key={`i${i}`}>
+        {letters(words[i], "xh-rot-ch")}
+        <svg className="xh-rot-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M3 9 C 50 3, 120 2, 197 7" pathLength="1" />
+        </svg>
+      </em>
+    </span>
+  );
+}
+
 export default function StudioHero({ cards }) {
   const ref = useRef(null);
 
@@ -47,24 +104,21 @@ export default function StudioHero({ cards }) {
     <section className="xh" ref={ref}>
       <div className="xh-glow" aria-hidden="true" />
       <div className="container xh-top">
-        <div className="xh-eyebrow">
-          <span className="xh-dot" aria-hidden="true" />
-          Your complete marketing partner · Content to customers
-        </div>
         <h1 className="xh-title">
-          <span className="xh-line">
-            <span>Your complete</span>
+          <span className="xh-sr">We build brands that bring leads, attention, enquiries, trust, clients, loyalty, sales, demand and growth.</span>
+          <span className="xh-line" aria-hidden="true">
+            <span>We build brands</span>
           </span>
-          <span className="xh-line">
+          <span className="xh-line xh-line--rot" aria-hidden="true">
             <span>
-              <em className="ital">marketing</em> team.
+              that bring <RotatingWord words={ROTATE} />
             </span>
           </span>
         </h1>
         <div className="xh-row">
           <p className="xh-sub">
-            Social, ads, video, lead generation and personal brands. One team, measured on leads,
-            not likes.
+            Content that makes people know you, and campaigns that make them call. Social, ads,
+            video, lead generation and personal brands under one roof.
           </p>
           <div className="xh-actions">
             <BookCall>Book a strategy call</BookCall>

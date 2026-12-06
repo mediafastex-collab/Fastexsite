@@ -6318,35 +6318,13 @@ html.booking-open {
   z-index: 2;
   padding-top: clamp(7rem, 15vh, 10rem);
 }
-.xh-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.7rem;
-  font-size: 0.74rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 600;
-}
-.xh-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent-bright);
-  box-shadow: 0 0 0 0 rgba(255, 102, 0, 0.6);
-  animation: xh-ping 2.4s infinite;
-}
-@keyframes xh-ping {
-  70% { box-shadow: 0 0 0 10px rgba(255, 102, 0, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(255, 102, 0, 0); }
-}
 .xh-title {
   font-family: var(--font-heading);
   font-weight: 400;
   font-size: clamp(3.4rem, 8.2vw, 8.6rem);
   line-height: 0.92;
   letter-spacing: -0.035em;
-  margin: 1.6rem 0 0;
+  margin: 0;
 }
 /* Each line rises out of a mask on load. */
 .xh-line {
@@ -8845,19 +8823,9 @@ video.sp-img {
   .xh-top {
     padding-top: 6.5rem;
   }
-  .xh-eyebrow {
-    font-size: 0.66rem;
-    letter-spacing: 0.14em;
-    line-height: 1.5;
-    align-items: flex-start;
-  }
-  .xh-dot {
-    margin-top: 0.35rem;
-    flex: 0 0 auto;
-  }
   .xh-title {
-    font-size: clamp(3rem, 15vw, 4.6rem);
-    margin-top: 1.2rem;
+    font-size: clamp(3rem, 14vw, 4.6rem);
+    margin-top: 0;
   }
   .xh-row {
     margin-top: 1.6rem;
@@ -9261,5 +9229,91 @@ video.sp-img {
     background: var(--accent-bright);
     transform-origin: left;
     transform: scaleX(var(--p, 0));
+  }
+}
+
+/* ---------- Hero: rotating headline word ---------- */
+.xh-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.xh-line--rot {
+  overflow: visible;
+}
+.xh-line--rot > span {
+  overflow: visible;
+}
+.xh-rot {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+.xh-rot-word {
+  position: relative;
+  display: inline-block;
+}
+.xh-rot-word--out {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+}
+.xh-rot-ch {
+  display: inline-block;
+  animation: xh-ch-in 0.7s var(--ease-x) both;
+  animation-delay: calc(var(--i) * 0.035s);
+}
+.xh-rot-word--out .xh-rot-ch {
+  animation: xh-ch-out 0.45s var(--ease-x) both;
+  animation-delay: calc(var(--i) * 0.02s);
+}
+@keyframes xh-ch-in {
+  from { opacity: 0; transform: translateY(0.55em) rotate(8deg); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+@keyframes xh-ch-out {
+  from { opacity: 1; transform: none; filter: blur(0); }
+  to { opacity: 0; transform: translateY(-0.45em) rotate(-6deg); filter: blur(6px); }
+}
+/* A hand-drawn stroke that sweeps under each new word. */
+.xh-rot-line {
+  position: absolute;
+  left: 2%;
+  bottom: -0.02em;
+  width: 92%;
+  height: 0.16em;
+  overflow: visible;
+}
+.xh-rot-line path {
+  fill: none;
+  stroke: var(--accent-bright);
+  stroke-width: 4;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0.55;
+  animation: xh-draw 0.9s 0.35s var(--ease-x) forwards;
+}
+@keyframes xh-draw {
+  to { stroke-dashoffset: 0; }
+}
+@media (max-width: 900px) {
+  /* Phones: the rotating word gets a line of its own, so nothing jumps. */
+  .xh-rot {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xh-rot-ch,
+  .xh-rot-line path {
+    animation: none;
+  }
+  .xh-rot-line path {
+    stroke-dashoffset: 0;
   }
 }
