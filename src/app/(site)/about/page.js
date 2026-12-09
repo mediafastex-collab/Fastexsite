@@ -127,7 +127,7 @@ export default function About() {
           <div className="proof-band">
             {portfolioStats.map((stat) => (
               <div key={stat.label}>
-                <div className="stat-value">{stat.value}</div>
+                <div className={`stat-value${stat.word ? " is-word" : ""}`}>{stat.value}</div>
                 <div className="stat-label">{stat.label}</div>
               </div>
             ))}

@@ -134,7 +134,7 @@ Area served: India (Surat, Ahmedabad, Vadodara, Mumbai, Pune, Bengaluru, Delhi N
 
 ## Results to date
 
-${portfolioStats.map((s) => `- ${s.value}: ${s.label}`).join("\n")}
+${portfolioStats.map((s) => (s.word ? `- ${s.label}` : `- ${s.value}: ${s.label}`)).join("\n")}
 
 ## How we work
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { pillars } from "@/data/services";
-import { BRANDS_SERVED } from "@/data/clients";
+import { portfolioStats } from "@/data/caseStudies";
 import { railWork, shootFilms } from "@/data/work";
 import { aiVideos } from "@/data/aiVideos";
 import ClientMarquee from "@/components/ClientMarquee";
@@ -26,14 +26,6 @@ const heroCards = [
   "/assets/clients/founders/kriya-doshi.webp",
   "/work/11za/09.webp",
   "/work/spacepartner/03.webp",
-];
-
-/** The homepage strip under "Why Fastex": one real number, then what we do. */
-const whyStats = [
-  { value: BRANDS_SERVED, label: "Brands served" },
-  { value: "Trust", label: "Brand building", word: true },
-  { value: "Leads", label: "Consistent lead generation", word: true },
-  { value: "Content", label: "Content creation", word: true },
 ];
 
 /** A real piece of work behind each service. */
@@ -72,7 +64,7 @@ export default function Home() {
             accent={["one", "team", "leads"]}
           />
           <dl className="xs-stats">
-            {whyStats.map((s) => (
+            {portfolioStats.map((s) => (
               <div key={s.label}>
                 <dt className={s.word ? "is-word" : undefined}>{s.value}</dt>
                 <dd>{s.label}</dd>

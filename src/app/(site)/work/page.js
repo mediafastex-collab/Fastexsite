@@ -88,7 +88,7 @@ export default function Work() {
           <dl className="wk-stats">
             {portfolioStats.map((s) => (
               <div key={s.label}>
-                <dt>{s.value}</dt>
+                <dt className={s.word ? "is-word" : undefined}>{s.value}</dt>
                 <dd>{s.label}</dd>
               </div>
             ))}
@@ -169,7 +169,7 @@ export default function Work() {
           <div className="wk-head">
             <div className="x-label">Client love</div>
             <h2 className="x-h2">
-              4.9 out of <em className="ital">5</em>.
+              In their <em className="ital">own</em> words.
             </h2>
           </div>
           <div className="wk-quote-grid">

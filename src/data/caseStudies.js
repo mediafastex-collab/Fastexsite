@@ -8,11 +8,12 @@ import { clients, BRANDS_SERVED } from "./clients.js";
  * itself lives in that file, not here.
  */
 
+/** One real number, then what we do. `word` entries are set in the accent italic. */
 export const portfolioStats = [
   { value: BRANDS_SERVED, label: "Brands Served" },
-  { value: "3X", label: "Average Lead Growth" },
-  { value: "60%", label: "Avg. CPL Reduction" },
-  { value: "4.9★", label: "Client Satisfaction" },
+  { value: "Trust", label: "Brand Building", word: true },
+  { value: "Leads", label: "Consistent Lead Generation", word: true },
+  { value: "Content", label: "Content Creation", word: true },
 ];
 
 /** The long-form studies. */

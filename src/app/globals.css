@@ -9509,7 +9509,7 @@ a.service-card {
   }
 }
 
-/* ---------- Custom cursor (mouse only; see components/Cursor.js) ---------- */
+/* ---------- Custom cursor: targeting reticle (see components/Cursor.js) ---------- */
 .cursor {
   display: none;
 }
@@ -9520,7 +9520,7 @@ a.service-card {
 .has-cursor * {
   cursor: none !important;
 }
-.has-cursor input,
+.has-cursor input:not([type="range"]),
 .has-cursor textarea,
 .has-cursor select,
 .has-cursor [contenteditable="true"] {
@@ -9545,60 +9545,57 @@ a.service-card {
   opacity: 0;
 }
 .cursor-dot {
-  width: 8px;
-  height: 8px;
-  margin: -4px 0 0 -4px;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
   border-radius: 50%;
   background: var(--accent-bright);
+  transition: opacity 0.3s, width 0.25s, height 0.25s, margin 0.25s;
+}
+.cursor-down .cursor-dot {
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
 }
 .cursor-ring {
-  width: 0;
-  height: 0;
+  width: 30px;
+  height: 30px;
 }
-/* The visible circle is a child, so it can scale without fighting the
-   translate the script writes to the ring itself. */
-.cursor-ring::before {
-  content: "";
+/* Four corner brackets. */
+.cursor-c {
   position: absolute;
-  left: -18px;
-  top: -18px;
-  width: 36px;
-  height: 36px;
+  width: 8px;
+  height: 8px;
+  border: 0 solid var(--accent-bright);
+  transition: width 0.3s var(--ease-x), height 0.3s var(--ease-x), border-color 0.3s;
+}
+.cursor-c--tl { left: 0; top: 0; border-left-width: 2px; border-top-width: 2px; border-top-left-radius: 3px; }
+.cursor-c--tr { right: 0; top: 0; border-right-width: 2px; border-top-width: 2px; border-top-right-radius: 3px; }
+.cursor-c--bl { left: 0; bottom: 0; border-left-width: 2px; border-bottom-width: 2px; border-bottom-left-radius: 3px; }
+.cursor-c--br { right: 0; bottom: 0; border-right-width: 2px; border-bottom-width: 2px; border-bottom-right-radius: 3px; }
+/* Locked on: longer brackets and a soft "scan" pulse. */
+.cursor-hot .cursor-c {
+  width: 14px;
+  height: 14px;
+  animation: cursor-lock 1.4s ease-in-out infinite;
+}
+@keyframes cursor-lock {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+.cursor-pulse {
+  position: fixed;
+  z-index: 10000;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
   border-radius: 50%;
-  border: 1.5px solid rgba(255, 102, 0, 0.55);
-  transition: transform 0.45s var(--ease-x), background 0.3s, border-color 0.3s;
+  border: 2px solid var(--accent-bright);
+  pointer-events: none;
+  animation: cursor-pulse 0.6s ease-out forwards;
 }
-.cursor-label {
-  position: absolute;
-  left: 0;
-  top: 0;
-  transform: translate(-50%, -50%) scale(0.4);
-  opacity: 0;
-  color: #fff;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  transition: transform 0.4s var(--ease-x), opacity 0.25s;
-}
-.cursor-hot .cursor-ring::before {
-  transform: scale(1.75);
-  background: var(--accent-bright);
-  border-color: var(--accent-bright);
-}
-.cursor-hot .cursor-label {
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1);
-}
-.cursor-hot .cursor-dot {
-  opacity: 0;
-}
-.cursor-down .cursor-ring::before {
-  transform: scale(0.8);
-}
-.cursor-hot.cursor-down .cursor-ring::before {
-  transform: scale(1.5);
+@keyframes cursor-pulse {
+  to { transform: scale(5); opacity: 0; }
 }
 .cursor-pop {
   position: fixed;
@@ -9606,7 +9603,7 @@ a.service-card {
   pointer-events: none;
   padding: 0.25rem 0.6rem;
   border-radius: 999px;
-  background: var(--ink, #111);
+  background: var(--accent-bright);
   color: #fff;
   font-size: 0.72rem;
   font-weight: 600;
@@ -9792,4 +9789,9 @@ a.service-card {
   margin: 0.4rem 0 0;
   font-size: 0.75rem;
   opacity: 0.75;
+}
+.stat-value.is-word,
+.wk-stats dt.is-word {
+  font-style: italic;
+  color: var(--accent-bright);
 }

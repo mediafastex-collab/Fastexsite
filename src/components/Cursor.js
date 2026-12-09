@@ -3,31 +3,27 @@
 import { useEffect, useRef } from "react";
 
 /**
- * A marketing-flavoured cursor for mouse users.
+ * A targeting reticle for mouse users, borrowed from the language of ads:
+ * we find the right audience and lock on.
  *
- * - An orange dot follows the pointer exactly; a ring eases behind it.
- * - Over links and buttons the ring opens up and shows a short label that
- *   fits the target: "Book" on booking buttons, "View" on work, "Read" on
- *   articles, "Go" anywhere else.
- * - Every click floats up a small "+1 lead", because that is the job.
+ * - A small orange dot follows the pointer exactly.
+ * - Four corner brackets ease behind it as a small reticle.
+ * - Over a link or button the brackets lock on: they slide out and frame
+ *   the element itself, the way an ad platform frames its target.
+ * - Every click sends out a pulse and floats up a small "+1 lead".
  *
- * Touch devices, keyboards and reduced-motion users get the normal cursor.
- * Text fields keep the system I-beam so typing feels normal.
+ * Touch devices and reduced-motion users get the normal cursor. Text fields
+ * keep the system I-beam so typing feels normal.
  */
 
-const LABELS = [
-  [".book-call, [data-booking], a[href*='cal.id']", "Book"],
-  ["a[href^='/work'], .wr-card", "View"],
-  ["a[href^='/blog']", "Read"],
-  ["a[href$='.pdf']", "Get"],
-];
-
 const POPS = ["+1 lead", "+1 lead", "+1 enquiry", "+1 call booked"];
+const SIZE = 30; // idle reticle, px
+const PAD = 8; // space between a locked element and the brackets
+const MAX_LOCK = 720; // bigger than this and we frame the pointer instead
 
 export default function Cursor() {
   const dot = useRef(null);
   const ring = useRef(null);
-  const label = useRef(null);
 
   useEffect(() => {
     const fine = window.matchMedia("(hover: hover) and (pointer: fine)");
@@ -37,14 +33,20 @@ export default function Cursor() {
     const root = document.documentElement;
     root.classList.add("has-cursor");
 
-    let x = -100, y = -100, rx = -100, ry = -100, raf = 0, shown = false;
+    let x = -100,
+      y = -100,
+      shown = false,
+      hot = null,
+      raf = 0;
+    // Reticle box: left, top, width, height.
+    const box = { l: -100, t: -100, w: SIZE, h: SIZE };
 
     const move = (e) => {
       x = e.clientX;
       y = e.clientY;
       if (!shown) {
-        rx = x;
-        ry = y;
+        box.l = x - SIZE / 2;
+        box.t = y - SIZE / 2;
         shown = true;
         root.classList.add("cursor-on");
       }
@@ -53,21 +55,11 @@ export default function Cursor() {
     const over = (e) => {
       const t = e.target;
       if (!(t instanceof Element)) return;
-      const typing = t.closest("input, textarea, select, [contenteditable='true']");
-      const hit = typing ? null : t.closest("a, button, summary, label, [role='button']");
+      const typing = t.closest("input:not([type='range']), textarea, select, [contenteditable='true']");
+      const hit = typing ? null : t.closest("a, button, summary, label, [role='button'], input[type='range']");
       root.classList.toggle("cursor-text", !!typing);
+      hot = hit;
       root.classList.toggle("cursor-hot", !!hit);
-      let text = "";
-      if (hit) {
-        text = "Go";
-        for (const [sel, word] of LABELS) {
-          if (hit.matches(sel) || hit.closest(sel)) {
-            text = word;
-            break;
-          }
-        }
-      }
-      if (label.current) label.current.textContent = text;
     };
 
     const leave = () => {
@@ -79,6 +71,13 @@ export default function Cursor() {
     const up = () => root.classList.remove("cursor-down");
 
     const pop = (e) => {
+      const pulse = document.createElement("span");
+      pulse.className = "cursor-pulse";
+      pulse.style.left = `${e.clientX}px`;
+      pulse.style.top = `${e.clientY}px`;
+      document.body.appendChild(pulse);
+      pulse.addEventListener("animationend", () => pulse.remove());
+
       const el = document.createElement("span");
       el.className = "cursor-pop";
       el.textContent = POPS[Math.floor(Math.random() * POPS.length)];
@@ -89,10 +88,35 @@ export default function Cursor() {
     };
 
     const tick = () => {
-      rx += (x - rx) * 0.18;
-      ry += (y - ry) * 0.18;
+      let tl = x - SIZE / 2,
+        tt = y - SIZE / 2,
+        tw = SIZE,
+        th = SIZE;
+      if (hot && hot.isConnected) {
+        const r = hot.getBoundingClientRect();
+        if (r.width <= MAX_LOCK && r.height <= MAX_LOCK && r.width > 0) {
+          tl = r.left - PAD;
+          tt = r.top - PAD;
+          tw = r.width + PAD * 2;
+          th = r.height + PAD * 2;
+        } else {
+          tl = x - SIZE;
+          tt = y - SIZE;
+          tw = th = SIZE * 2;
+        }
+      }
+      const k = 0.2;
+      box.l += (tl - box.l) * k;
+      box.t += (tt - box.t) * k;
+      box.w += (tw - box.w) * k;
+      box.h += (th - box.h) * k;
+
       if (dot.current) dot.current.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-      if (ring.current) ring.current.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
+      if (ring.current) {
+        ring.current.style.transform = `translate3d(${box.l}px, ${box.t}px, 0)`;
+        ring.current.style.width = `${box.w}px`;
+        ring.current.style.height = `${box.h}px`;
+      }
       raf = requestAnimationFrame(tick);
     };
 
@@ -119,7 +143,10 @@ export default function Cursor() {
   return (
     <div className="cursor" aria-hidden="true">
       <div className="cursor-ring" ref={ring}>
-        <span className="cursor-label" ref={label} />
+        <i className="cursor-c cursor-c--tl" />
+        <i className="cursor-c cursor-c--tr" />
+        <i className="cursor-c cursor-c--bl" />
+        <i className="cursor-c cursor-c--br" />
       </div>
       <div className="cursor-dot" ref={dot} />
     </div>
