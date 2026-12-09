@@ -19,12 +19,12 @@ import QuietCost from "@/components/studio/QuietCost";
  * visitor. Styles live under "STUDIO HOME" at the end of globals.css.
  */
 
-/** Creatives for the hero fan, with Kriya (personal branding) beside Qbits in the middle. */
+/** Creatives for the hero fan: Qbits with Dilip Joshi in the centre, Kriya beside it. */
 const heroCards = [
   "/work/reformiqo/01.webp",
+  "/work/11za/09.webp",
   "/work/qbits/dilip-joshi-hybrid.webp",
   "/assets/clients/founders/kriya-doshi.webp",
-  "/work/11za/09.webp",
   "/work/spacepartner/03.webp",
 ];
 
