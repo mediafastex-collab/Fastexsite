@@ -18,18 +18,19 @@ export const featuredWork = [
   {
     slug: "reformiqo",
     // Three posts fanned on the homepage card, middle one in front.
-    cover: [5, 0, 4],
+    cover: [1, 3, 2],
     client: "Reformiqo",
     sector: "ERP partner",
     channel: "Instagram",
     title: ["One visual language for an ", "ERP", " brand."],
     points: [
       "A four-week calendar of carousels and statics",
-      "Hooks written for factory owners, like “Please Don’t Book a Demo”",
+      "Hooks written for factory owners, like “Stock kitna hai?”",
       "The same system reused for WhatsApp and email creatives",
+      "Client story films we shot and edited with two of their customers",
     ],
-    tags: ["Social media", "WhatsApp", "Email"],
-    theme: "dark",
+    tags: ["Social media", "Email", "Shoot", "WhatsApp"],
+    theme: "sky",
     feed: imgs("reformiqo", 9),
     // Client-story films we shot and edited for them (see shootFilms).
     films: true,
@@ -47,7 +48,7 @@ export const featuredWork = [
       "Hinglish hooks like “Santa busy hai, 11za ready hai”",
       "Every post shows the product in action and ends in “Book a demo”",
     ],
-    tags: ["Social media", "Festive series", "WhatsApp headers"],
+    tags: ["Social media", "Ads", "Brand kit"],
     theme: "mint",
     feed: imgs("11za", 9),
   },
@@ -87,18 +88,22 @@ export const featuredWork = [
   },
   {
     slug: "qbits",
-    // Three posts fanned on the homepage card, middle one in front.
-    cover: [4, 0, 8],
+    // Fanned posts elsewhere; the homepage card shows one full post with
+    // brand ambassador Dilip Joshi, like the founder cards.
+    cover: [2, 0, 4],
+    feature: "ft. Dilip Joshi",
+    featureImage: "/work/qbits/dilip-joshi-hybrid.webp",
     client: "Qbits Energy",
     sector: "Solar inverters",
-    channel: "Instagram & WhatsApp",
-    title: ["A feed that sells ", "inverters", " to dealers."],
+    channel: "WhatsApp & email",
+    title: ["Creatives that sell ", "inverters", " to dealers."],
     points: [
-      "A brand ambassador shoot turned into a full content library",
-      "Bilingual festive posts for Diwali in Hindi and English",
+      "Creatives built around brand ambassador Dilip Joshi",
+      "Bilingual festive creatives for Diwali in Hindi and English",
       "Weekly WhatsApp broadcasts to dealer lists on 11za",
+      "Email campaigns to dealers with the same creatives",
     ],
-    tags: ["Social media", "Shoot", "WhatsApp"],
+    tags: ["WhatsApp marketing", "Email marketing", "Creatives"],
     stats: [
       { value: "2,758", label: "B2B contacts on 11za" },
       { value: "167", label: "campaign sends tagged by date" },
@@ -120,14 +125,14 @@ export const featuredWork = [
     cover: [1, 0, 2],
     client: "ERPBlueprint",
     sector: "ERP SaaS · Launch",
-    channel: "Social, ads & WhatsApp",
+    channel: "Social, Meta ads & WhatsApp",
     title: ["A launch campaign in ", "every", " format."],
     points: [
       "A four-week social kit: carousels and statics for Instagram, Facebook and LinkedIn",
-      "Meta, Google display and LinkedIn ad creatives in every size",
-      "WhatsApp partner campaigns, festive posts and brochures",
+      "Meta ad creatives for the launch",
+      "WhatsApp partner campaigns and festive posts",
     ],
-    tags: ["Social media", "Meta & Google ads", "WhatsApp", "Brochures"],
+    tags: ["Social media", "Meta ads", "WhatsApp"],
     theme: "blue",
     feed: imgs("erpblueprint", 9),
     galleries: [
@@ -138,26 +143,10 @@ export const featuredWork = [
         images: imgs("erpblueprint/carousels", 6),
       },
       {
-        kind: "ads",
-        label: "Google display ads",
-        title: ["One campaign, ", "every", " size."],
-        // Shown at their real pixel size, so a banner looks like a banner.
-        images: [
-          ["01", 300, 250],
-          ["02", 300, 600],
-          ["03", 160, 600],
-          ["04", 336, 280],
-          ["05", 970, 250],
-          ["06", 728, 90],
-          ["07", 320, 100],
-          ["08", 320, 50],
-        ].map(([n, w, h]) => ({ src: `/work/erpblueprint/ads/${n}.webp`, w, h })),
-      },
-      {
         kind: "strip",
-        label: "Festive, WhatsApp & brochures",
+        label: "Festive & WhatsApp",
         title: ["Everything a launch ", "needs", "."],
-        images: imgs("erpblueprint/more", 7),
+        images: imgs("erpblueprint/more", 4),
       },
     ],
   },
@@ -280,7 +269,8 @@ export const adResults = [
 
 /**
  * The homepage "Selected work" rail: founders and brands together, in the
- * order the team chose. Kriya opens, Keyur sits in the middle, Krupa closes.
+ * order the team chose. Qbits (Dilip Joshi) opens, then Kriya; Keyur sits in
+ * the middle, Krupa closes.
  * MAC J and The Bio Cutlery are Meta ads clients, shown as sponsored posts.
  * Founder cards use only what the client sheet says, plus Keyur's real
  * LinkedIn numbers from the Heaven Green Energy case.
@@ -305,6 +295,7 @@ const adCard = (client, line, theme, tags) => {
 };
 
 export const railWork = [
+  bySlug("qbits"),
   {
     person: true,
     name: "Kriya Doshi",
@@ -314,7 +305,6 @@ export const railWork = [
     tags: founderTags,
     href: "/work#founders",
   },
-  bySlug("qbits"),
   bySlug("11za"),
   bySlug("reformiqo"),
   bySlug("spacepartner"),
@@ -327,7 +317,6 @@ export const railWork = [
     stats: founderCase.stats.slice(0, 2),
     href: `/work/${founderCase.slug}`,
   },
-  bySlug("dream-immigration"),
   bySlug("erpblueprint"),
   adCard("Macj", "Meta ads that start real conversations with buyers.", "macj", ["Meta ads", "B2B & B2C", "Lead campaigns"]),
   adCard("The Bio Cutlery", "Meta ads that bring in B2B enquiries.", "bio", ["Meta ads", "B2B leads", "Conversations"]),

@@ -152,6 +152,36 @@ export default function WorkRail({ items }) {
                   </div>
                 </div>
               </Link>
+            ) : w.feature ? (
+              /* One full post, laid out like the founder cards (Qbits with Dilip Joshi). */
+              <Link key={w.slug} href={`/work/${w.slug}`} className="wr-card wr-card--person wr-card--feature">
+                <img
+                  className="wr-person-photo"
+                  src={w.featureImage || w.feed[w.cover[0]]}
+                  alt={`${w.client} post ${w.feature}, by Fastex Media`}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span className="wr-person-shade" aria-hidden="true" />
+                <div className="wr-card-top">
+                  <span className="wr-idx">{String(i + 1).padStart(2, "0")}</span>
+                  <span>{w.sector}</span>
+                </div>
+                <div className="wr-card-foot">
+                  <div className="wr-person-role">
+                    <span aria-hidden="true">★</span> {w.feature}
+                  </div>
+                  <h3 className="wr-client">{w.client}</h3>
+                  <p className="wr-line">
+                    <Title parts={w.title} />
+                  </p>
+                  <div className="wr-tags">
+                    {w.tags.map((t) => (
+                      <span key={t}>{t}</span>
+                    ))}
+                  </div>
+                </div>
+              </Link>
             ) : w.person ? (
               <Link key={w.name} href={w.href} className="wr-card wr-card--person">
                 <img
@@ -195,16 +225,20 @@ export default function WorkRail({ items }) {
                   <span>{w.sector}</span>
                 </div>
                 <div className="wr-fan">
-                  {w.cover.map((n, k) => (
-                    <img
-                      key={n}
-                      src={w.feed[n]}
-                      alt={k === 1 ? `${w.client} creative by Fastex Media` : ""}
-                      loading="lazy"
-                      decoding="async"
-                      style={{ "--k": k - 1 }}
-                    />
-                  ))}
+                  {(() => {
+                    const srcs = w.coverImages || w.cover.map((n) => w.feed[n]);
+                    const mid = (srcs.length - 1) / 2;
+                    return srcs.map((src, k) => (
+                      <img
+                        key={src}
+                        src={src}
+                        alt={k === Math.floor(mid) ? `${w.client} creative by Fastex Media` : ""}
+                        loading="lazy"
+                        decoding="async"
+                        style={{ "--k": k - mid }}
+                      />
+                    ));
+                  })()}
                 </div>
                 <div className="wr-card-foot">
                   <h3 className="wr-client">{w.client}</h3>

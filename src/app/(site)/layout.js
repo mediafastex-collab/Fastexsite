@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import BookingModal from "@/components/BookingModal";
+import Cursor from "@/components/Cursor";
 import localFont from "next/font/local";
 
 /**
@@ -29,6 +30,7 @@ export default function SiteLayout({ children }) {
         <BookingModal />
       </div>
       <Reveal />
+      <Cursor />
     </>
   );
 }

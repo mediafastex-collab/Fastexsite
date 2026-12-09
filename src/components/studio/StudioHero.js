@@ -69,7 +69,7 @@ function RotatingWord({ words }) {
   );
 }
 
-export default function StudioHero({ cards }) {
+export default function StudioHero({ cards, stars = {} }) {
   const ref = useRef(null);
 
   useEffect(() => {
@@ -131,8 +131,17 @@ export default function StudioHero({ cards }) {
 
       <div className="xh-fan" aria-hidden="true">
         {cards.map((src, i) => (
-          <div key={src} className="xh-card" style={{ "--k": i - (cards.length - 1) / 2 }}>
+          <div
+            key={src}
+            className={`xh-card${stars[src] ? " xh-card--star" : ""}`}
+            style={{ "--k": i - (cards.length - 1) / 2 }}
+          >
             <img src={src} alt="" decoding="async" fetchPriority={i === 2 ? "high" : "auto"} />
+            {stars[src] ? (
+              <span className="xh-star">
+                <span aria-hidden="true">★</span> {stars[src]}
+              </span>
+            ) : null}
           </div>
         ))}
       </div>

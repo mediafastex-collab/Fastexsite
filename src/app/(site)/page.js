@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { pillars } from "@/data/services";
-import { portfolioStats } from "@/data/caseStudies";
+import { BRANDS_SERVED } from "@/data/clients";
 import { railWork, shootFilms } from "@/data/work";
 import { aiVideos } from "@/data/aiVideos";
 import ClientMarquee from "@/components/ClientMarquee";
@@ -21,12 +21,19 @@ import QuietCost from "@/components/studio/QuietCost";
 
 /** Creatives for the hero fan, with Kriya (personal branding) beside Qbits in the middle. */
 const heroCards = [
-  "/work/dream-immigration/01.webp",
   "/work/reformiqo/01.webp",
-  "/work/qbits/01.webp",
+  "/work/qbits/dilip-joshi-hybrid.webp",
   "/assets/clients/founders/kriya-doshi.webp",
   "/work/11za/09.webp",
   "/work/spacepartner/03.webp",
+];
+
+/** The homepage strip under "Why Fastex": one real number, then what we do. */
+const whyStats = [
+  { value: BRANDS_SERVED, label: "Brands served" },
+  { value: "Trust", label: "Brand building", word: true },
+  { value: "Leads", label: "Consistent lead generation", word: true },
+  { value: "Content", label: "Content creation", word: true },
 ];
 
 /** A real piece of work behind each service. */
@@ -44,7 +51,13 @@ const pillarImage = {
 export default function Home() {
   return (
     <>
-      <StudioHero cards={heroCards} />
+      <StudioHero
+        cards={heroCards}
+        stars={{
+          "/work/qbits/dilip-joshi-hybrid.webp": "ft. Dilip Joshi",
+          "/assets/clients/founders/kriya-doshi.webp": "UGC Creator · Surat",
+        }}
+      />
 
       <ClientMarquee />
 
@@ -59,18 +72,15 @@ export default function Home() {
             accent={["one", "team", "leads"]}
           />
           <dl className="xs-stats">
-            {portfolioStats.map((s) => (
+            {whyStats.map((s) => (
               <div key={s.label}>
-                <dt>{s.value}</dt>
+                <dt className={s.word ? "is-word" : undefined}>{s.value}</dt>
                 <dd>{s.label}</dd>
               </div>
             ))}
           </dl>
         </div>
       </section>
-
-      {/* ---------- COST OF STAYING QUIET ---------- */}
-      <QuietCost />
 
       {/* ---------- SERVICES ---------- */}
       <section className="xv">
@@ -86,6 +96,9 @@ export default function Home() {
           items={pillars.map((p) => ({ ...p, image: pillarImage[p.key], video: pillarVideo[p.key] }))}
         />
       </section>
+
+      {/* ---------- COST OF STAYING QUIET ---------- */}
+      <QuietCost />
 
       {/* ---------- SHOOT & EDIT ---------- */}
       <section className="fs">

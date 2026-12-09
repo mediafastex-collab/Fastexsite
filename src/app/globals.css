@@ -9405,3 +9405,391 @@ a.service-card {
 .footer-cities a:hover {
   color: var(--accent-bright);
 }
+
+/* Brand card with one full post, founder-card style (Qbits with Dilip Joshi).
+   The post fills the top edge to edge; the copy sits on solid green below it,
+   so the post's own text never collides with ours. */
+.wr-card--feature {
+  --bg: #0b5a33;
+  padding: 0;
+}
+.wr-card--feature .wr-person-photo {
+  position: relative;
+  inset: auto;
+  z-index: 0;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center top;
+  transform: none;
+}
+.wr-card--feature:hover .wr-person-photo {
+  transform: scale(1.03);
+}
+.wr-card--feature .wr-person-shade,
+.wr-card--feature .wr-card-top {
+  display: none;
+}
+.wr-card--feature .wr-card-foot {
+  position: relative;
+  z-index: 1;
+  padding: 1.3rem 2rem 1.8rem;
+  background: var(--bg);
+}
+
+/* Hero fan: the Dilip Joshi post stands out from the rest. */
+.xh-card--star {
+  overflow: visible;
+}
+/* The Dilip Joshi post is square; show all of it rather than crop to 4:5. */
+.xh-card--star:has(img[src*="dilip-joshi"]) {
+  aspect-ratio: 1;
+  z-index: 15;
+  /* Square is shorter than 4:5; lift it so its top lines up with the rest. */
+  margin-bottom: calc(clamp(170px, 17vw, 280px) * 0.25);
+  box-shadow: 0 0 0 4px #fff, 0 0 0 7px var(--accent-bright), 0 40px 90px rgba(255, 102, 0, 0.35);
+}
+.xh-card--star img {
+  border-radius: 18px;
+}
+.xh-star {
+  position: absolute;
+  top: -14px;
+  left: 6%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: var(--accent-bright);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(255, 102, 0, 0.4);
+}
+@media (max-width: 900px) {
+  .xh-star {
+    font-size: 0.66rem;
+    padding: 0.3rem 0.7rem;
+    top: -12px;
+  }
+}
+
+/* Hero on desktop: the fan sits in the flow under the copy, so on short or
+   narrow windows the cards never slide over the text and buttons. */
+@media (min-width: 901px) {
+  .xh {
+    height: auto;
+    min-height: max(100svh, 680px);
+    max-height: none;
+  }
+  .xh-fan {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    flex: 1 0 clamp(280px, 38vh, 440px);
+    height: auto;
+    margin-top: 2rem;
+  }
+}
+@media (max-width: 900px) {
+  /* Phones: give the Dilip Joshi post more of the card. */
+  .wr-card--feature .wr-card-foot {
+    padding: 1rem 1.3rem 1.3rem;
+  }
+  .wr-card--feature .wr-line {
+    display: none;
+  }
+  .wr-card--feature .wr-person-role {
+    margin-bottom: 0.6rem;
+  }
+}
+
+/* ---------- Custom cursor (mouse only; see components/Cursor.js) ---------- */
+.cursor {
+  display: none;
+}
+.has-cursor .cursor {
+  display: block;
+}
+.has-cursor,
+.has-cursor * {
+  cursor: none !important;
+}
+.has-cursor input,
+.has-cursor textarea,
+.has-cursor select,
+.has-cursor [contenteditable="true"] {
+  cursor: text !important;
+}
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10000;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.cursor-on .cursor-dot,
+.cursor-on .cursor-ring {
+  opacity: 1;
+}
+.cursor-text .cursor-dot,
+.cursor-text .cursor-ring {
+  opacity: 0;
+}
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: var(--accent-bright);
+}
+.cursor-ring {
+  width: 0;
+  height: 0;
+}
+/* The visible circle is a child, so it can scale without fighting the
+   translate the script writes to the ring itself. */
+.cursor-ring::before {
+  content: "";
+  position: absolute;
+  left: -18px;
+  top: -18px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 102, 0, 0.55);
+  transition: transform 0.45s var(--ease-x), background 0.3s, border-color 0.3s;
+}
+.cursor-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%) scale(0.4);
+  opacity: 0;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: transform 0.4s var(--ease-x), opacity 0.25s;
+}
+.cursor-hot .cursor-ring::before {
+  transform: scale(1.75);
+  background: var(--accent-bright);
+  border-color: var(--accent-bright);
+}
+.cursor-hot .cursor-label {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+.cursor-hot .cursor-dot {
+  opacity: 0;
+}
+.cursor-down .cursor-ring::before {
+  transform: scale(0.8);
+}
+.cursor-hot.cursor-down .cursor-ring::before {
+  transform: scale(1.5);
+}
+.cursor-pop {
+  position: fixed;
+  z-index: 10001;
+  pointer-events: none;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  background: var(--ink, #111);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  animation: cursor-pop 0.9s var(--ease-x) forwards;
+}
+@keyframes cursor-pop {
+  0% { opacity: 0; transform: translate(-50%, -30%) scale(0.6); }
+  20% { opacity: 1; transform: translate(-50%, -110%) scale(1); }
+  100% { opacity: 0; transform: translate(-50%, -260%) scale(0.95); }
+}
+@media (max-width: 900px) {
+  .xh-card--star:has(img[src*="dilip-joshi"]) {
+    margin-bottom: 8.75vw;
+  }
+}
+
+/* Light blue theme (Reformiqo), so its dark creatives stand out. */
+.theme--sky { --bg: #e2eafc; --fg: #0e1a3a; --mute: rgba(14, 26, 58, 0.64); }
+.wr-card--sky { --bg: #e2eafc; --fg: #0e1a3a; --mute: rgba(14, 26, 58, 0.64); }
+
+/* Rail cards: index and label never touch. */
+.wr-card-top {
+  gap: 0.8rem;
+}
+@media (max-width: 900px) {
+  /* Founder cards on phones: less copy over the photo, one-line role. */
+  .wr-card--person:not(.wr-card--feature) .wr-line {
+    display: none;
+  }
+  .wr-person-role {
+    max-width: 100%;
+    font-size: 0.62rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .wr-person-stats dt {
+    font-size: 1.6rem;
+  }
+  .wr-card--person:not(.wr-card--feature) .wr-person-shade {
+    background: linear-gradient(180deg, rgba(20, 14, 10, 0.45) 0%, rgba(20, 14, 10, 0) 22%, rgba(20, 14, 10, 0) 45%, rgba(20, 14, 10, 0.9) 78%, rgba(20, 14, 10, 0.96) 100%);
+  }
+}
+@media (max-width: 900px) {
+  /* Card labels stay on one line. */
+  .wr-card-top {
+    letter-spacing: 0.1em;
+    font-size: 0.64rem;
+    white-space: nowrap;
+  }
+  .wr-card-top > span:last-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  /* Sponsored-post mock: wide enough that its call to action fits. */
+  .wr-adart {
+    flex: 1 1 0;
+    min-height: 0;
+    margin: 0.6rem 0;
+  }
+  .wr-adart-post {
+    width: 80%;
+  }
+  .wr-adart-head {
+    padding: 0.5rem 0.7rem;
+  }
+  .wr-adart-media {
+    aspect-ratio: 16 / 9;
+  }
+  .wr-adart-media img {
+    max-height: 80px;
+  }
+  .wr-adart-cta {
+    gap: 0.3rem;
+    padding: 0.55rem 0.5rem;
+    font-size: 0.6rem;
+  }
+  .wr-adart-cta > span:first-child {
+    white-space: nowrap;
+  }
+  .wr-adart-btn {
+    white-space: nowrap;
+    padding: 0.3rem 0.5rem;
+  }
+}
+
+/* "Why Fastex" strip: words instead of numbers, in the accent italic. */
+.xs-stats dt.is-word {
+  font-style: italic;
+  color: var(--accent-bright);
+}
+
+/* Calculator: competitor vs you, per day / month / year. */
+.qc .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.qc-sub {
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+.qc-table {
+  width: 100%;
+  margin-top: 1.8rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.qc-table th,
+.qc-table td {
+  padding: 0.75rem 0.5rem;
+  text-align: right;
+  white-space: nowrap;
+}
+.qc-table thead th {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.qc-table tbody th {
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: normal;
+}
+.qc-table td {
+  font-family: var(--font-heading);
+  font-size: clamp(1.05rem, 1.6vw, 1.4rem);
+}
+.qc-table tbody tr {
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+}
+.qc-table .qc-row--you {
+  background: rgba(0, 0, 0, 0.16);
+}
+.qc-table .qc-row--you td,
+.qc-table .qc-row--you th {
+  font-weight: 600;
+}
+@media (max-width: 600px) {
+  .qc-table th,
+  .qc-table td {
+    padding: 0.6rem 0.3rem;
+  }
+  .qc-table td {
+    font-size: 0.95rem;
+  }
+  .qc-table tbody th {
+    font-size: 0.72rem;
+  }
+}
+.qc-table .qc-row--cost {
+  border-top-style: dashed;
+}
+.qc-table .qc-row--net {
+  background: #fff;
+  color: #1a1410;
+}
+.qc-table .qc-row--net th,
+.qc-table .qc-row--net td {
+  font-weight: 600;
+}
+.qc-table .qc-row--net.is-neg {
+  color: #b42318;
+}
+.qc-verdict {
+  margin: 1.2rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.qc-verdict strong {
+  font-weight: 700;
+}
+.qc-fine {
+  margin: 0.4rem 0 0;
+  font-size: 0.75rem;
+  opacity: 0.75;
+}
