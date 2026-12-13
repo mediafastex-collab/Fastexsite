@@ -1,0 +1,71 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0v-gahgphjxhg.js","/_next/static/chunks/189yeg6q6q7ez.js"],""]
+b:I[27893,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0v-gahgphjxhg.js","/_next/static/chunks/189yeg6q6q7ez.js"],"default"]
+c:I[97367,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+d:"$Sreact.suspense"
+2:Taff,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://www.fastexmedia.com/blog/ai-lead-generation/","headline":"AI Lead Generation: How to Use AI to Find, Qualify and Book B2B Leads","description":"How B2B teams use AI for lead generation in 2026: building lists, enriching data, personalising outreach, scoring leads and following up fast, plus where humans still have to stay in charge.","url":"https://www.fastexmedia.com/blog/ai-lead-generation/","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"en","image":"https://www.fastexmedia.com/og/fastex-media-2026.jpg","articleSection":"Revenue Architecture","keywords":"ai lead generation, ai lead generation tools, ai for b2b lead generation, ai sales prospecting, ai lead scoring, ai outreach","author":{"@id":"https://www.fastexmedia.com/#aagam-shah"},"publisher":{"@id":"https://www.fastexmedia.com/#organization"},"isPartOf":{"@id":"https://www.fastexmedia.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.fastexmedia.com/blog/ai-lead-generation/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.fastexmedia.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.fastexmedia.com/blog/"},{"@type":"ListItem","position":3,"name":"AI Lead Generation: How to Use AI to Find, Qualify and Book B2B Leads","item":"https://www.fastexmedia.com/blog/ai-lead-generation/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is AI lead generation?","acceptedAnswer":{"@type":"Answer","text":"It is the use of AI to find, research, contact, qualify and follow up with potential customers. In B2B it is most useful for list building, enrichment, first-line personalisation, lead scoring and instant replies."}},{"@type":"Question","name":"Can AI fully automate B2B lead generation?","acceptedAnswer":{"@type":"Answer","text":"Not well. AI can automate research and the first steps of follow-up, but the offer, the messaging and the sales conversation still need people. Fully automated outreach usually hurts deliverability and brand trust."}},{"@type":"Question","name":"What are the best AI lead generation tools?","acceptedAnswer":{"@type":"Answer","text":"The right tools depend on your stack. Most teams combine a data and enrichment tool, an AI research or writing step, an outreach platform for email and LinkedIn, a WhatsApp API provider and a CRM with lead scoring."}},{"@type":"Question","name":"Is AI outreach safe for my email domain?","acceptedAnswer":{"@type":"Answer","text":"It is safe when you keep volumes within normal limits, warm up sending domains, verify emails and send relevant messages. It becomes risky when AI is used to send far more email than a domain can handle."}}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","section",null,{"className":"page-hero article-hero","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"breadcrumb","children":[["$","$L3",null,{"href":"/","children":"Home"}],["$","span",null,{"className":"sep","children":"/"}],["$","$L3",null,{"href":"/blog","children":"Blog"}],["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"className":"current","children":"Revenue Architecture"}]]}],["$","h1",null,{"children":"AI Lead Generation: How to Use AI to Find, Qualify and Book B2B Leads"}],"$L4","$L5"]}]}],"$L6","$L7","$L8"],null,"$L9"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ITgJ4hrswYoehnPQo30z2"}
+4:["$","p",null,{"className":"page-lede","children":"How B2B teams use AI for lead generation in 2026: building lists, enriching data, personalising outreach, scoring leads and following up fast, plus where humans still have to stay in charge."}]
+5:["$","div",null,{"className":"article-meta","children":[["$","span",null,{"className":"article-author","children":["By ","Aagam Shah"]}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"post-pillar","children":"Revenue Architecture"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-12-13","children":"13 December 2026"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"7 min read"}]]}]
+a:T144e,<p><strong>AI lead generation</strong> is everywhere in 2026, and most of it is noise. Tools promise "autopilot pipelines" and deliver thousands of generic emails that burn domains and annoy buyers.</p>
+
+<p>Used well, AI does something more useful: it removes the slow, manual parts of finding and qualifying leads, so people can spend their time on the conversations that close. Here is how we use it, and where we never let it run alone.</p>
+
+<h2>What AI is genuinely good at in lead generation</h2>
+
+<h3>1. Building and cleaning lead lists</h3>
+<p>AI can read company websites, job posts and public profiles at a scale no researcher can. Give it a clear ideal customer profile and it will sort thousands of companies into "fits" and "does not fit", flag trigger events such as hiring for a role or opening a new plant, and remove duplicates and dead contacts.</p>
+
+<h3>2. Enrichment</h3>
+<p>For each fitting account, AI can summarise what the company does, what tools it seems to use and what changed recently. That turns a bare list of names into something a salesperson can act on.</p>
+
+<h3>3. Personalising the first line, not the whole message</h3>
+<p>The best use of AI in outreach is a single, accurate, specific opening line based on real research. The offer, the proof and the call to action should still be written by someone who understands the buyer. Fully AI-written sequences read the same as everyone else's, and buyers can tell.</p>
+
+<h3>4. Lead scoring</h3>
+<p>AI models can score inbound leads on fit and behaviour: company size, role, pages viewed, replies, product usage in a trial. Sales then calls the top of the list first instead of working leads in the order they arrived.</p>
+
+<h3>5. Instant follow-up</h3>
+<p>Speed matters more than almost anything. An AI agent that answers a new enquiry on WhatsApp or email within a minute, asks two qualifying questions and offers a calendar link will book meetings that a team replying the next morning would lose.</p>
+
+<h3>6. Summarising calls and replies</h3>
+<p>AI can turn sales calls and long email threads into short notes and next steps in the CRM, so nothing falls through the cracks between marketing and sales.</p>
+
+<h2>Where AI lead generation goes wrong</h2>
+<ul>
+<li><strong>Volume over relevance.</strong> Sending more emails because AI makes it cheap is the fastest way to land in spam. Deliverability limits did not change. Read <a href="/blog/warm-up-cold-email-domain/">how to warm up a cold email domain</a> before scaling anything.</li>
+<li><strong>Made-up personalisation.</strong> AI sometimes invents facts about a prospect. One wrong detail destroys trust. Every personalised line needs a source.</li>
+<li><strong>No human in the reply.</strong> Interested buyers expect a person. Let AI qualify and schedule, then hand over.</li>
+<li><strong>Platform limits.</strong> Automating LinkedIn too aggressively gets accounts restricted. See <a href="/blog/linkedin-outreach-limits/">what is safe on LinkedIn in 2026</a>.</li>
+</ul>
+
+<h2>A simple AI lead generation stack</h2>
+<ul>
+<li><strong>Research:</strong> an AI research step that checks each account against your ICP and notes one real reason to reach out.</li>
+<li><strong>Outreach:</strong> human-written sequences on email and LinkedIn with an AI-researched first line.</li>
+<li><strong>Response:</strong> an AI assistant on WhatsApp and web chat that answers in minutes and books calls.</li>
+<li><strong>Scoring:</strong> fit and intent scores in the CRM so sales knows who to call first.</li>
+<li><strong>Review:</strong> a weekly human check of replies, bounces and booked meetings.</li>
+</ul>
+
+<h2>AI does not replace a good offer</h2>
+<p>AI makes a working system faster. It cannot fix a vague ICP, a weak offer or a product nobody needs. Get those right first, then use AI to remove the manual work around them. Our <a href="/blog/saas-lead-generation/">SaaS lead generation playbook</a> covers the foundations.</p>
+
+<p>If you want this built and run for you, see our <a href="/services/lead-generation/">lead generation service</a>.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is AI lead generation?</h3>
+<p>It is the use of AI to find, research, contact, qualify and follow up with potential customers. In B2B it is most useful for list building, enrichment, first-line personalisation, lead scoring and instant replies.</p>
+
+<h3>Can AI fully automate B2B lead generation?</h3>
+<p>Not well. AI can automate research and the first steps of follow-up, but the offer, the messaging and the sales conversation still need people. Fully automated outreach usually hurts deliverability and brand trust.</p>
+
+<h3>What are the best AI lead generation tools?</h3>
+<p>The right tools depend on your stack. Most teams combine a data and enrichment tool, an AI research or writing step, an outreach platform for email and LinkedIn, a WhatsApp API provider and a CRM with lead scoring.</p>
+
+<h3>Is AI outreach safe for my email domain?</h3>
+<p>It is safe when you keep volumes within normal limits, warm up sending domains, verify emails and send relevant messages. It becomes risky when AI is used to send far more email than a domain can handle.</p>6:["$","section",null,{"className":"pk-section","style":{"borderTop":"1px solid var(--border-color)"},"children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"article-body","dangerouslySetInnerHTML":{"__html":"$a"}}]}]}]
+7:["$","section",null,{"className":"pk-section","style":{"borderTop":"1px solid var(--border-color)"},"children":["$","div",null,{"className":"container","children":[["$","h2",null,{"className":"pk-h2","children":"Keep reading."}],["$","ul",null,{"className":"post-list","children":[["$","li","saas-lead-generation",{"children":["$","$L3",null,{"href":"/blog/saas-lead-generation","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Revenue Architecture"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"8 min read"}]]}],["$","h3",null,{"className":"post-title","children":"SaaS Lead Generation: 9 Strategies That Bring Demos, Not Just Signups"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}],["$","li","lead-generation-for-ai-startups",{"children":["$","$L3",null,{"href":"/blog/lead-generation-for-ai-startups","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Founder POV"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"7 min read"}]]}],["$","h3",null,{"className":"post-title","children":"Lead Generation for AI Startups: How to Win Buyers Who Are Tired of AI Hype"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}],["$","li","saas-seo",{"children":["$","$L3",null,{"href":"/blog/saas-seo","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Revenue Architecture"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"8 min read"}]]}],["$","h3",null,{"className":"post-title","children":"SaaS SEO: How B2B Software Companies Turn Search Traffic Into Demos"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}]]}]]}]}]
+8:["$","section",null,{"className":"pk-section cta","style":{"borderTop":"1px solid var(--border-color)","paddingBottom":"8rem"},"children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"cta-inner","children":[["$","h2",null,{"children":"Want this run for you?"}],["$","p",null,{"className":"cta-sub","children":"Tell us what you are trying to grow. We will tell you which channels fit and what it takes."}],["$","$Lb",null,{"children":"Book a Strategy Call"}]]}]}]}]
+9:["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]
+e:null

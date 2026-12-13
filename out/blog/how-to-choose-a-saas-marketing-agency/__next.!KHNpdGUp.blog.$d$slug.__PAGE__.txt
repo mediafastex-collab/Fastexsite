@@ -1,0 +1,74 @@
+1:"$Sreact.fragment"
+3:I[22016,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0v-gahgphjxhg.js","/_next/static/chunks/189yeg6q6q7ez.js"],""]
+e:I[27893,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js","/_next/static/chunks/0v-gahgphjxhg.js","/_next/static/chunks/189yeg6q6q7ez.js"],"default"]
+f:I[97367,["/_next/static/chunks/0g65zv~fun4x7.js","/_next/static/chunks/0d3shmwh5_nmn.js"],"OutletBoundary"]
+10:"$Sreact.suspense"
+2:Tb83,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://www.fastexmedia.com/blog/how-to-choose-a-saas-marketing-agency/","headline":"How to Choose a SaaS Marketing Agency in India: 10 Questions to Ask Before You Sign","description":"Hiring a SaaS or AI marketing agency in India? Ten questions to ask about ICP, channels, content, lead quality, reporting and ownership, plus the red flags to walk away from.","url":"https://www.fastexmedia.com/blog/how-to-choose-a-saas-marketing-agency/","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"en","image":"https://www.fastexmedia.com/og/fastex-media-2026.jpg","articleSection":"Founder POV","keywords":"saas marketing agency india, b2b saas marketing agency, saas lead generation agency, ai marketing agency india, digital marketing agency for software companies, saas growth agency","author":{"@id":"https://www.fastexmedia.com/#aagam-shah"},"publisher":{"@id":"https://www.fastexmedia.com/#organization"},"isPartOf":{"@id":"https://www.fastexmedia.com/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.fastexmedia.com/blog/how-to-choose-a-saas-marketing-agency/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.fastexmedia.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.fastexmedia.com/blog/"},{"@type":"ListItem","position":3,"name":"How to Choose a SaaS Marketing Agency in India: 10 Questions to Ask Before You Sign","item":"https://www.fastexmedia.com/blog/how-to-choose-a-saas-marketing-agency/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does a SaaS marketing agency do?","acceptedAnswer":{"@type":"Answer","text":"A SaaS marketing agency helps software companies reach their ideal buyers and turn them into demos and customers. Typical work includes positioning, founder content, social media, outbound, SEO, paid ads, WhatsApp and email follow-up."}},{"@type":"Question","name":"Should a SaaS startup hire an agency or build an in-house team?","acceptedAnswer":{"@type":"Answer","text":"Early on, an agency gives you experienced people and working systems without hiring several specialists. Many companies start with an agency and bring roles in-house once the channels that work are proven."}},{"@type":"Question","name":"How do I know if a marketing agency is good for B2B SaaS?","acceptedAnswer":{"@type":"Answer","text":"Look for software experience, a focus on ideal customer profile and pipeline, clear reporting on demos and qualified leads, and willingness to put accounts and data in your name."}},{"@type":"Question","name":"Do agencies in India work with SaaS companies abroad?","acceptedAnswer":{"@type":"Answer","text":"Yes. Many Indian agencies, including Fastex Media, work with software companies in India and internationally, with weekly calls and shared reporting across time zones."}}]}]}0:{"rsc":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],["$","section",null,{"className":"page-hero article-hero","children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"breadcrumb","children":[["$","$L3",null,{"href":"/","children":"Home"}],["$","span",null,{"className":"sep","children":"/"}],["$","$L3",null,{"href":"/blog","children":"Blog"}],"$L4","$L5"]}],"$L6","$L7","$L8"]}]}],"$L9","$La","$Lb"],null,"$Lc"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"ITgJ4hrswYoehnPQo30z2"}
+4:["$","span",null,{"className":"sep","children":"/"}]
+5:["$","span",null,{"className":"current","children":"Founder POV"}]
+6:["$","h1",null,{"children":"How to Choose a SaaS Marketing Agency in India: 10 Questions to Ask Before You Sign"}]
+7:["$","p",null,{"className":"page-lede","children":"Hiring a SaaS or AI marketing agency in India? Ten questions to ask about ICP, channels, content, lead quality, reporting and ownership, plus the red flags to walk away from."}]
+8:["$","div",null,{"className":"article-meta","children":[["$","span",null,{"className":"article-author","children":["By ","Aagam Shah"]}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"className":"post-pillar","children":"Founder POV"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","time",null,{"dateTime":"2026-12-13","children":"13 December 2026"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"6 min read"}]]}]
+d:T1407,<p>Choosing a <strong>SaaS marketing agency</strong> is one of the most expensive decisions an early software company makes. The wrong one burns six months of runway on likes, impressions and leads that never become demos.</p>
+
+<p>Here are the ten questions we would ask any agency, including us, before signing.</p>
+
+<h2>1. "Who exactly will you help us reach?"</h2>
+<p>A good agency starts with your ideal customer profile, not a channel plan. If they cannot describe your buyer's industry, company size and job title after the first call, they will market to everyone, which means no one.</p>
+
+<h2>2. "Have you marketed software before?"</h2>
+<p>Selling SaaS and AI products is different from selling consumer goods. Buyers need to see the product, trust the team and justify the purchase internally. Ask for examples of software and tech clients and what the work looked like. You can see the kind of software work we do on our <a href="/work/">case studies page</a>.</p>
+
+<h2>3. "How do you measure success?"</h2>
+<p>The right answer mentions qualified leads, demos booked and pipeline. Followers, reach and impressions are useful signals, not goals. Ask how they track a lead from first touch to a booked call.</p>
+
+<h2>4. "Which channels would you start with, and why?"</h2>
+<p>Beware an agency that proposes every channel at once. Most SaaS companies should start with two or three that match their buyers, for example founder content on LinkedIn plus outbound, or search plus retargeting. Our guide on <a href="/blog/choosing-your-first-outbound-channel/">choosing your first outbound channel</a> explains the trade-offs.</p>
+
+<h2>5. "Who writes the content, and do they understand the product?"</h2>
+<p>Generic content is easy to spot. Ask who will learn your product, how they will get to know your customers and how many rounds of review you get. Good SaaS content shows the product working and speaks the buyer's language.</p>
+
+<h2>6. "How do you keep lead quality high?"</h2>
+<p>Ask how they qualify leads from ads and forms, and what they do when campaigns bring the wrong people. A clear answer here saves your sales team hours every week. See <a href="/blog/b2b-ads-wrong-leads/">why B2B ads bring the wrong leads</a> for what good looks like.</p>
+
+<h2>7. "Can you help the founder build a presence?"</h2>
+<p>For SaaS and AI companies, the founder is often the strongest marketing asset. An agency that can run <a href="/services/personal-branding/">founder personal branding</a> alongside company marketing will make every other channel work harder.</p>
+
+<h2>8. "What will we see in the first 90 days?"</h2>
+<p>You should get a concrete plan: what launches in weeks one to four, what is tested by week eight and which numbers you will review together. Be wary of vague timelines and of promises of guaranteed results.</p>
+
+<h2>9. "Who owns the accounts, data and creatives?"</h2>
+<p>Your ad accounts, domains, content, lead lists and CRM data should belong to you. Confirm this in writing before you start, so you never lose your marketing history if you switch agencies.</p>
+
+<h2>10. "How do we work together each week?"</h2>
+<p>Ask about the reporting rhythm, who your day-to-day contact is and how quickly they reply. A shared weekly update with clear next steps prevents most agency relationships from going wrong.</p>
+
+<h2>Red flags to walk away from</h2>
+<ul>
+<li>Guaranteed numbers of leads or followers before they understand your market.</li>
+<li>No examples of B2B or software work.</li>
+<li>Reports full of reach and impressions with no mention of demos or pipeline.</li>
+<li>Ad accounts or domains set up in the agency's name.</li>
+<li>Long lock-in contracts with no review points.</li>
+</ul>
+
+<h2>Where to go from here</h2>
+<p>If you are comparing agencies, use these questions in every first call, including ours. You can see how we approach <a href="/industries/it-software/">IT and software marketing</a>, check <a href="/pricing/">pricing</a> or book a strategy call from any page.</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What does a SaaS marketing agency do?</h3>
+<p>A SaaS marketing agency helps software companies reach their ideal buyers and turn them into demos and customers. Typical work includes positioning, founder content, social media, outbound, SEO, paid ads, WhatsApp and email follow-up.</p>
+
+<h3>Should a SaaS startup hire an agency or build an in-house team?</h3>
+<p>Early on, an agency gives you experienced people and working systems without hiring several specialists. Many companies start with an agency and bring roles in-house once the channels that work are proven.</p>
+
+<h3>How do I know if a marketing agency is good for B2B SaaS?</h3>
+<p>Look for software experience, a focus on ideal customer profile and pipeline, clear reporting on demos and qualified leads, and willingness to put accounts and data in your name.</p>
+
+<h3>Do agencies in India work with SaaS companies abroad?</h3>
+<p>Yes. Many Indian agencies, including Fastex Media, work with software companies in India and internationally, with weekly calls and shared reporting across time zones.</p>9:["$","section",null,{"className":"pk-section","style":{"borderTop":"1px solid var(--border-color)"},"children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"article-body","dangerouslySetInnerHTML":{"__html":"$d"}}]}]}]
+a:["$","section",null,{"className":"pk-section","style":{"borderTop":"1px solid var(--border-color)"},"children":["$","div",null,{"className":"container","children":[["$","h2",null,{"className":"pk-h2","children":"Keep reading."}],["$","ul",null,{"className":"post-list","children":[["$","li","saas-lead-generation",{"children":["$","$L3",null,{"href":"/blog/saas-lead-generation","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Revenue Architecture"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"8 min read"}]]}],["$","h3",null,{"className":"post-title","children":"SaaS Lead Generation: 9 Strategies That Bring Demos, Not Just Signups"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}],["$","li","ai-lead-generation",{"children":["$","$L3",null,{"href":"/blog/ai-lead-generation","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Revenue Architecture"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"7 min read"}]]}],["$","h3",null,{"className":"post-title","children":"AI Lead Generation: How to Use AI to Find, Qualify and Book B2B Leads"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}],["$","li","lead-generation-for-ai-startups",{"children":["$","$L3",null,{"href":"/blog/lead-generation-for-ai-startups","className":"post-row","children":[["$","span",null,{"className":"post-meta","children":[["$","span",null,{"className":"post-pillar","children":"Founder POV"}],["$","span",null,{"className":"post-dot","aria-hidden":"true","children":"·"}],["$","span",null,{"children":"7 min read"}]]}],["$","h3",null,{"className":"post-title","children":"Lead Generation for AI Startups: How to Win Buyers Who Are Tired of AI Hype"}],["$","span",null,{"className":"post-more","children":["Read ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]]}]}]]}]]}]}]
+b:["$","section",null,{"className":"pk-section cta","style":{"borderTop":"1px solid var(--border-color)","paddingBottom":"8rem"},"children":["$","div",null,{"className":"container","children":["$","div",null,{"className":"cta-inner","children":[["$","h2",null,{"children":"Want this run for you?"}],["$","p",null,{"className":"cta-sub","children":"Tell us what you are trying to grow. We will tell you which channels fit and what it takes."}],["$","$Le",null,{"children":"Book a Strategy Call"}]]}]}]}]
+c:["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]
+11:null
