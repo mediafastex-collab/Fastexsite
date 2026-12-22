@@ -12,7 +12,7 @@ const navItems = [
     num: "01",
     label: "Services",
     href: "/services",
-    // The five pillars; Lead Generation's channels sit indented under it.
+    // The six pillars; Lead Generation's channels sit indented under it.
     children: pillars.flatMap((p) => [
       { label: p.title, href: p.href, meta: p.num },
       ...p.includes

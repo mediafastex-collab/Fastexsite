@@ -118,7 +118,7 @@ export default function StudioHero({ cards, stars = {} }) {
         <div className="xh-row">
           <p className="xh-sub">
             Content that makes people know you, and campaigns that make them call. Social, ads,
-            video, lead generation and personal brands under one roof.
+            video, lead generation, personal brands and websites under one roof.
           </p>
           <div className="xh-actions">
             <BookCall>Book a strategy call</BookCall>

@@ -135,7 +135,7 @@ const siteSchema = {
       },
       image: `${SITE}/og/fastex-media-2026.jpg`,
       description:
-        "Full-service marketing agency for SMBs and growing brands. Social media marketing, performance ads on Meta and Google, AI video production, B2B lead generation on LinkedIn, cold email and WhatsApp, and personal branding.",
+        "Full-service marketing agency for SMBs and growing brands. Social media marketing, performance ads on Meta and Google, AI video production, B2B lead generation on LinkedIn, cold email and WhatsApp, personal branding and website development.",
       slogan: "Design. Scale. Dominate.",
       foundingDate: "2025-06",
       founder: { "@id": `${SITE}/#aagam-shah` },
@@ -168,6 +168,8 @@ const siteSchema = {
         "Cold email outreach",
         "WhatsApp Business API marketing",
         "Personal branding",
+        "Website development",
+        "Shopify store development",
         "Founder personal branding",
         "Brand building",
         "Content marketing",

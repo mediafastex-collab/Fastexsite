@@ -17,7 +17,7 @@ export default function Footer() {
           </Link>
           <p className="footer-blurb">
             A full-service marketing agency. Social media, ads, video, lead
-            generation and personal brands, run as one system and measured on
+            generation, personal brands and websites, run as one system and measured on
             leads.
           </p>
 

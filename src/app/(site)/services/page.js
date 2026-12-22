@@ -7,7 +7,7 @@ import BookCall from "@/components/BookCall";
 
 const TITLE = "Marketing Services: Social, Ads, Video & Lead Generation | Fastex Media";
 const DESCRIPTION =
-  "Social media marketing, Facebook, Instagram and Google ads, AI video production, B2B lead generation and personal branding: five services run as one system and measured on leads.";
+  "Social media marketing, Facebook, Instagram and Google ads, AI video production, B2B lead generation, personal branding and website development: six services run as one system and measured on leads.";
 
 export const metadata = {
   title: TITLE,
@@ -69,10 +69,10 @@ export default function Services() {
             <span className="current">Services</span>
           </div>
           <div className="section-label">Capabilities</div>
-          <h1>Five services. Run as one system.</h1>
+          <h1>Six services. Run as one system.</h1>
           <p className="page-lede">
             <Hl terms={["one machine", "leads and customers"]}>
-              {"Channels fail in isolation. A reel that goes viral with no ad behind it fades in a day; an ad that brings a lead nobody follows up on WhatsApp is a lost sale. We run social, ads, video, lead generation and personal brands as one machine, and report on the numbers that matter: leads and customers."}
+              {"Channels fail in isolation. A reel that goes viral with no ad behind it fades in a day; an ad that brings a lead nobody follows up on WhatsApp is a lost sale. We run social, ads, video, lead generation, personal brands and the websites they all point to as one machine, and report on the numbers that matter: leads and customers."}
             </Hl>
           </p>
           <div className="hero-btns" style={{ display: "flex", gap: "1rem" }}>

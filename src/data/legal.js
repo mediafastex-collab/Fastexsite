@@ -174,7 +174,7 @@ export const termsAndConditions = {
     {
       heading: "Our services",
       body: [
-        "We provide B2B lead generation, performance marketing, outbound, messaging, personal branding, AI video production and related services, as set out in each client's scope of work. Bookings for a discovery or strategy call are free and do not create any obligation on either side.",
+        "We provide B2B lead generation, performance marketing, outbound, messaging, personal branding, AI video production, website development and related services, as set out in each client's scope of work. Bookings for a discovery or strategy call are free and do not create any obligation on either side.",
         "Lead generation and advertising depend on markets, audiences, budgets and platforms we do not control. We commit to doing the work agreed in the scope of work with care and skill, but unless a scope of work says otherwise in writing, we do not guarantee a particular number of leads, meetings, sales, rankings or return on spend.",
       ],
     },

@@ -38,6 +38,7 @@ const pillarImage = {
   "video-production": "/videos/films/cowberry-loop.webp",
   "lead-generation": "/work/qbits-whatsapp/02.webp",
   "personal-branding": "/assets/clients/founders/kriya-doshi.webp",
+  "website-development": "/work/web/fastexmedia-home.webp",
 };
 
 export default function Home() {
@@ -81,7 +82,7 @@ export default function Home() {
             <div className="xv-head">
               <div className="x-label">What we do</div>
               <h2 className="x-h2">
-                Five services. <em className="ital">One</em> system.
+                Six services. <em className="ital">One</em> system.
               </h2>
             </div>
           }

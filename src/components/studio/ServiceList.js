@@ -5,7 +5,7 @@ import usePinnedRail from "@/components/studio/usePinnedRail";
 import Link from "next/link";
 
 /**
- * The five services as a row of tall image panels. One panel is open at a
+ * The six services as a row of tall image panels. One panel is open at a
  * time: it widens to show real work for that service, the summary and what
  * it includes. The others stay as narrow strips with their number and a
  * vertical title. Hover or focus opens a panel.

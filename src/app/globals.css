@@ -6214,22 +6214,15 @@ html.booking-open {
   }
 }
 
-/* Five pillars on /services: three across, then two sharing the row, so
-   no slot is left empty. */
-@media (min-width: 1101px) {
-  .industry-grid.pillar-grid {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+/* Six pillars on /services: two full rows of three (two of two on tablets). */
+
+/* Two-up card grid, e.g. the four offerings on Website Development. */
+@media (min-width: 621px) {
+  .industry-grid.industry-grid--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .industry-grid.pillar-grid > * {
-    grid-column: span 2;
-  }
-  .industry-grid.pillar-grid > :nth-child(n + 4) {
-    grid-column: span 3;
-  }
-}
-@media (min-width: 621px) and (max-width: 1100px) {
-  .industry-grid.pillar-grid > :last-child {
-    grid-column: span 2;
+  .industry-grid.industry-grid--two > :last-child {
+    grid-column: auto;
   }
 }
 

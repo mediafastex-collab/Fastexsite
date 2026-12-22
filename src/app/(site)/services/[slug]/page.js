@@ -118,7 +118,11 @@ export default async function ServicePage({ params }) {
             <span className="current">{service.title}</span>
           </div>
           <div className="eyebrow">
-            {parent ? `Service ${parent.num} · ${parent.title}` : `Service ${service.num}`}
+            {parent
+              ? `Service ${parent.num} · ${parent.title}`
+              : service.eyebrow
+                ? `Service ${service.num} · ${service.eyebrow}`
+                : `Service ${service.num}`}
           </div>
           <h1>{service.h1}</h1>
           <p className="page-lede">
@@ -175,6 +179,34 @@ export default async function ServicePage({ params }) {
         </div>
       </section>
 
+      {/* ---------- WHAT WE BUILD (services with offerings) ---------- */}
+      {service.offerings?.length ? (
+        <section
+          className="section-padding"
+          style={{ borderTop: "1px solid var(--border-color)" }}
+        >
+          <div className="container">
+            <div className="section-header reveal">
+              <div className="section-label">What we build</div>
+              <h2>Four ways we build for growth.</h2>
+            </div>
+            <div className="industry-grid industry-grid--two">
+              {service.offerings.map((o, i) => (
+                <div
+                  key={o.title}
+                  className="industry-card reveal"
+                  style={{ transitionDelay: `${i * 0.06}s` }}
+                >
+                  <div className="card-index">{String(i + 1).padStart(2, "0")}</div>
+                  <h3>{o.title}</h3>
+                  <p className="card-copy">{o.copy}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {/* ---------- DELIVERABLES ---------- */}
       <section
         className="section-padding"
@@ -186,7 +218,10 @@ export default async function ServicePage({ params }) {
               <div className="section-label">What&apos;s included</div>
             </div>
             <div className="split-body">
-              <h2>Everything below is in scope from month one.</h2>
+              <h2>
+                {service.deliverablesHeading ||
+                  "Everything below is in scope from month one."}
+              </h2>
               <ul className="check-list">
                 {service.deliverables.map((item) => (
                   <li key={item}>{item}</li>
@@ -267,10 +302,12 @@ export default async function ServicePage({ params }) {
         <div className="container">
           <div className="section-header reveal">
             <div className="section-label">How we work</div>
-            <h2>Three moves. One machine.</h2>
+            <h2>
+              {service.process ? "From first call to live site." : "Three moves. One machine."}
+            </h2>
           </div>
           <div className="process-list">
-            {engagement.map((step, i) => (
+            {(service.process || engagement).map((step, i) => (
               <div
                 key={step.num}
                 className="process-row reveal"
@@ -355,10 +392,10 @@ export default async function ServicePage({ params }) {
       >
         <div className="container">
           <div className="cta-inner reveal">
-            <h2>Design. Scale. Dominate.</h2>
+            <h2>{service.cta?.heading || "Design. Scale. Dominate."}</h2>
             <p className="cta-sub">
-              Tell us where you want the business to be in ninety days.
-              We&apos;ll build the system that gets you there.
+              {service.cta?.sub ||
+                "Tell us where you want the business to be in ninety days. We'll build the system that gets you there."}
             </p>
             <BookCall>Book a Free Strategy Call</BookCall>
             <div className="cta-contacts">

@@ -380,6 +380,56 @@ A: Expect two to three months before the profile and the posting rhythm start dr
 
 ---
 
+## Website Development
+
+URL: https://www.fastexmedia.com/services/website-development/
+
+Shopify stores and custom websites built to turn clicks into enquiries and sales, not just to look good. Landing pages, redesigns, tracking and WhatsApp/CRM integration included, so every ad rupee can be measured.
+
+Ours are built like your best salesperson: clear offer, fast load, one obvious next step, and tracking on every enquiry. Whether you sell on Shopify or need a fully custom build, we design around the same thing we run your ads for: leads and sales, not clicks.
+
+### The problem
+
+Most websites are brochures.
+
+They look fine and sell nothing. The offer is buried, the page is slow on a phone, the enquiry form goes nowhere, and nobody can say which ad brought the visitor who did get in touch.
+
+- A site that looks dated next to the brands you compete with
+- Pages that load slowly on real phones, not just on a desktop
+- A mobile experience that loses visitors before they enquire
+- No pixel or conversion tracking, so ad spend cannot be measured
+
+### What's included
+
+- Offer, sitemap and page plan before design starts
+- Mobile-first design, fast loading on real phones, not just desktop
+- Copy structure written to sell: headline, proof, offer, call to action
+- WhatsApp chat, enquiry forms and click-to-call wired in
+- Meta Pixel, Google Analytics and conversion tracking set up
+- CRM / lead-sheet integration, so no enquiry gets lost
+- Basic on-page SEO: titles, meta, headings, image alt text
+- Handover training, so your team can update pages without calling a developer
+
+### Frequently asked questions
+
+**Q: Shopify or custom: which do I need?**
+
+A: If you sell products online and want payments, inventory and shipping handled for you, Shopify. If your sale happens on a call, a quote, or a site visit, a custom website built around enquiries usually converts better. We'll tell you honestly on the call.
+
+**Q: Can you redesign my existing website?**
+
+A: Yes. We keep what already ranks and converts, and rebuild what doesn't.
+
+**Q: Will the website work with my ads?**
+
+A: That's the point. Pixel, conversion events and landing pages are set up with your Meta and Google campaigns in mind, so we can measure cost per lead, not just traffic.
+
+**Q: Do you maintain the site after launch?**
+
+A: Yes. Updates, backups, small changes and new pages can stay with us on a monthly plan.
+
+---
+
 # Industries
 
 ## IT & Software

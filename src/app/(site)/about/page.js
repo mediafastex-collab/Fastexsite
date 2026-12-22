@@ -109,7 +109,7 @@ export default function About() {
           <h1>Your whole marketing team, built around one number.</h1>
           <p className="page-lede">
             <Hl terms={["leads and customers"]}>
-              {"Fastex Media started in June 2025 building outbound systems that put qualified meetings in a sales calendar. Today we run the whole marketing job for growing businesses, social, ads, video, lead generation and personal brands, and measure all of it on the same number: leads and customers. No retainers for activity. No dashboards full of numbers nobody acts on."}
+              {"Fastex Media started in June 2025 building outbound systems that put qualified meetings in a sales calendar. Today we run the whole marketing job for growing businesses, social, ads, video, lead generation, personal brands and websites, and measure all of it on the same number: leads and customers. No retainers for activity. No dashboards full of numbers nobody acts on."}
             </Hl>
           </p>
           <div className="hero-btns" style={{ display: "flex", gap: "1rem" }}>
@@ -163,7 +163,7 @@ export default function About() {
               <p>
                 Today we run social media, performance ads on Meta and Google,
                 AI video production, lead generation on LinkedIn, cold email
-                and WhatsApp, and personal brands as a single system, for
+                and WhatsApp, personal brands and website development as a single system, for
                 growing businesses and the founders behind them. We know five
                 sectors especially well: IT and software, solar and renewable
                 energy, manufacturing, educational institutes and commercial
@@ -260,7 +260,7 @@ export default function About() {
         <div className="container">
           <div className="section-header reveal">
             <div className="section-label">What we do</div>
-            <h2>Five services, five sectors.</h2>
+            <h2>Six services, five sectors.</h2>
           </div>
 
           <div className="section-label">Services</div>

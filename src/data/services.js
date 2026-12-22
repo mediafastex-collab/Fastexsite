@@ -2,11 +2,11 @@
  * Single source of truth for the service line-up.
  *
  * `services` holds every service page (/services/[slug]). The site presents
- * them as five pillars (`pillars`, below): Lead Generation is a hub page with
+ * them as six pillars (`pillars`, below): Lead Generation is a hub page with
  * LinkedIn, WhatsApp and cold email as its channels (`parent`), and Video
  * Production lives at /ai-videos rather than under /services.
  *
- * Creator & Influencer Marketing is planned as a sixth pillar but is not
+ * Creator & Influencer Marketing is planned as another pillar but is not
  * published yet: add it here once there is a campaign to show.
  */
 
@@ -479,6 +479,104 @@ export const services = [
       },
     ],
   },
+  {
+    num: "06",
+    slug: "website-development",
+    // Phrases marked with <Hl> wherever this service's copy appears.
+    highlights: [
+      "turn clicks into enquiries and sales",
+      "every ad rupee can be measured",
+      "leads and sales, not clicks",
+    ],
+    navLabel: "Website Development",
+    title: "Website Development",
+    eyebrow: "Website development for growing brands",
+    h1: "A website built to bring business, not just visits.",
+    metaTitle: "Website Development: Shopify & Custom Websites | Fastex Media",
+    metaDescription:
+      "Shopify stores and custom websites built to turn clicks into enquiries and sales. Landing pages, redesign, tracking and WhatsApp/CRM integration by Fastex Media, Surat.",
+    keywords: [
+      "website development agency",
+      "shopify store development",
+      "custom website development",
+      "landing page design agency",
+      "website redesign agency",
+      "website development company in surat",
+      "conversion focused website",
+    ],
+    summary:
+      "Shopify stores and custom websites built to turn clicks into enquiries and sales, not just to look good. Landing pages, redesigns, tracking and WhatsApp/CRM integration included, so every ad rupee can be measured.",
+    detail:
+      "Ours are built like your best salesperson: clear offer, fast load, one obvious next step, and tracking on every enquiry. Whether you sell on Shopify or need a fully custom build, we design around the same thing we run your ads for: leads and sales, not clicks.",
+    problem: {
+      heading: "Most websites are brochures.",
+      body: "They look fine and sell nothing. The offer is buried, the page is slow on a phone, the enquiry form goes nowhere, and nobody can say which ad brought the visitor who did get in touch.",
+      points: [
+        "A site that looks dated next to the brands you compete with",
+        "Pages that load slowly on real phones, not just on a desktop",
+        "A mobile experience that loses visitors before they enquire",
+        "No pixel or conversion tracking, so ad spend cannot be measured",
+      ],
+    },
+    offerings: [
+      {
+        title: "Shopify Stores",
+        copy: "Complete Shopify setup for brands that want to sell online: theme customisation, product and collection pages, payments, shipping, discount codes, and the apps you actually need, without the bloat that slows a store down.",
+      },
+      {
+        title: "Custom Websites",
+        copy: "Business websites designed from scratch around your offer and your buyer. No generic template, no filler pages: every section earns its place by moving a visitor towards an enquiry, a call, or a purchase.",
+      },
+      {
+        title: "Landing Pages That Convert",
+        copy: "Campaign landing pages for Meta, Google and LinkedIn ads, matched to the ad that sent the click. One offer, one action, tested headlines, so your cost per lead drops instead of your budget leaking on a homepage.",
+      },
+      {
+        title: "Redesign & Speed Fixes",
+        copy: "Already have a site that looks dated or loads slowly? We rebuild the pages that matter, fix the mobile experience, and cut load time: the three things quietly killing your enquiries today.",
+      },
+    ],
+    deliverablesHeading: "Everything below is in scope from day one.",
+    deliverables: [
+      "Offer, sitemap and page plan before design starts",
+      "Mobile-first design, fast loading on real phones, not just desktop",
+      "Copy structure written to sell: headline, proof, offer, call to action",
+      "WhatsApp chat, enquiry forms and click-to-call wired in",
+      "Meta Pixel, Google Analytics and conversion tracking set up",
+      "CRM / lead-sheet integration, so no enquiry gets lost",
+      "Basic on-page SEO: titles, meta, headings, image alt text",
+      "Handover training, so your team can update pages without calling a developer",
+    ],
+    process: [
+      { num: "01", title: "Discovery call", copy: "Your offer, your buyer, what the site must make happen." },
+      { num: "02", title: "Plan & copy", copy: "Sitemap and page copy approved before design." },
+      { num: "03", title: "Design & build", copy: "You review a live preview link, not screenshots." },
+      { num: "04", title: "Tracking & launch", copy: "Pixel, analytics, forms and WhatsApp tested end to end." },
+      { num: "05", title: "Support", copy: "Maintenance, updates and new landing pages as campaigns need them." },
+    ],
+    faqs: [
+      {
+        q: "Shopify or custom: which do I need?",
+        a: "If you sell products online and want payments, inventory and shipping handled for you, Shopify. If your sale happens on a call, a quote, or a site visit, a custom website built around enquiries usually converts better. We'll tell you honestly on the call.",
+      },
+      {
+        q: "Can you redesign my existing website?",
+        a: "Yes. We keep what already ranks and converts, and rebuild what doesn't.",
+      },
+      {
+        q: "Will the website work with my ads?",
+        a: "That's the point. Pixel, conversion events and landing pages are set up with your Meta and Google campaigns in mind, so we can measure cost per lead, not just traffic.",
+      },
+      {
+        q: "Do you maintain the site after launch?",
+        a: "Yes. Updates, backups, small changes and new pages can stay with us on a monthly plan.",
+      },
+    ],
+    cta: {
+      heading: "Tell us what you sell.",
+      sub: "Tell us what you sell and who buys it. We'll tell you exactly what your website needs, and what it doesn't.",
+    },
+  },
 ];
 
 export const serviceBySlug = (slug) =>
@@ -501,7 +599,7 @@ const pillarFrom = (slug, extra = {}) => {
   };
 };
 
-/** The five pillars, in the order shown everywhere on the site. */
+/** The six pillars, in the order shown everywhere on the site. */
 export const pillars = [
   pillarFrom("social-media-marketing", {
     includes: [{ label: "Instagram" }, { label: "Facebook" }, { label: "LinkedIn" }, { label: "YouTube" }],
@@ -531,5 +629,13 @@ export const pillars = [
   }),
   pillarFrom("personal-branding", {
     includes: [{ label: "LinkedIn" }, { label: "Instagram" }],
+  }),
+  pillarFrom("website-development", {
+    includes: [
+      { label: "Shopify stores" },
+      { label: "Custom websites" },
+      { label: "Landing pages" },
+      { label: "Redesign & speed" },
+    ],
   }),
 ];
