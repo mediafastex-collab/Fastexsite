@@ -50,6 +50,7 @@ export default function Cursor() {
         shown = true;
         root.classList.add("cursor-on");
       }
+      wake();
     };
 
     const over = (e) => {
@@ -60,6 +61,7 @@ export default function Cursor() {
       root.classList.toggle("cursor-text", !!typing);
       hot = hit;
       root.classList.toggle("cursor-hot", !!hit);
+      wake();
     };
 
     const leave = () => {
@@ -87,7 +89,13 @@ export default function Cursor() {
       el.addEventListener("animationend", () => el.remove());
     };
 
+    // Draw only while the reticle is still catching up, then go idle.
+    const wake = () => {
+      if (!raf) raf = requestAnimationFrame(tick);
+    };
+
     const tick = () => {
+      raf = 0;
       let tl = x - SIZE / 2,
         tt = y - SIZE / 2,
         tw = SIZE,
@@ -106,6 +114,11 @@ export default function Cursor() {
         }
       }
       const k = 0.2;
+      const settled =
+        Math.abs(tl - box.l) < 0.3 &&
+        Math.abs(tt - box.t) < 0.3 &&
+        Math.abs(tw - box.w) < 0.3 &&
+        Math.abs(th - box.h) < 0.3;
       box.l += (tl - box.l) * k;
       box.t += (tt - box.t) * k;
       box.w += (tw - box.w) * k;
@@ -117,7 +130,7 @@ export default function Cursor() {
         ring.current.style.width = `${box.w}px`;
         ring.current.style.height = `${box.h}px`;
       }
-      raf = requestAnimationFrame(tick);
+      if (!settled) raf = requestAnimationFrame(tick);
     };
 
     window.addEventListener("pointermove", move, { passive: true });
@@ -126,7 +139,9 @@ export default function Cursor() {
     window.addEventListener("pointerdown", down, { passive: true });
     window.addEventListener("pointerup", up, { passive: true });
     window.addEventListener("click", pop, { passive: true });
-    raf = requestAnimationFrame(tick);
+    // A locked element moves under a still pointer when the page scrolls.
+    window.addEventListener("scroll", wake, { passive: true });
+    wake();
 
     return () => {
       cancelAnimationFrame(raf);
@@ -136,6 +151,7 @@ export default function Cursor() {
       window.removeEventListener("pointerdown", down);
       window.removeEventListener("pointerup", up);
       window.removeEventListener("click", pop);
+      window.removeEventListener("scroll", wake);
       root.classList.remove("has-cursor", "cursor-on", "cursor-hot", "cursor-text", "cursor-down");
     };
   }, []);

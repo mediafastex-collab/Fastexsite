@@ -6303,8 +6303,8 @@ html.booking-open {
   width: 110vw;
   height: 80vh;
   transform: translateX(calc(-50% + var(--mx) * 4vw));
+  /* Already soft at the edges: no blur filter, which is costly to repaint. */
   background: radial-gradient(closest-side, rgba(255, 102, 0, 0.22), rgba(255, 140, 60, 0.08) 55%, transparent);
-  filter: blur(10px);
 }
 .xh-top {
   position: relative;
@@ -9081,8 +9081,12 @@ video.sp-img {
     z-index: 0;
     background-size: cover;
     background-position: center;
-    filter: blur(22px) saturate(1.2);
+    /* Lighter blur, kept on its own layer so sliding the rail does not
+       re-blur it every frame. */
+    filter: blur(12px) saturate(1.2);
     transform: scale(1.2);
+    will-change: transform;
+    contain: paint;
     opacity: 0.55;
   }
   .sp-link::after {
@@ -9265,12 +9269,29 @@ video.sp-img {
   animation-delay: calc(var(--i) * 0.02s);
 }
 @keyframes xh-ch-in {
-  from { opacity: 0; transform: translateY(0.55em) rotate(8deg); filter: blur(6px); }
+  from { opacity: 0; transform: translateY(0.55em) rotate(8deg); filter: blur(3px); }
   to { opacity: 1; transform: none; filter: blur(0); }
 }
 @keyframes xh-ch-out {
   from { opacity: 1; transform: none; filter: blur(0); }
-  to { opacity: 0; transform: translateY(-0.45em) rotate(-6deg); filter: blur(6px); }
+  to { opacity: 0; transform: translateY(-0.45em) rotate(-6deg); filter: blur(3px); }
+}
+/* Phones: the same motion without the blur, which is heavy on mobile GPUs. */
+@keyframes xh-ch-in-m {
+  from { opacity: 0; transform: translateY(0.55em) rotate(8deg); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes xh-ch-out-m {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: translateY(-0.45em) rotate(-6deg); }
+}
+@media (max-width: 900px) {
+  .xh-rot-ch {
+    animation-name: xh-ch-in-m;
+  }
+  .xh-rot-word--out .xh-rot-ch {
+    animation-name: xh-ch-out-m;
+  }
 }
 /* A hand-drawn stroke that sweeps under each new word. */
 .xh-rot-line {

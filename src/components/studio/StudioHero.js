@@ -77,25 +77,50 @@ export default function StudioHero({ cards, stars = {} }) {
     if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let raf = 0;
     let tx = 0, ty = 0, x = 0, y = 0;
+    let lastSp = -1;
+    let visible = true;
+    // Phones have no hovering pointer: only the scroll spread applies there.
+    const fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
 
-    const onMove = (e) => {
-      tx = (e.clientX / window.innerWidth) * 2 - 1;
-      ty = (e.clientY / window.innerHeight) * 2 - 1;
-    };
+    // Runs only while something is still moving, and only while the hero is
+    // on screen, so the page is idle the rest of the time.
     const tick = () => {
+      raf = 0;
       // Ease toward the pointer so the fan floats rather than snaps.
       x += (tx - x) * 0.06;
       y += (ty - y) * 0.06;
       const sp = Math.min(1, Math.max(0, window.scrollY / (el.offsetHeight * 0.8)));
       el.style.setProperty("--mx", x.toFixed(4));
       el.style.setProperty("--my", y.toFixed(4));
-      el.style.setProperty("--sp", sp.toFixed(4));
-      raf = requestAnimationFrame(tick);
+      if (sp !== lastSp) {
+        el.style.setProperty("--sp", sp.toFixed(4));
+        lastSp = sp;
+      }
+      if (visible && (Math.abs(tx - x) > 0.001 || Math.abs(ty - y) > 0.001)) {
+        raf = requestAnimationFrame(tick);
+      }
     };
-    window.addEventListener("pointermove", onMove, { passive: true });
-    raf = requestAnimationFrame(tick);
+    const wake = () => {
+      if (visible && !raf) raf = requestAnimationFrame(tick);
+    };
+    const onMove = (e) => {
+      tx = (e.clientX / window.innerWidth) * 2 - 1;
+      ty = (e.clientY / window.innerHeight) * 2 - 1;
+      wake();
+    };
+
+    const io = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      wake();
+    });
+    io.observe(el);
+    if (fine) window.addEventListener("pointermove", onMove, { passive: true });
+    window.addEventListener("scroll", wake, { passive: true });
+    wake();
     return () => {
+      io.disconnect();
       window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("scroll", wake);
       cancelAnimationFrame(raf);
     };
   }, []);
