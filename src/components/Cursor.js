@@ -44,6 +44,8 @@ export default function Cursor() {
     const move = (e) => {
       x = e.clientX;
       y = e.clientY;
+      // The dot sits on the pointer straight away, not a frame later.
+      if (dot.current) dot.current.style.transform = `translate3d(${x}px, ${y}px, 0)`;
       if (!shown) {
         box.l = x - SIZE / 2;
         box.t = y - SIZE / 2;
@@ -113,7 +115,7 @@ export default function Cursor() {
           tw = th = SIZE * 2;
         }
       }
-      const k = 0.2;
+      const k = 0.4;
       const settled =
         Math.abs(tl - box.l) < 0.3 &&
         Math.abs(tt - box.t) < 0.3 &&
@@ -124,11 +126,16 @@ export default function Cursor() {
       box.w += (tw - box.w) * k;
       box.h += (th - box.h) * k;
 
-      if (dot.current) dot.current.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-      if (ring.current) {
-        ring.current.style.transform = `translate3d(${box.l}px, ${box.t}px, 0)`;
-        ring.current.style.width = `${box.w}px`;
-        ring.current.style.height = `${box.h}px`;
+      // Brackets move by transform only: right and bottom ones shift back by
+      // their own size, so the box never has to be laid out again.
+      const c = ring.current?.children;
+      if (c && c.length === 4) {
+        const r = box.l + box.w,
+          b = box.t + box.h;
+        c[0].style.transform = `translate3d(${box.l}px, ${box.t}px, 0)`;
+        c[1].style.transform = `translate3d(${r}px, ${box.t}px, 0) translateX(-100%)`;
+        c[2].style.transform = `translate3d(${box.l}px, ${b}px, 0) translateY(-100%)`;
+        c[3].style.transform = `translate3d(${r}px, ${b}px, 0) translate(-100%, -100%)`;
       }
       if (!settled) raf = requestAnimationFrame(tick);
     };

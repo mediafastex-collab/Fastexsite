@@ -57,7 +57,10 @@ export default function WorkRail({ items }) {
       const p = Math.min(1, Math.max(0, -r.top / total));
       const distance = track.scrollWidth - window.innerWidth;
       track.style.transform = `translate3d(${-p * distance}px,0,0)`;
-      section.style.setProperty("--p", p.toFixed(4));
+      // Only the progress bar reads this; setting a variable on the whole
+      // section would restyle every card on every scroll frame.
+      const bar = section.querySelector(".wr-progress span, .sp-progress span");
+      if (bar) bar.style.transform = `scaleX(${p.toFixed(4)})`;
     };
     const onScroll = () => {
       if (!raf) raf = requestAnimationFrame(update);
